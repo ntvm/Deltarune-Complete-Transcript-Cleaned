@@ -4,6 +4,23 @@ configs:
   data_files:
   - split: train
     path: "data/*.jsonl"
+- config_name: Chapter 1
+  data_files:
+  - split: train_deltarune_chapter_1
+    path: "data/chap1_dataset.jsonl"
+- config_name: Chapter 2
+  data_files:
+  - split: train_deltarune_chapter_2
+    path: "data/chap2_dataset.jsonl"
+- config_name: Chapter 3
+  data_files:
+  - split: train_deltarune_chapter_3
+    path: "data/chap3_dataset.jsonl"
+- config_name: Chapter 4
+  data_files:
+  - split: train_deltarune_chapter_4
+    path: "data/chap4_dataset.jsonl"
+
 
 dataset_info:
   features:
