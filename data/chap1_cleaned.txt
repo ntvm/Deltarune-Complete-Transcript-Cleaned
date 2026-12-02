@@ -641,7 +641,7 @@ Lancer: "It's all on the paper, you delicious little apple! Just fill it with th
 *(Kris designs the Thrash Machine)*
 Lancer: "Wow!! Looks nasty! Are you sure you aren't evil!?"
 Ralsei: "Err, no, I suppose we just have a knack for it."
-Susuie: "Haha, tricked you, idiots! NEVER do something someone else can do FOR you!"
+Susie: "Haha, tricked you, idiots! NEVER do something someone else can do FOR you!"
 *(Kris and Ralsei design a "Thrash Machine.")*
 
 [Scene: Obj Susie Lancer Chillout]
@@ -736,6 +736,30 @@ Ralsei: "... so what's it taste like?"
 Lancer: "Yumn yumn yumn! It tastes like friendship!"
 Susie: "What's THAT taste like???"
 Lancer: "Hahaha!! Like my teeth are disintegrating!!"
+*(The party comes to consumable item out of reach.)*
+Susie: "... damn, the last piece's too high to reach."
+Ralsei: "Worry not, Susie!"
+Ralsei: "I have a <span class="Y">Special Transformation</span> for times like this!"
+Susie: "R-really!?"
+Ralsei: "Watch and learn, Team!!"
+*(Ralsei puts his hands on the ground.)*
+Ralsei: "Look! <span class="Y">Stool Forme!</span>"
+Susie: "... all you did was put your hands on the ground."
+Ralsei: "Hey, don't act so jealous."
+*(Susie gets the puzzle piece and the party finds a piece of Dark Candy.)*
+Susie: "Heheh, got it."
+Ralsei: "Ooo, tell me what it tastes like!"
+Lancer: "Huh? You haven't had it before?"
+Ralsei: "Oh... I mean, I've always wondered what it's like..."
+Ralsei: "But I'm not allowed to pick it for myself..."
+Lancer: "..."
+Susie: "Well, you tell me what it tastes like."
+Lancer: "You're giving it to me...?"
+Lancer: "I thought you were hungry."
+Susie: "... I, uh, changed my mind."
+Lancer: "Hoho!!! *Candy joins the team!!"
+*(Candy joined the party!)*
+Susie: "ALRIGHT ALREADY!!!"
 Lancer: "Just walking along with you guys... Feels nice."
 Lancer: "Like I'm doing something... important."
 Ralsei: "That's because you're alongside the Lightners, Lancer."
@@ -786,30 +810,6 @@ Lancer: "Never."
 *(Lancer runs off.)*
 Susie: "H... Hey! Wait a second!! Lancer!!"
 Susie: "Why are you acting so weird?!"
-*(The party comes to a puzzle where a piece is out of reach.)*
-Susie: "... damn, the last piece's too high to reach."
-Ralsei: "Worry not, Susie!"
-Ralsei: "I have a <span class="Y">Special Transformation</span> for times like this!"
-Susie: "R-really!?"
-Ralsei: "Watch and learn, Team!!"
-*(Ralsei puts his hands on the ground.)*
-Ralsei: "Look! <span class="Y">Stool Forme!</span>"
-Susie: "... all you did was put your hands on the ground."
-Ralsei: "Hey, don't act so jealous."
-*(Susie gets the puzzle piece and the party finds a piece of Dark Candy.)*
-Susie: "Heheh, got it."
-Ralsei: "Ooo, tell me what it tastes like!"
-Lancer: "Huh? You haven't had it before?"
-Ralsei: "Oh... I mean, I've always wondered what it's like..."
-Ralsei: "But I'm not allowed to pick it for myself..."
-Lancer: "..."
-Susie: "Well, you tell me what it tastes like."
-Lancer: "You're giving it to me...?"
-Lancer: "I thought you were hungry."
-Susie: "... I, uh, changed my mind."
-Lancer: "Hoho!!! *Candy joins the team!!"
-*(Candy joined the party!)*
-Susie: "ALRIGHT ALREADY!!!"
 Lancer: "... but w-what if you had to fight..."
 Susie: "Everybody bleeds, right? Don't worry about it. Whoever it is, they'll be cold on the ground before you can blink."
 Lancer: "B... But Susie..."
@@ -824,7 +824,7 @@ Lancer: "Never."
 Susie: "H... Hey! Wait a second!! Lancer!!"
 Susie: "Why are you acting so weird?!"
 Ralsei: "S-Susie, wait...!"
-*You ran not fast enough. The Castle gates wa*
+*(You ran not fast enough. The Castle gates was closed and party was encircled)*
 
 [Scene: Obj Prisonevent]
 Some_Darkner: "Heheheh... You poor Lightners... We were told to keep you imprisoned for eternity... too bad! ... Would have loved to see you guys punished!! Hahaha!!"
@@ -1047,23 +1047,182 @@ Undyne: "What? There's a Dark World inside the school? Uh... SURE, kid. There's 
 Undyne: "Aww, you wanna help me? Sure, punk. Get someone to rob the bank so I can suplex them! ... wait, do we even have a bank? Hey, get someone to build a bank...!"
 [Player Choice: Nothing]
 Undyne: "Don't do anything illegal, you little punk~! And lemme know if you get a lead on any purple girls. There's one wanted on SEVERAL counts of Comic Mischief."
+
+[Scene: Obj Rudy]
+*(Kris enters the hospital room, overhearing Noelle and Rudy talking.)*
+Noelle: "Ahahaha... DAD!"
+Noelle: "I can't just SAY that to her!"
+Noelle: "Oh my god... I'd DIE."
+Noelle: "I'd LITERALLY die."
+Rudy: "Noelle. Sweetheart."
+Rudy: "First time I laid eyes on your mother..."
+Rudy: "I walked right up and told her she was a HOT piece of work."
+Noelle: "R...Really?"
+Rudy: "Yeah, she slapped me so hard I blacked out!"
+*(Rudy laughs heartily, then suddenly breaks into a coughing fit.)*
+Noelle: "Hahaha...!"
+Noelle: "Dad, that doesn't help at all!"
+Rudy: "Anyhow, how's Dragon Blazers III?"
+Rudy: "Beat it yet?"
+Noelle: "Nah, I'm still at the Ice Palace."
+Noelle: "I've been kind of..."
+Noelle: "... kind of waiting to finish it with you, Dad."
+Rudy: "..."
+Rudy: "Noelle..."
+Rudy: "Maybe..."
+Rudy: "Maybe you shouldn't wait."
+Noelle: "D... Dad?"
+Rudy: "You should bring it HERE!"
+Rudy: "I'm bored as hell!"
+Noelle: "Har har har!"
+Noelle: "FINE, you win!"
+Noelle: "I'll bring it next time!"
+Noelle: "Oh, it's getting late..."
+Noelle: "Guess I better go."
+Noelle: "I've got HOMEWORK."
+Rudy: "Oh."
+Rudy: "That's the group project voice."
+Rudy: "Bird guy again?"
+Rudy: "What's his name? Nerdly?"
+Noelle: "It's, um, Berdly..."
+Noelle: "He's not that bad, dad."
+Rudy: "I'll kick his ass."
+Noelle: "Hahaha..."
+Noelle: "Dad, you're not even supposed to get up."
+Rudy: "Bring him by the window! I'll throw something at him!"
+Noelle: "GOODBYE, dad."
+Rudy: "Bye, honey."
+*(Noelle walks toward the exit, then stops as she notices Kris standing by the door.)*
+Noelle: "... oh?"
+Noelle: "Hi, Kris...?"
+*(Noelle hurries out of the hospital room, nudging Kris aside as she leaves.)*
+*(Kris approaches Rudy's bed and talks to him.)*
+*(First conversation)*
+Rudy: "Well jingle my goshdarn bells! Looks like Krismas came early!"
+Rudy: "Alright, Kris. Just gimme the straight shot."
+Rudy: "Why you here?"
+Rudy: "Did your mom make you come here?"
+*Choose an option*
+[Player Choice: Yes]
+Rudy: "Hahaha, that's what I thought!"
+Rudy: "She's a PEACH, huh...?"
+Rudy: "Fuzzy n' sweet on the outside, a total NUT on the inside!"
+Rudy: "Oh, your dad? Yeah, he's a real fruit himself too."
+Rudy: "Which one? I dunno, probably a hairy one... like a kiwi."
+Rudy: "Hahahaha!!!"
+Rudy: "Okay, okay, seriously, you wanna chat or something?"
+[Player Choice: No]
+Rudy: "Really?"
+Rudy: "You've grown up a lot, Kris."
+Rudy: "I'm proud of you."
+Rudy: "Wasn't too long ago you were just the creepy kid next door."
+Rudy: "Now you're the creepy kid right in front of me!"
+Rudy: "Hahahaha!!!"
+Rudy: "Okay, okay, seriously, you wanna chat or something?"
+*(Subsequent conversations)*
+Rudy: "Hey, Kris, you wanna chat or something?"
+Rudy: "Don't worry, there's no way you can bore me right now!"
+*Choose an option*
+[Player Choice: Noelle]
+Rudy: "She's a sweetheart, isn't she, Kris?"
+Rudy: "Smart, kind, sweet... couldn't ask for a better daughter."
+Rudy: "I just wish she wasn't so... defenseless."
+Rudy: "Scary movies, bugs, Santa Claus... everything scares her."
+Rudy: "And when it happens, she freezes like a deer in headlights."
+Rudy: "Remember she used to even be afraid of humans under the bed?"
+Rudy: "(Kris, it was NOT nice of you to hide under there, by the way!)"
+Rudy: "... anyhow, that's what's tough about being in here, Kris."
+Rudy: "Not what's going on with me."
+Rudy: "Just that... in the meantime, I can't be there to protect her."
+Rudy: "Keep an eye out for her, OK?"
+[Player Choice: Family]
+Rudy: "Kris, even if we've grown apart, we still love your family."
+Rudy: "After all, me and Asgore were college pals, right?"
+Rudy: "Oh hey... now that Asriel's off to college..."
+Rudy: "Y'think he's doing any CRAZY parties, like me and your dad?"
+Rudy: "Heh, I'm just pulling your leg. Your dad was no party animal."
+Rudy: "Your MOTHER on the other hand...! Whoo!"
+Rudy: "She'd always fuss about going, but once the party started..."
+Rudy: "Yikes, man!"
+Rudy: "Once she hit me clear across the room with a key lime pie!"
+Rudy: "I got smashed into the snack table and toppled everything!"
+Rudy: "Tasty pie though. Couldn't complain."
+[Player Choice: Illness]
+Rudy: "... So, why am I in here...?"
+Rudy: "Well, they found some crap, so it's just some tests."
+Rudy: "Yeah, it's no big deal. Nothing a Holiday can't handle."
+Rudy: "I'll be outta here in a jiff, then I can go back to, I dunno..."
+Rudy: "Yelling at you for getting tangled in our light display."
+[Player Choice: Nothing]
+Rudy: "Then what the hell're you here for, Kris!? To gawk!?"
+Rudy: "You thought this was the zoo or something!? C'mon!"
 *(Kris sees Noelle outside the Holiday house.)*
-Noelle: "Oh, hi, Kris! Did you need help with your homework again? I know you were having trouble last time, so, um, I actually got a few things ready for you, in case -- Ah, wait, sorry! I can't right now... I forgot my house key again, and... Sorry, Kris, I'll help you later, if that's ok. See you at school, Kris! ... ... Umm, Kris? Did you... want to talk about something?"
+Noelle: "Oh, hi, Kris! Did you need help with your homework again?"
+Noelle: "I know you were having trouble last time, so, um, I actually got a few things ready for you, in case -- Ah, wait, sorry!"
+Noelle: "I can't right now... I forgot my house key again, and... Sorry, Kris, I'll help you later, if that's ok. See you at school, Kris!"
+Noelle: "..."
+Noelle: "..."
+Noelle: "Umm, Kris? Did you... want to talk about something?"
 *Choose an option*
 [Player Choice: Susie]
-Noelle: "Susie! That's right, you were with Susie! When you didn't come back to class, I was worried, but... Everything turned out OK! I think? ... ... Umm, Kris? Can I ask something, if that's OK? Susie... I'm kind of... curious what she's like, you know? I mean, who DOESN'T wonder about her? She never talks to anyone. So, Kris, could you tell me about her? If that's ok..."
+Noelle: "Susie! That's right, you were with Susie! When you didn't come back to class, I was worried, but... Everything turned out OK! I think?"
+Noelle: "... ..."
+Noelle: "Umm, Kris? Can I ask something, if that's OK? Susie... I'm kind of... curious what she's like, you know?"
+Noelle: "I mean, who DOESN'T wonder about her? She never talks to anyone. So, Kris, could you tell me about her? If that's ok..."
 [Player Choice: She's nice]
-Noelle: "What...? She's... a nice person? Really!? L-like, really!? Honestly!? Truly!? I mean, that's just what I was hoping, but... W-wait, this isn't another trick, is it, Kris? Like when you put ketchup on your arms and told me it was blood? ... R-really? You're serious? You're totally serious? ... gosh, then maybe I should try talking to her... B-but if I die, you're paying for my funeral, Kris! (Though, honestly, if she's nice I might die, too...)"
+Noelle: "What...? She's... a nice person? Really!? L-like, really!? Honestly!? Truly!?"
+Noelle: "I mean, that's just what I was hoping, but..."
+Noelle: "W-wait, this isn't another trick, is it, Kris?"
+Noelle: "Like when you put ketchup on your arms and told me it was blood?"
+Noelle: "... R-really? You're serious? You're totally serious?"
+Noelle: "... gosh, then maybe I should try talking to her..."
+Noelle: "B-but if I die, you're paying for my funeral, Kris!"
+Noelle: "(Though, honestly, if she's nice I might die, too...)"
 [Player Choice: Terrible]
-Noelle: "She WHAT? She smashed you against the LOCKERS? Gosh, Kris, I'm really sorry. That's just awful. I... I'd THOUGHT Susie was good, just... Maybe it would take someone special to find her good side. ... but she really IS terrible, isn't she...? Kris... I'm SO sorry you have to go through this."
+Noelle: "She WHAT? She smashed you against the LOCKERS?"
+Noelle: "Gosh, Kris, I'm really sorry. That's just awful."
+Noelle: "I... I'd THOUGHT Susie was good, just..."
+Noelle: "Maybe it would take someone special to find her good side."
+Noelle: "... but she really IS terrible, isn't she...?"
+Noelle: "Kris... I'm SO sorry you have to go through this."
+Noelle: "In fact, I wonder if... d-do you think...?"
+Noelle: "I wonder if Alphys would let us switch partners, I mean?"
+Noelle: "You know, so you wouldn't have to be the one, who, um,"
+Noelle: "Gets to be, slammed into lockers, and stuff, anymore."
+Noelle: "(Wait, I don't think I phrased that correctly...)"
 [Player Choice: Eats Chalk]
-Noelle: "What? She was EATING the chalk??? R... really...? Wait! You're teasing me, aren't you, Kris? L-like when you told me ICE-E was real and eats kids... So Dess smacked you with a wiffle bat 'til you stopped lying. ... Huh? You're telling the truth? Seriously? ... Umm, then... what color chalk does she like? And, do you think she likes the thin or the thick kind...? (Wait, maybe making her a lunchbox full of chalk is stupid...)"
+Noelle: "What? She was EATING the chalk???"
+Noelle: "R... really...? Wait! You're teasing me, aren't you, Kris?"
+Noelle: "L-like when you told me ICE-E was real and eats kids..."
+Noelle: "So Dess smacked you with a wiffle bat 'til you stopped lying."
+Noelle: "... Huh? You're telling the truth? Seriously?"
+Noelle: "... Umm, then... what color chalk does she like?"
+Noelle: "And, do you think she likes the thin or the thick kind...?"
+Noelle: "(Wait, maybe making her a lunchbox full of chalk is stupid...)"
 [Player Choice: ... (Say nothing)]
-Noelle: "Seriously, Kris? But I help you ALL the time! The LEAST you can do is give me a LITTLE information! Like, d-does she like metal music!? Is she really an obligate carnivore!? D... Does she really have a tail underneath her jacket!? Or, or... or... Sorry Kris, it's not any of my business, is it...? (I blew it, didn't I...)"
+Noelle: "Seriously, Kris? But I help you ALL the time!"
+Noelle: "The LEAST you can do is give me a LITTLE information!"
+Noelle: "Like, d-does she like metal music!? Is she really an obligate carnivore!?"
+Noelle: "D... Does she really have a tail underneath her jacket!?"
+Noelle: "Or, or... or... Sorry Kris, it's not any of my business, is it...?"
+Noelle: "(I blew it, didn't I...)"
 [Player Choice: Key]
-Noelle: "... huh? Why don't I ask my mom for the key? I... I mean, um... I... you know, She doesn't like it when I bother her when she's working. Don't worry, OK? I'll just go over to Catti's."
+Noelle: "... huh? Why don't I ask my mom for the key?"
+Noelle: "I... I mean, um..."
+Noelle: "I... you know, She doesn't like it when I bother her when she's working."
+Noelle: "Don't worry, OK? I'll just go over to Catti's."
 [Player Choice: Anything]
-Noelle: "Umm... Kris...? Are you feeling alright? Normally you're not so... talkative. Oh! I don't mean to sound like something's wrong with you. ... ... Umm, Kris, is something wrong? Why did you go to the hospital to see my dad...? I mean, I'm sure he appreciated it, but... um... Gosh, I'm sorry, Kris. Forget I said anything! Tell Azzy I said hi, Kris!"
+Noelle: "Umm... Kris...? Are you feeling alright?"
+Noelle: "Normally you're not so... talkative."
+Noelle: "Oh! I don't mean to sound like something's wrong with you."
+Noelle: "... ..."
+Noelle: "Umm, Kris, is something wrong?"
+Noelle: "Why did you go to the hospital to see my dad...?"
+Noelle: "I mean, I'm sure he appreciated it, but..."
+Noelle: "um..."
+Noelle: "Gosh, I'm sorry, Kris."
+Noelle: "Forget I said anything!"
+Noelle: "Tell Azzy I said hi, Kris!"
 *(Kris stops by the new grocery store.)*
 Sans: "hey, look who's walkin' around. how are ya, kid?"
 *Choose an option*
@@ -1096,12 +1255,6 @@ Sans: "wow... you answered quickly, huh. that's not good. i'm a total stranger. 
 [Player Choice: No]
 Sans: "... hmm, well, that's disappointing. alright, alright, lemme sweeten the deal for ya. if you come over... i, will personally, not even be there. it'll just be you and my little brother. since he's new here, he needs friends. anyway, thanks for agreeing to hang out with him. see ya."
 
-[Scene: Obj Rudy]
-*(Kris visits the hospital.)*
-Rudy: "Well jingle my goshdarn bells! Looks like Krismas came early! Alright, Kris. Just gimme the straight shot. Why you here? Did your mom make you come here?"
-[Player Choice: No]
-Rudy: "Really? You've grown up a lot, Kris. I'm proud of you. Wasn't too long ago you were just the creepy kid next door. Now you're the creepy kid right in front of me! Hahahaha!!!"
-
 [Scene: Obj Flowershop Event]
 *(Kris visits Asgore's flower shop.)*
 Asgore: "Howdy! How can I... ... Oh! Kris! ... Oh. I'm sorry. I forgot if you don't like hugs like that. Well now, make yourself at home, Kris. You can help yourself to anything you like. Oh, Kris. Before you go... Here. For your mother... Our secret."
@@ -1110,6 +1263,7 @@ Asgore: "Howdy! How can I... ... Oh! Kris! ... Oh. I'm sorry. I forgot if you do
 [Scene: Home]
 *obj_town_event*
 *(Kris arrives home.)*
+Toriel: "Welcome home, honey! Did you have fun with your friend today? By the way, I just finished baking a pie... If you go to bed, it will be cool when you wake. ... but do not eat it all this time, all right?"
 Toriel: "Kris? What is it, honey?"
 *Choose an option*
 [Player Choice: Me]
@@ -1122,7 +1276,6 @@ Toriel: "Kris, since only you and I are living here right now... It feels... jus
 Toriel: "Oh, Kris...? Flowers? For your mother...? How sweet... ... These are from HIM, are they not. ... Err, well, worry not, Kris, I will... ... find some place for them."
 [Player Choice: Nevermind]
 Toriel: "Kris, perhaps you should go to bed early tonight... You do not look quite yourself."
-Toriel: "Welcome home, honey! Did you have fun with your friend today? By the way, I just finished baking a pie... If you go to bed, it will be cool when you wake. ... but do not eat it all this time, all right?"
 
 [Scene: Scr Text]
 *(Kris goes to their room.)*

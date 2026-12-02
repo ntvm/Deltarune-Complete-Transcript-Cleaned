@@ -297,37 +297,72 @@ Toriel: "I just wish she did not support his, er..."
 Rudy: "His "you know what?""
 Toriel: "One more word and you're soaked, Mr. Holiday."
 Rudy: ""One more word!""
+*(Toriel splashes her cup of juice right into Rudy's face. Noelle jumps in shock before Rudy bursts out laughing.)*
 Rudy: "Fahaha, what was I supposed to say, sweetheart?"
 Rudy: "Hey, Krismas! Look who decided to crawl out of their lil' igloo."
 [Player Choice: ♥ Noelle]
 Toriel: "Noelle, your singing has gotten so lovely..."
 Toriel: "You, Kris, and Asriel should perform something together!"
 Noelle: "Huh? Umm, it would be nice to go caroling together."
+*(Rudy, Noelle, and Toriel all share the exact same thought bubble.)*
+Toriel: "(Kris will sing swears.)"
+Rudy: "(Kris will sing swears.)"
 Noelle: "(Kris will sing swears.)"
 Rudy: "Hey, Krismas! Look who decided to crawl out of their lil' igloo."
 [Player Choice: ♥ Key]
 Rudy: "Key-lime-pie? Boy, do I have some memories of that."
 Toriel: "Not here, Rudy. This is a holy place."
+Rudy: "Hey, Krismas! Look who decided to crawl out of their lil' igloo."
+[Player Choice: ♥ Locked out]
+Rudy: "Krismeister, hey! What's the deal, snowmobile?"
+Rudy: "... huh? "Locked out...?""
+Rudy: "(Noelle... wasn't stuck outside the gate again, was she, Kris...?)"
+Rudy: "(... Carol... damn, I keep telling her to keep a key at City Hall...)"
+Rudy: "(But she insists on keeping everything important at home.)"
+Rudy: "(Like, when Noelle was a kid...)"
+Rudy: "(She made paper snowflakes, for Carol to hang up at work...)"
+Rudy: "(But Carol just... wouldn't take 'em there.)"
+Rudy: "(Because she wanted to keep the damn things safe.)"
+Rudy: "(She preserved 'em, and stuck 'em up on the wall at home...)"
+Rudy: "(... course, you know Noelle, she had to cry over that.)"
+Rudy: "(Until she went and made snow angels with you guys...)"
+Rudy: "(... After that, she forgot she was sad at all.)"
+Rudy: "(... Anyway, what was I saying?)"
+*(Felt like useful information.)*
+*(Talking to Rudy again after hearing the story:)*
+Rudy: "(Y'know, this morning, Noelle was saying...)"
+Rudy: "("I wonder... if Kris is going tomorrow, too.")"
+Rudy: "(Just... make sure she has fun, all right?)"
 Noelle: "Hi, Kris! Kinda funny seeing you here without Asriel, faha."
 [Player Choice: ♥ Nice singing]
 Noelle: "H... huh? Thanks! Where'd that come from?"
 Noelle: "I don't think you've ever... complimented me before. Fahaha."
 Noelle: "You know, if you wanted to join the choir, you could..."
 Noelle: "I always missed, um... liked hearing you play the piano."
+*(If selected again:)*
+Noelle: "... I mean, sometimes I miss..."
+Noelle: "I mean, I always liked hearing you play the piano."
 Noelle: "Hi, Kris! Kinda funny seeing you here without Asriel, faha."
 [Player Choice: ♥ Locked door]
-Noelle: "Huh...? You mean, how I... got locked out of my house?"
+Noelle: "Huh...? You mean, um... how I... got locked out of my house?"
 Noelle: "That's why I... well, I used to end up at your place sometimes."
 Noelle: "Y' know, you'd help me... faha, break into my own room."
 Noelle: "Even then, my mom... never gave your family a spare key."
 Noelle: "She never even kept anything at City Hall, either."
-Noelle: "No keys, no documents, no... handmade gifts, no anything."
-Noelle: "Everything important... she always... keeps locked down at home."
+Noelle: "No keys, no documents, no... handmade gifts, anything."
+Noelle: "Everything important... she always..."
+Noelle: "... keeps locked down at home."
+*(Talking to Noelle after gathering enough clues to tell Susie:)*
+*(Clues acquired.)*
+*(Now you can report the hint to Susie.)*
+*(Normal Route:)*
+Noelle: "... hello? Earth to Kris? Personal space?"
+SYSTEM: [NOTE: If `scr_sideb_active()` is true (Active Weird Route), Noelle's "Personal space?" line is completely omitted—she remains silent instead of worrying about appearances.]
 *(Felt like useful information.)*
-Noelle: "Hi, Kris! Kinda funny seeing you here without Asriel, faha."
-[Player Choice: ♥ Nice singing]
-Noelle: "I mean, sometimes I miss..."
-Noelle: "I mean, I always liked hearing you play the piano."
+*(If selected again:)*
+Noelle: "Oh, I see! That, wasn't a question, at all!"
+Noelle: "You're just, repeating the same words, like a parrot!"
+Noelle: "(I shouldn't have answered so seriously.)"
 Noelle: "Hi, Kris! Kinda funny seeing you here without Asriel, faha."
 [Player Choice: ♥ Key]
 Noelle: "Huh? K... Key? You don't mean..."
@@ -337,6 +372,17 @@ Rudy: "Yeah, or I'll kick your ass!"
 Noelle: "D-dad!"
 Toriel: "Rudy!"
 Toriel: "... but he's right, Kris."
+*(If selected again:)*
+Noelle: "Kris, I'm getting better at singing, you know."
+Noelle: "The times of you covering your ears while I scream Jingle Bells..."
+Noelle: "Those are... over, y'know?"
+SYSTEM: [NOTE: Only triggers if `scr_sideb_active()` is true (Active Weird Route). Replaces Noelle's topic menu.]
+Noelle: "... Kris? You came over to... check on me?"
+Noelle: "That's really nice of you, I..."
+Noelle: "... Do you... think I could talk to you later?"
+*(Talking to Noelle again:)*
+Noelle: "Key? Umm, yeah, I think I was singing a bit off-key..."
+Noelle: "Fahaha, can you blame me for being distracted?"
 Susie: "Hey, you got something..."
 Susie: "... What, you wanna figure more out before you spill it?"
 Susie: "Damn, if only Ralsei was there to solve it for you."
@@ -528,6 +574,36 @@ Susie: "Kinda like the holidays just got frozen in place."
 Susie: "Maybe if we can sneak in there ourselves.."
 Susie: "We might be able to find a clue in there?"
 Susie: "... I got an idea."
+SYSTEM: [NOTE: Only triggers if `scr_sideb_active()` is true (Active Weird Route). Replaces Susie's awkward "juice/blood" conversation with Noelle.]
+Susie: "The mayor's Noelle's mom, right?"
+Susie: "Maybe if we tried..."
+*(Before Susie can finish, Noelle walks up to them on her own.)*
+Noelle: "Kris...? Umm, and... Susie...?"
+Noelle: "Would... would you want to come by my house..."
+Noelle: "... and... work on our projects after church?"
+Susie: "H... huh? Uhh, yeah! Of course!"
+Noelle: "Great!"
+*(Noelle turns slightly, smiling gently.)*
+Noelle: "I'll, um, go bring my dad back to the hospital."
+Susie: "Cool. That's, uh, awesome! See ya later."
+*(Noelle walks away down the street, leaving Kris and Susie alone outside the church.)*
+Susie: "Too easy, right? Boom! Gimme five!"
+*(Susie jumps up and holds her hand out for a high-five, but Kris doesn't move a muscle. Susie freezes, lowering her hand and staring at Kris in confusion.)*
+Susie: "... uhh, what's up?"
+Susie: "... you, uh, got somethin' against Noelle, Kris?"
+Susie: "..."
+*(Susie scratches the back of her head, looking downward.)*
+Susie: "Like, uh, hey, maybe things took a weird route right now..."
+Susie: "I mean, who'd expect she'd ask us like that?"
+Susie: "But we should be glad it's going so fast, right?"
+Susie: "... right?"
+Susie: "..."
+*(Susie walks over toward the juice table, glancing back at Kris.)*
+Susie: "Hey, how 'bout some of the red stuff? ... no?"
+Susie: "Heh, your loss. Know you're gonna want it later."
+*(After a long, quiet pause, Susie turns toward the exit.)*
+Susie: "... let's just go already."
+*(Susie and Kris walk off toward the Holiday residence as the screen fades to black.)*
 Susie: "Hey, nice singing, Noelle."
 Noelle: "Susie?? How d-did you... wh-why are you..."
 Noelle: "Umm, what brings you to, um, church, Susie?"
@@ -696,6 +772,44 @@ Rudy: "Your dad brought another bouquet. Again."
 Rudy: "Come on man... you know you can't afford that... heh..."
 *(It's the angel doll Noelle and Dess made at church.)*
 
+[Scene: Obj Room Town Hospital Room2]
+*(Kris and Susie enter the patient room on the right side of the hospital hallway.)*
+*(Berdly is resting on the hospital bed with his right wing in a cast. Kris and Susie walk over to him.)*
+Berdly: "Kris?! And... Susan?! Have you come to witness the tragic downfall of a true gamer?!"
+Berdly: "Worry not! It is merely a little CHECKUP, Susan. I slept on my arm, and it simply refuses to wake up!"
+Berdly: "Even with one wing temporarily sealed, I shall STILL grace tomorrow's festival with my presence!"
+Susie: "... uh, well... get better soon, I guess."
+Berdly: "G-gasp... Did Susan just utter a genuine well-wish?!"
+Berdly: "Though I must admit... I have been plagued by strange nightmares of my wing burning. And oddly enough, you two were there as well..."
+*(Kris inspects the get-well flower on the nightstand beside Berdly's bed.)*
+Berdly: "Ah, you noticed! Noelle visited earlier and brought me that flower!"
+Berdly: "FLOWERS? As a HOSPITAL gift? Like that's EVER platonic!"
+Susie: "Dude, Asgore brings flowers to her dad all the time."
+Berdly: "That's a bro thing. It's different!"
+SYSTEM: [NOTE: Alternative branch—occurs if Berdly was spared unharmed in Chapter 2 (`flag[457] == 1`).]
+*(The room is completely empty. No patients are staying here today.)*
+SYSTEM: [NOTE: Only triggers if `scr_sideb_active()` is true (Weird Route — Berdly in a comatose state after Snowgrave).]
+*(Kris enters the right patient room alone while Susie waits out in the lobby.)*
+*(Berdly lies motionless and unconscious on the hospital bed with a hot water bottle resting on his forehead and a space heater beside the bed.)*
+*(Kris automatically walks over to the space heater and turns the dial up.)*
+*(You turned on the space heater to a higher setting.)*
+*(Kris inspects Berdly on the bed.)*
+*(He's breathing slowly, but he doesn't seem to be awake.)*
+*(He feels freezing cold... though that might just be your imagination.)*
+*(Change the hot water bottle on his forehead?)*
+*Change the hot water bottle?*
+[Player Choice: ♥ Change it]
+*(Kris carefully replaces the cooled water bottle on Berdly's head with a fresh warm one.)*
+*(Might be your imagination, but he seems more relaxed...)*
+[Player Choice: Leave it]
+*(Kris steps back from the bed without touching the water bottle.)*
+
+[Scene: Obj Room Library]
+*(Kris and Susie approach the Hometown Librarby.)*
+*(Kris tries the front door of the Librarby. It is locked.)*
+*(There's a sign taped to the door: "Closed today due to a lack of volunteers.")*
+SYSTEM: [NOTE: Alternative branch—occurs only if Berdly was spared unharmed in Chapter 2.]
+
 [Scene: Obj Library Lobby]
 *(Kris and Susie enter the library.)*
 Berdly: "Kris and Susie!? At the library!? On a WEEKEND!? Is everything OK?"
@@ -720,10 +834,10 @@ Susie: "(Hey, we go back in there, they'll figure out we stole stuff!)"
 [Scene: Obj Library Upstairs]
 *(It's a book about Monster Funerals. Read it?)*
 [Player Choice: ♥ Yes]
-*... When monsters die, their dust will be spread over what they loved.*
-*An object that symbolizes their existence. That object will contain their soul.*
-*And in such a way, their soul will be able to rest, within that object, and the earth.*
-*Of course, everyone knows that. That's why this is a children's book.*
+*(... When monsters die, their dust will be spread over what they loved.)*
+*(An object that symbolizes their existence. That object will contain their soul.)*
+*(And in such a way, their soul will be able to rest, within that object, and the earth.)*
+*(Of course, everyone knows that. That's why this is a children's book.)*
 ???-Monster: "I love reading. Especially."
 ???-Monster: "Wait. The books upstairs. The books upstairs. Wait. The books..."
 
@@ -1679,12 +1793,23 @@ Susie: "Uhh, $?!$. Nothing. Upgrading your computer."
 Noelle: "(Phew, barely dodged a hollow-point bullet there...)"
 Susie: "Hey, what's that green dog puppet wallpaper?"
 Noelle: "Umm..."
+SYSTEM: [NOTE: Replies about Noelle's PC wallpaper if returned without Noelle ans Susie.]
+*(It's Noelle's computer. The cycling wallpaper is...)*
+*(... Noelle's family in the snow.)*
+*(... Noelle's family looking festive.)*
+*(... Noelle's family edited to be elves.)*
+*(... a motion-blurred photo of you as a kid.)*
+*(... Dess holding a cracked baseball bat.)*
+*(... a picture of a far-off, snowy city.)*
+*(... Noelle and Dess at the pageant as kids)*
+*(... some green dog puppet thing.)*
 *(Kris checks the bed.)*
-*(It's Noelle's bed. Under it is a metal CD with a photo of Noelle in dark makeup.)*
+*(It's Noelle's bed. There's ample space to hide underneath.)*
 Susie: "Woah, what the hell is this?"
 Noelle: "UMM... Catti, wanted a custom cover for her mix CD, so..."
 Susie: "... it's cool. You should, uh... do this look... more."
 Noelle: "Faha, if you can get my mom to let me go grimdark?"
+*(It's Noelle's bed. Under it is a rock CD with a photo of Noelle in dark makeup.)*
 *(Kris checks the wardrobe. It is modest, a single-door wardrobe. Small relative to the walk-in closet across the hall.)*
 *(A clothes wardrobe. A pair of small angel wings are inside, worn out and tattered.)*
 Susie: "... what are these little, uh, wings in here?"
@@ -1700,6 +1825,7 @@ Noelle: "Oh! Umm, yeah, Berdly keeps saying I should get a CRT. Faha!"
 *(It's a Christmas cactus in a red pot, sitting on a small elevated platform beside the TV.)*
 *(You remember it's named 'Krismas.')*
 Noelle: "Umm, this cactus? Berdly calls it 'Tsuntsun...'"
+*(It's a cactus that apparently got poorly renamed at some point.)*
 
 [Scene: Obj Holiday Livingroom Sofa]
 *(The group gathers at the sofa in the living room.)*
@@ -1757,9 +1883,110 @@ Susie: "(Kris, I'll keep her busy! You go look for clues!)"
 *(Take it?)*
 [Player Choice: ♥ Take it]
 *(Kris leans down to look inside the guitar. They begin to read the numbers in the pass code... 1 2 2...)*
-*(Suddenly, Kris's body jerks. They reach into their chest and rip out the SOUL/Player. They shove the SOUL into a wrapped gift box sitting in the corner of the room. SOUL/Player escapes through the ventilation grate in the wall.)*
+
+[Scene: [Side Route Branch: Obj Noelle Room Secret — Weird Route Interception]]
+SYSTEM: [NOTE: This scene STRICTLY does not occur on a standard Violence or Pacifist Normal Route. However, if the Weird Route is aborted here, all subsequent Normal Route content remains fully accessible—Kris simply heads down to the kitchen, leaving Noelle and Susie alone together just as they would be on a Normal Route.]
+*(Kris's body jerks. They reach into their chest and rip out the SOUL/Player.)*
+*(Suddenly, Kris's body jerks violently again. Hearing footsteps approaching in the hall, Kris reaches into their chest, rips out the crimson SOUL/Player, and hastily shoves it inside a hallway drawer so Noelle won't sense its presence.)*
+*(Kris steps out into the corridor, facing left as Noelle walks up, looking hesitant.)*
+Noelle: "Umm, Kris... I..."
+Noelle: "There's... something I'd... like to talk to you about."
+Noelle: "You know, just the two of us."
+Noelle: "... if... if you don't mind, I mean."
+Noelle: "I'll... be in my room, okay?"
+*(Noelle walks up to her bedroom door, opens it, and slips inside, softly clicking the door shut behind her.)*
+*(Waiting until the coast is clear, Kris steps back to the drawer, pulls the SOUL out, and stuffs it inside a wrapped gift box sitting in the corner. The SOUL/Player slips out through the ventilation grate in the wall and reaches Noelle's bedroom. As the vent cover clicks loose, the crimson SOUL drops quietly into the room and darts behind the flatscreen TV, watching from the shadows.)*
+*(Figures. As it turns out, she had already drawn the curtains shut before the conversation even began, cutting off the view from outside.)*
+*(Noelle and Kris are sitting side-by-side on the plush sofa in her bedroom. The afternoon light is muted, quiet and heavy. Noelle stares down at her lap, keeping a polite distance between them.)*
+Noelle: "To be honest, I've kind of been waiting for..."
+Noelle: "A chance for us to be alone all day."
+Noelle: "..."
+*(Noelle turns her head slightly away, shutting her eyes as she gathers her courage.)*
+Noelle: "There's... something I want to talk to you about, Kris."
+Noelle: "..."
+Noelle: "I want to talk to you about..."
+Noelle: "... last night."
+*(The bedroom dissolves into darkness as a cold, quiet memory washes over the scene.)*
+Noelle: "Last night, I... I couldn't sleep."
+Noelle: "Every time I closed my eyes..."
+Noelle: "All I could see was snow."
+Noelle: "I was terrified, Kris."
+Noelle: "Terrified it was all real."
+Noelle: "I went out on the porch to breathe, and..."
+Noelle: "That's when I felt it."
+Noelle: "A hand on my wrist."
+Noelle: "I froze."
+Noelle: "And then I heard your voice."
+Noelle: "Kris's voice."
+Noelle: "You said, sorry for taking your watch, Noelle."
+Noelle: "You said, it was all a stupid prank."
+Noelle: "You said, Berdly is going to get better."
+Noelle: "And you put the watch back on my wrist."
+*(The memory fades back into the bedroom. Noelle looks down, a warm, breathless laugh breaking through the tension.)*
+Noelle: "... Kris, your voice, your deadpan, mumbly voice..."
+Noelle: "Even if you sounded kind of weak and shaky..."
+Noelle: "I don't know why, but it felt so long since I heard it."
+Noelle: "I even started sniffling! Haha!"
+Noelle: "Kris, Kris, you're back...!"
+Noelle: "Kris, thank you... well, NO thanks for pranking me, but..."
+*(Noelle pauses, closing her eyes softly as she leans slightly toward Kris, her voice dropping to a quiet, hopeful murmur.)*
+Noelle: "... Kris, can I... say something else?"
+*Choose an option*
+[Player Choice: ♥ Proceed]
+*(The SOUL stays hidden behind the TV as Noelle looks down in quiet anticipation.)*
+Noelle: "..."
+*(Noelle shifts across the cushions, closing the polite gap between them.)*
+Noelle: "Kris..."
+*(She scoots closer again, her knee brushing against theirs.)*
+Noelle: "Kris, there... there was something else you did."
+*(Noelle shuts her eyes tightly and leans in closer, her voice trembling with vulnerability.)*
+Noelle: "Something else... I have to ask you about."
+*(She inches closer once more, erasing almost all space left on the sofa.)*
+Noelle: "After you said all of that... you..."
+*(Her shoulder presses right up against Kris's, warm and unguarded.)*
+Noelle: "Took my hand... and..."
+*(Noelle's eyes stay closed, her face tilted toward Kris as she leans right into their space. Beside her, Kris's arm suddenly twitches with a sharp, involuntary spasm.)*
+Noelle: "Pulled... a thorn out of my finger."
+*(Kris's hand begins to visibly tremble, fighting back rising panic as Noelle presses even closer.)*
+Noelle: "Then you said..."
+Noelle: "You said... you said that when I saw you again..."
+Noelle: "You said... not to mention you did any of this... or..."
+*SOUL Action Choice*
+[Player Choice: ♥ Do Nothing *(Stay hidden behind the TV)]
+*(The SOUL remains tucked behind the screen, making no move toward Kris.)*
+Noelle: "You said... not to mention you did any of this... or..."
+*(Kris's arm shakes violently. Suddenly, the soft music cuts dead—Kris lunges forward with desperate urgency and claps a hand firmly over Noelle's mouth, silencing her before another word can escape.)*
+Noelle: "?"
+*(Noelle freezes, her eyes wide with confusion over Kris's trembling fingers. After a suffocating beat of silence, Kris slowly lowers their hand.)*
+Noelle: "Kris, it's okay! It's just us!"
+Noelle: "You just said not to mention any of that..."
+Noelle: "Because it'd get... heard."
+*(Hearing those words, Kris's arm begins convulsing with terror. Before Noelle can continue, Kris snaps their hand back over her mouth in sheer panic, holding it there for a tense second before pulling away again.)*
+Noelle: "... Kris... Kris, it's okay, it's just us."
+*(Kris is shaking uncontrollably, glancing toward the shadows of the room. Suddenly, Kris grabs Noelle firmly by the arm and hauls her upright.)*
+Noelle: "K... Kris!? Kris, what are you..."
+*(Kris yanks Noelle off the sofa and bolts across the bedroom floor, dragging her out into the hallway in a frantic rush and slamming the door shut behind them—leaving the SOUL behind in the empty room.)*
+[Player Choice: `[##Tag Chapter-4-Aborted-Weird Route##]`]
+[Player Choice: `[DENIED — Please load Weird_Route / SIDE_B databank to access]` *(Approach and re-possess Kris)]
+*(Re-possession locked. Continuing the thorn sequence requires loading the Weird_Route / SIDE_B databank.)*
+[Player Choice: Please don't]
+Noelle: "..."
+Noelle: "(... I guess... I guess I shouldn't.)"
+Noelle: "(I mean, I know you didn't say anything, but...)"
+Noelle: "(I guess let's just leave it at...)"
+Noelle: "(I'm glad you're back.)"
+*(The screen fades to black as the ominous tension dissipates—the Weird Route is aborted. Kris leaves the room, and the SOUL slips back into the vents.)*
+*Post-Extraction Transition*
+[Player Choice: ♥ *(Normal Route / Default)]
+*(Suddenly, Kris's body jerks. They reach into their chest and rip out the SOUL/Player.)*
+*(Kris shoves the SOUL into a wrapped gift box sitting in the corner of the room. The SOUL/Player escapes through the ventilation grate in the wall.)*
+*(If Weird Route was aborted via **Do Nothing** — Kris fled with Noelle)*
+*(After escorting Noelle downstairs to the kitchen, Kris returns alone to Noelle's bedroom, retrieves the SOUL from behind the TV, and shoves it into the wrapped gift box in the corner as originally planned. The SOUL/Player escapes through the ventilation grate in the wall.)*
+*(If Weird Route was aborted via **Please don't)*
+*(Having already slipped back into the vents after Kris left the room, the SOUL remains inside the mansion's ventilation system.)*
 
 [Scene: Obj Vent Gameplay]
+*(Kris shove the SOUL into a wrapped gift box sitting in the corner of the room. SOUL/Player escapes through the ventilation grate in the wall.)*
 *(The Player controls the SOUL through the mansion's ventilation system. Top-down perspective. Visibility limited to a small circle of light around the SOUL.)*
 *(Eventually SOUL reaches the single opened vent. Disabling breaker panel in the basement.)*
 *(Power cut. The lights go out throughout the mansion.)*
@@ -2496,28 +2723,166 @@ Susie: "(Kris, let's try and find that Axe if we can...)"
 *(Select an object: LancerCookie, TensionBit, ReviveMint, DogDollar, DeluxeDinner, TVSlop, Rhapsotea, Darker Candy, Scarlixir.)*
 *(Kris tosses 220 Dark Dollars into the fountain. The Fountain now holds $240.)*
 *(...? The money you threw split the stream of the waterfall!)*
-*(Kris navigates a maze of floating books and platforms.)*
+
+[Scene: Obj Dw Church Darkmaze]
+*(Kris, Susie, Ralsei, and the Old Man step into a pitch-black labyrinth inside the Dark Sanctuary, illuminated only by small pools of light trailing each character.)*
+*(If Kris tries to walk back toward the entrance:)*
+Susie: "Get back here dumbass!"
+*(Later in the maze, if Kris tries to leave again:)*
+Susie: "Get back here dumbass, I can hear you leaving!"
+*(Navigating through the darkness, the group pauses at a junction.)*
 Susie: "Damn, another stupid maze."
 Susie: "Hey old man, which way to your study?"
+*(The Old Man glances around—right, left, up—stroking his beard thoughtfully.)*
 Old Man: "Hmm-a-rmm..."
 Old Man: "Left! Left, it was."
-*(Kris goes left.)*
+*(The Old Man hurries off to the left, followed by Susie and Ralsei. Kris follows them into the left corridor, only to hit a dead end.)*
 Old Man: "Hmm... could've sworn it was here. Let's try... up."
+*(The Old Man walks back to the right to head upward.)*
 Susie: "(I'm gonna be sworing if he can't figure this out...)"
-*(Kris finds a treasure chest.)*
-*(You opened the treasure chest.)*
-*(Inside was nothing.)*
+*(Susie and Ralsei trail after him. The party heads up into the upper section of the dark maze, where glowing tiles reveal a path.)*
+Old Man: "Left here... oh, it was left here."
+*(The Old Man heads off to the left again.)*
+Susie: "..."
+Susie: "I'm going right."
+*(Fed up, Susie turns and walks off to the right. Ralsei hesitates for a moment, looking down before hurrying after Susie.)*
+
+[Scene: [Branch A: Following The Old Man To The Upper-Left Dead End]]
+*(Kris steps onto the glowing tile and follows the Old Man's path to the far upper-left.)*
+Old Man: "Oh, ya went this way. Hmm, hmm."
+Old Man: "Y'know, I've got a mighty hunch this ain't the right way."
+Old Man: "... Though, I do like goin' the wrong way."
+Old Man: "You get better ideas that way."
+Old Man: "Now, what d'ya you think? Where do we go? No wrong answer."
+*Where do we go?*
+[Player Choice: ♥ Further Left]
+Old Man: "Makin' your own path, I see. Respect, respect."
+Old Man: "Well, let's go on!"
+*(The Old Man walks further left toward a hidden treasure chest. If Kris talks to him beside the chest:)*
+Old Man: "Hmm, a treasure, is it? Here, why don't you take it?"
+*(Kris opens the treasure chest. Inside was nothing.)*
 Old Man: "Well now... suppose there ain't much after all."
 Old Man: "But even if your path don't lead nowhere..."
 Old Man: "Least you got some exercise goin' down it. Geh heh heh."
+*(The Old Man chuckles and walks off to the right, disappearing into the dark.)*
 *(For some reason you felt healthier to a minuscule degree.)*
 *(Your Max HP increased by 1.)*
-*(Kris finds another chest.)*
+[Player Choice: Susie]
+Old Man: "You're a good pal, ain't ya. Keepin' an eye on your friend."
+Old Man: "You helpin' her stay out of trouble?"
+*Are you helping her stay out of trouble?*
+[Player Choice: ♥ Stay out of trouble]
+Old Man: "Geheh. C'mon, no need to mumble."
+Old Man: "She's trustin' you, alright? Just keep it in mind."
+[Player Choice: Increase amount of trouble]
+Old Man: "Aha, now there's some confidence."
+Old Man: "Everyone makes trouble when they're young."
+Old Man: "It's more alarmin' to me if someone doesn't!"
+Old Man: "... You three must have some terrific adventures! Geheheh."
+[Player Choice: Back Down]
+Old Man: "There's no harm in lookin' back. You mighta missed something."
+Old Man: "But, when you finally turn forward once again..."
+Old Man: "Don't be shocked if the world has changed."
+[Player Choice: Nowhere]
+*(Normal / Aborted Route:)*
+Old Man: "Nowhere, eh?"
+Old Man: "I'm sure you'll get there eventually..."
+Old Man: "So what's the rush?"
+SYSTEM: [NOTE: Only triggers if `scr_sideb_active()` is true (Active Weird Route).]
+SYSTEM: [START: SIDE_ROUTE_DARKMAZE_NOWHERE]
+Old Man: "Nowhere..."
+Old Man: "Your words just now, 's got a peculiar ring to 'em."
+Old Man: "I can tell... you're havin' some relationship trouble, ain't ya."
+Old Man: "I've seen it all, y'know. At your age..."
+Old Man: "If things go cold, you might think your whole world's endin'."
+Old Man: "But y'know, things go on. You'll grow up..."
+Old Man: "Just keep livin'. Everything will be all right, sooner or later..."
+SYSTEM: [END: SIDE_ROUTE_DARKMAZE_NOWHERE]
+*(After answering, the Old Man bids Kris farewell and walks away into the darkness.)*
+
+[Scene: [Branch B: Following Susie & Ralsei To The Right — The Candy Bowl]]
+*(Heading right through the dark, Kris finds Susie digging into a candy bowl while Ralsei watches nervously.)*
+*(Talking to Susie:)*
+Susie: "Dude, the old man was wrong."
+Susie: "This is totally the right way."
+Ralsei: "Umm, Susie... I don't think you should take that many..."
+*(Talking to Ralsei:)*
+Ralsei: "..."
+*(Kris inspects the candy bowl.)*
+*(A container of candy. It says "Please take one.")*
+*Take a candy?*
+[Player Choice: ♥ Take One]
+*(First time:)*
+*(You took a candy. You got **Darker Candy**.)*
+*(If inventory is full: You checked if you have room in your pockets for even a Candy. This involved taking every item out of your pocket and looking at it. You don't have room. Also, you looked like a nerd.)*
+*(Taking a second candy:)*
+*(You put your hand in the bowl of candy...)*
+*(... huh!? The center of gravity has shifted...!)*
+*(The candy bowl tips over and shatters on the floor, scattering candy everywhere. Susie and Ralsei jump back in shock.)*
+Susie: "Kris, you greedy dumbass."
+*(Susie walks over to the pile of spilled candy and crouches down.)*
+Susie: "Now we have to eat them off the ground."
+*(Susie begins furiously eating candy off the floor. If Kris talks to Ralsei:)*
+Ralsei: "Umm..."
+Susie: "Ralsei stop being such a wimp and help!"
+Susie: "Like, at least pretend to eat the candy or something!"
+Ralsei: "Umm, got it...!"
+*(Ralsei sits down beside the pile and begins unwrapping candies. Talking to Ralsei again:)*
+Ralsei: "I'm... just concentrating on unwrapping them..."
+*(Talking to Susie while she eats:)*
+Susie: "This is all because we didn't eat it faster."
+*(Kris can also kneel down and eat candy off the ground with them.)*
+[Player Choice: Don't take any]
+*(Seems like an inherently unstable situation.)*
+*(Elsewhere in the dark maze, inspecting a mysterious figure/cup yields a bizarre outburst:)*
+*(Back, you zombie!)*
+*(Your beastly existence offends m'lady!)*
+*(I don't have a m'lady yet, but if I did, she would be offended!)*
+*(Inspecting again: I sure hope a m'lady sees me doing this!)*
+*(Kris also finds a treasure chest in the maze.)*
 *(You opened the treasure chest.)*
 *(Inside was AbsorbAx.)*
 *(AbsorbAx was added to your WEAPONS.)*
 *[Item Description]*
 AbsorbAx: "A long, curved axe with an indent. Scoop up HP when you attack. [Susie +3 ATK, Vampire ability]."
+
+[Scene: Obj Dark Sanctuary Maze Guei Ambush]
+*(Kris solves the dark sanctuary's piano puzzle. With a chime, the darkness lifts, illuminating the entire room. Susie, Ralsei, and the Old Man regroup near the eastern passage, where a **Guei** lurks right behind them.)*
+*(If Kris solved the puzzle early before exploring the whole maze:)*
+Susie: "Hey, old frog dude. Looks like you were wrong."
+Susie: "The way through's over here!"
+*(Otherwise:)*
+Susie: "Damn, took long enough."
+Susie: "The hell didn't we go this way in the first place?"
+*(The Old Man bursts into hearty laughter.)*
+Old Man: "Ah, what a relief you found the right way!"
+Old Man: "... this nice young fellow behind us was just raring to go through!"
+Susie: "Nice young... huh?"
+*(Susie and Ralsei turn around, jumping in shock as they spot the Guei right behind them.)*
+Susie: "H-hey, wait a sec--!"
+*(Battle begins against **Guei**!)*
+*(After the battle ends, the Old Man laughs heartily.)*
+*(If Guei was spared / resolved peacefully:)*
+Old Man: "Phew! That was a hoot!"
+*(If Guei was defeated violently:)*
+Old Man: "Whew! That sure was a trip!"
+Old Man: "Though... wonder if you had to be so rough on those critters."
+Susie: "It's a battle, the hell you think's gonna happen?"
+Ralsei: "Kris doesn't seem to think it's a priority now, so..."
+Old Man: "Suppose that's right, suppose that's right..."
+*(The Old Man turns toward the right exit, then pauses and gives a polite bow.)*
+Old Man: "Well now, I think I can find the way back from here."
+Old Man: "By the by, I'm running a little shop from my study, so..."
+Old Man: "If you ever find your way there, feel free to have me at your service!"
+Susie: "Are you for real? After all THAT?"
+Susie: "Going to YOUR study is the last thing we're EVER gonna do."
+Susie: "Got it?"
+*(The Old Man strokes his beard calmly.)*
+Old Man: "Hmm, I see, I see. Well, thank you."
+Old Man: "Bye for now!"
+*(The Old Man walks off to the right and disappears from sight.)*
+Susie: "... boy, that was annoying."
+*(Susie and Ralsei rejoin Kris as the ambient sanctuary music resumes.)*
 
 [Scene: Obj Dark Sanctuary Battle Bibliox]
 *Bibliox opens up!*
@@ -2781,14 +3146,139 @@ SheetMusic: "Music that Susie attempted to transcribe. USE it to read it."
 *[Item Description]*
 ClaimbClaws: "Claws so small they conveniently can't be seen. Use them to climb up obvious walls."
 
+[Scene: Obj Dw Church Waterfalltearoom]
+*(Kris, Susie, and Ralsei burst into a quiet, dimly lit waterfall tearoom inside the Dark Sanctuary, catching their breath after fleeing from the pursuing entity. Gerson stands calmly nearby.)*
+Gerson: "What are we running from?"
+Susie: "There was... that thing... you know..."
+*(Gerson turns toward them as Susie glances right, suddenly letting out a loud laugh, joined shortly by Gerson's hearty chuckle.)*
+Gerson: "Y'know, I was just about to have some tea."
+Gerson: "Feel free to join me if you like!"
+Susie: "Uhh, sure!"
+*(Gerson walks over to the long tea table and takes his place near the chairs. When the party approaches the table, Gerson invites them to sit down.)*
+*Join Gerson for tea?*
+[Player Choice: ♥ Sure / We already had tea *(Proceed to Tea Party)]
+Susie: "We already had tea. This afternoon."
+Gerson: "Right. That was the afternoon tea. The relaxation tea."
+Gerson: "This is the midnight tea. That stuff that sets your heart and mind afire..."
+Gerson: "Ready for a long night's journey sittin' at your desk."
+Gerson: "... it ain't for the faint of heart."
+Ralsei: "Umm, what's... in it?"
+Gerson: "Chamomile, mostly. ... And what else, what else."
+Gerson: "Oh right. Water."
+Gerson: "Geheheheh eheheh!!!"
+Ralsei: "(Well, at least it seems safe to drink...)"
+*(Alternative: **Yeah, sure** — `con == 10`)*
+Susie: "Sure, why the hell not."
+*(Alternative: **No** — `con == 25`)*
+Susie: "Yeah, it would be cool but we got stuff to do."
+Gerson: "Geh heh, alright! Guess I won't have any either!"
+*(Gerson chuckles and walks off toward the lower exit, leaving the tearoom. The party skips the tea party.)*
+*(Everyone takes a seat around the table—Ralsei on the left, Kris at the upper-left, Gerson beside them, and Susie on the right. Susie grabs her teacup and takes a sip, looking pleasantly surprised. Gentle, reflective music begins to play.)*
+Gerson: "So, you three have had a mighty journey so far, have you?"
+Susie: "Uh... Yeah. I guess you could say that."
+*(Ralsei smiles warmly over his cup as Gerson leans into the conversation.)*
+Gerson: "Well now, how about telling me about your adventures?"
+Susie: "Uh..."
+Susie: "(Hey Ralsei, would it be okay to tell him that...?)"
+Ralsei: "(I don't see why not...)"
+Susie: "Sure, all right then, listen up!"
+*(Susie sets her cup down with a soft clink. The screen fades to black as time passes.)*
+*(Susie animatedly explained all of your adventures so far...)*
+*(When the scene fades back in, the utensils and sugar cubes across the table are scattered in a chaotic mess.)*
+Susie: "... and now we're here! Pretty awesome, huh!?"
+*(Gerson bursts into laughter.)*
+Gerson: "Geheheh! Yes, what an excellent tale."
+Ralsei: "I especially liked the part where you acted out the battles..."
+Ralsei: "...using the silverware and sugar cubes."
+Susie: "Hey, how else is he gonna know how cool we were?"
+*(Ralsei starts laughing, and soon Susie and Gerson join in together. After the laughter dies down, Susie grabs her cup, takes one last sip, and sets it back on the table.)*
+Susie: "... Well, thanks for the tea, old man."
+*(Susie hops off her chair and strikes a confident pose.)*
+Susie: "We gotta go get back to our hero stuff."
+Gerson: "Will ya come by my study later?"
+Susie: "Yeah, sure. Not like we got a choice."
+*(Susie scratches the back of her head, turns around, and walks out of the tearoom through the bottom exit, leaving Kris, Ralsei, and Gerson at the table.)*
+Gerson: "..."
+Gerson: "Ain't no better story than one told with sparkling eyes."
+Gerson: "She ain't got no fear, that one. Doubt, irony, that's what poisons your story..."
+Gerson: "That, and too much predictability."
+*(Gerson turns his gaze toward Ralsei, who looks up in surprise.)*
+Gerson: "So, young man... What do you think happens next?"
+Ralsei: "H... huh?"
+Ralsei: "I... I guess we'll... just have to see."
+Gerson: "Hmm, hmm."
+*(Gerson stands up, picks up the teapot, and walks over to Ralsei's side of the table, pouring a fresh cup of steaming tea and setting it down in front of him.)*
+Gerson: "Drink up. It's still hot now."
+Ralsei: "... thank you."
+*(Ralsei reaches for the cup and takes a quiet sip. Gerson then looks over at Kris.)*
+Gerson: "You, I noticed you haven't touched your tea yet."
+Gerson: "... Close your eyes."
+*(Kris closes their eyes. The screen fades completely to black, leaving only voices and sounds in the darkness.)*
+SYSTEM: [NOTE: Only triggers if `scr_sideb_active()` is true (Active Weird Route). Skipped on Normal / Aborted routes.]
+Gerson: "... You're really just going through the motions, huh?"
+Gerson: "Something tough's going on with you. ... I can tell that sorta thing."
+Gerson: "And now, you still gotta go through your day. Still gotta talk, fight, do homework..."
+Gerson: "I bet it all feels pointless, don't it. It's almost an insult that the earth's still turnin'."
+Gerson: "... but don't you give up. Even if you gotta do those motions..."
+Gerson: "Trying to find something, anything in them, that means a little something... ya hear?"
+*(A soft thud echoes on the table in front of Kris.)*
+*Keep your eyes closed — Choose what to take*
+[Player Choice: ♥ Drink the tea *(Normal Route / `con == 50`)]
+*(You sipped the tea. ... it's very sweet.)*
+*(You drank it slowly, feeling a warmth spread across your body...)*
+*(Until, only a thin, sickly syrup was left cold at the bottom.)*
+Gerson: "That's the nice thing about tea. You can always count on it, geheheh..."
+Gerson: "Right, young man?"
+Ralsei: "Yes... Yes, that's right."
+Ralsei: "Kris, whenever you want, I can make you tea as well, with lots of sugar..."
+Ralsei: "No, even... I mean, even if you don't especially ask for it...!"
+Ralsei: "And..."
+[Player Choice: Refuse tea / Eat the apple *(Alternative / `con == 60`)]
+Gerson: "... Well, if tea's not your fancy, how about..."
+Gerson: "(Shine... shine...)"
+Gerson: "How about an apple?"
+*(... You heard something being placed in front of you.)*
+*(...)*
+*(...)*
+Ralsei: "Umm, Kris...? Here, um... I'll... I'll help!"
+Ralsei: "Here, umm, I'm holding it in front of your..."
+*(Your teeth lurched forward to bite the apple.)*
+*(A sweet sensation spread through your mouth...)*
+Ralsei: "That's right! Just take a bite, Kris..."
+*(Normal Route outcome:)*
+*(Each time you felt a new piece of the apple, your teeth would bite it...)*
+*(... until nothing was left but the core.)*
+SYSTEM: [START: SIDE_ROUTE_APPLE_CORE]
+SYSTEM: [NOTE: Only triggers if `scr_sideb_active()` is true (Active Weird Route).]
+*(The music cuts out completely. In the darkness, Kris bites into the apple rapidly, faster and faster.)*
+Ralsei: "Ahh, Kris! D-Don't eat so fast...!"
+*(Rapid, frantic crunching echoes in the dark.)*
+Ralsei: "Kris, don't eat the--"
+*(Crunch—crack!)*
+*(Crunch—crack!)*
+*(Your teeth clenched into something small and hard... crack!)*
+*(... A bitter taste spread through your mouth.)*
+*(Crunch!)*
+*(Damage sound.)*
+Ralsei: "... don't, eat the core, Kris... haha."
+*(... You felt a handkerchief wiping your face.)*
+Ralsei: "... Kris..."
+Ralsei: "You can, um, open your eyes... you know."
+SYSTEM: [END: SIDE_ROUTE_APPLE_CORE]
+*(The darkness fades back into the quiet tearoom. The teapot sits back on the table, and Gerson is completely gone.)*
+Ralsei: "Huh? When did, um, the old man leave?"
+*(Kris stands up from their chair, followed quickly by Ralsei.)*
+Ralsei: "Anyway, let's go, Kris."
+*(Kris and Ralsei walk down toward the bottom exit and leave the tearoom, heading out toward the Money Fountain.)*
+
 [Scene: Obj Dark Sanctuary Ancestor Statue]
-*(The party enters a room where a large group of Darkners are gathered around a statue.)*
-Ralsei: "Shh!"
-Ralsei: "This is a statue of our holy ancestor."
-Ralsei: "A shame we could not meet..."
-Ralsei: "What brilliant sermon of peace might we have heard?"
-Susie: "Our holy ancestor...!"
-Susie: "Our holy ancestor."
+*(The party enters a room where a large group of robed Darkners known as Wafers are gathered around a stone statue of an Organikk.)*
+Wafer: "Shh!"
+Wafer: "This is a statue of our holy ancestor."
+Wafer: "A shame we could not meet..."
+Wafer: "What brilliant sermon of peace might we have heard?"
+Wafer: "Our holy ancestor...!"
+Wafer: "Our holy ancestor."
 *(It's some kind of statue.)*
 *(Kris finds a treasure chest behind the statue.)*
 *(You opened the treasure chest.)*
@@ -3157,18 +3647,37 @@ Susie: "C'mon."
 *(Reading in the dark is bad for your eyes.)*
 *(It's a bowl of blessed water with a motion sensor to stop cats from drinking it.)*
 *(It's not clear what happened to the water.)*
-*(... what are these candles with peoples' names for, anyway?)*
+*(Kris inspects the altar of prayer candles with peoples' names written on them.)*
+Susie: "... what are these candles with peoples' names for, anyway?"
 Susie: "... it IS birthdays, right...?"
+*Choose an option*
 [Player Choice: That's right.]
-[Player Choice: ♥ Prayer]
 Susie: "Obviously. Heh heh..."
 Susie: "... Okay, quit smiling, dumbass. What's the real answer?"
-[Player Choice: Pray for Asriel]
+[Player Choice: ♥ Prayer]
+Susie: "Huh. Prayer..."
+Susie: "... So what, you like, wish for good stuff to happen to 'em?"
+Susie: "Well, who're you gonna pray for?"
+*Who will you pray for?*
 [Player Choice: ♥ Pray for Susie]
-[Player Choice: Pray for Noelle]
-[Player Choice: Do nothing]
 *(You clasped your hands tightly, took a deep breath, and said her name.)*
 Susie: "... Hey, don't pray for me, dumbass! I don't need it!"
+[Player Choice: Pray for Noelle]
+*(Normal / Aborted Route:)*
+*(You weakly clasped your hands together and prayed for Noelle... and her dad.)*
+Susie: "... Yeah. Hope her dad gets better soon."
+SYSTEM: [START: SIDE_ROUTE_PRAY_NOELLE]
+SYSTEM: [NOTE: Only triggers if `scr_sideb_active()` is true (Active Weird Route).]
+*(Instead of praying, Kris suddenly lashes out and kicks the candles over in a fit of anger.)*
+Susie: "H-hey, what the hell was that for?!"
+SYSTEM: [END: SIDE_ROUTE_PRAY_NOELLE]
+[Player Choice: Pray for Asriel]
+*(You clasped your hands together and prayed for your brother, Asriel.)*
+Susie: "... Your brother, huh?"
+Susie: "Bet he's doing fine at college."
+[Player Choice: Do nothing]
+*(Kris stands silently in front of the candles without praying.)*
+Susie: "... Not gonna bother? Fair enough."
 *(It's a fire extinguisher.)*
 *(Guess they use that to put out the candles?)*
 
@@ -3219,7 +3728,7 @@ Susie: "... let's look somewhere else."
 *"Hope comes to those who believe. And for those that cannot..."*
 *"... May our hope shine so brightly..."*
 *"... That they, too, may keep shelter from the dark."*
-*(Kris checks the keyboard.)*
+*(Kris checks the keyboard in the choir room.)*
 *(It's a keyboard. It has settings to sound like either a piano or an organ.)*
 Susie: "... Y'know, when you played piano earlier... it was..."
 Susie: "Okay, it was actually kinda cool. I mean that."
@@ -3228,7 +3737,9 @@ Susie: "If you were playing every week."
 Susie: "I might actually wanna go to church."
 Susie: "..."
 Susie: "That... Kinda reminds me of something."
-Susie: "Listen (it might be long)."
+*Choose an option*
+[Player Choice: ♥ Listen (it might be long)]
+*(The screen fades completely to black as Susie begins to speak quietly.)*
 Susie: "So... In one of the places I used to live, there was like..."
 Susie: "There was this plaza... and they put this public piano in it."
 Susie: "So I started playing it. Thinking, y'know, it might be fun."
@@ -3239,47 +3750,89 @@ Susie: "They told me I wasn't... allowed to play it."
 Susie: "So I backed off."
 Susie: "And then... They let somebody else play."
 Susie: "... someone better."
+Susie: "..."
 Susie: "I don't know... I don't know why I expected I'd be able to play it."
 Susie: "... Is what I thought... then."
+Susie: "..."
 Susie: "That night, when no one else was around..."
-Susie: "... I..."
+Susie: "... I came back."
 Susie: "And you know what I did?"
 Susie: "... I smashed it."
 Susie: "Yeah... I smashed the piano."
-Susie: "I... don't even really know if I broke it, but..."
+Susie: "... I... don't even really know if I broke it, but..."
 Susie: "I hit it as hard as I could. Hard enough to do some damage."
 Susie: "... and I ran."
 Susie: "... A week ago, if I knew you did piano..."
-Susie: "I probably would've just hated that about you."
+Susie: "... I probably would've just hated that about you."
 Susie: "But now..."
 Susie: "I kinda... just wanna hear you play."
+*(The room fades back into view. Susie glances sideways at Kris, then looks down awkwardly.)*
 Susie: "... Damn... I got weird there for a second."
 Susie: "Probably made you want to stop playing even more, huh."
-[Player Choice: I'll never play again]
-[Player Choice: ♥ I'll play again someday]
-[Player Choice: If you play too]
+*Respond to Susie*
+[Player Choice: ♥ If you play too]
+*(Susie blinks in surprise before letting out a small laugh.)*
+Susie: "... huh?"
 Susie: "... heh, yeah... yeah, sure."
 Susie: "... If you teach me or something..."
 Susie: "Let's do it. Someday."
 Susie: "... yeah. I liked playing the drums."
 Susie: "Can't really screw it up, y'know? It's just hitting stuff."
+[Player Choice: I'll play again someday]
+*(Normal / Aborted Route:)*
+Susie: "... heh, really?"
+Susie: "You actually... sounded pretty confident."
+Susie: "Guess you like surprising people you can play, huh?"
+Susie: "... that's nice."
+SYSTEM: [START: SIDE_ROUTE_CHOIR_CONFIDENT]
+SYSTEM: [NOTE: Only triggers if `scr_sideb_active()` is true (Active Weird Route).]
+Susie: "... why do you sound so... mad?"
+Susie: "If anyone's stopping you from playing or something..."
+Susie: "... I'll clock 'em for ya."
+SYSTEM: [END: SIDE_ROUTE_CHOIR_CONFIDENT]
+[Player Choice: I'll never play again]
+*(Normal / Aborted Route:)*
+Susie: "... huh? What did you say? You were coughing..."
+Susie: "..."
+Susie: "You shouldn't be afraid to play."
+Susie: "You can... actually do it. heh."
+SYSTEM: [START: SIDE_ROUTE_CHOIR_BITE]
+SYSTEM: [NOTE: Only triggers if `scr_sideb_active()` is true (Active Weird Route).]
+*(The screen snaps to pitch black. A sharp crunch echoes in the dark as Kris bites down hard on their own hand.)*
+Susie: "Hey, Kris! Kris!"
+*(The room fades back in. Kris stands with their head bowed as Susie stares at them in shock.)*
+Susie: "... what happened? You started saying something..."
+Susie: "... then you like, bit the hell out of your hand."
+Susie: "Damn, that's gonna bruise..."
+Susie: "..."
+Susie: "... Damn, I... shouldn't of told that story."
+Susie: "Forget it. Heh."
+SYSTEM: [END: SIDE_ROUTE_CHOIR_BITE]
+[Player Choice: Not now]
+*(Susie pauses for a long moment before looking away.)*
+Susie: "... yeah. Not now."
 *(It's a set of bells of different sizes.)*
 Susie: "Look. I know you want to mess with these... But..."
 [Player Choice: ♥ Mess with them]
 [Player Choice: Don't]
-*(Ding!)*
+*(Ding, ding, ding!)*
 *(The wardrobe is full of choir robes... There's even one in your size.)*
 Susie: "Damn, why don't we get to wear these?"
 Susie: "... What, I would have to sing or something?"
 Susie: "... Hey, why don't they just let me play the drums? Heheh."
-*(It seems to lead to a small closet...)*
+*(Kris checks a small closet door at the back.)*
+*(It seems to lead to a small closet... Check inside?)*
 [Player Choice: ♥ Open]
 [Player Choice: Don't]
-Susie: "What the hell?"
+*(As Kris opens the door, lightning flashes outside the windows with a crack of thunder, briefly illuminating a massive, towering silhouette standing inside the dark closet. Susie jumps back in shock.)*
+Susie: "What the hell is that?!"
+Susie: "..."
 Susie: "Oh, I bet that's just Jack... whoops."
 Susie: "Maybe he's a Halloween decoration? There's other creepy stuff too."
 Susie: "He's big. Guess we might not be able to take him back tonight."
+*(Susie pulls the closet door shut.)*
 Susie: "Jack is in there... Guess we can get him tomorrow or something."
+*(Kris returns to the Grand Door.)*
 *(Kris returns to the Grand Door.)*
 *(Susie looks like she has an idea...)*
 [Player Choice: ♥ Listen to it]
@@ -3445,6 +3998,92 @@ Susie: "I..."
 Susie: "Kris, I... I've gotta find the next one!"
 Susie: "You, uh... you can stay here!"
 *(Susie runs off ahead, leaving Kris alone.)*
+
+[Scene: Obj Dw Churchb Roots]
+*(Stepping into the long mossy stained-glass corridor to the right and entering the 100th window from the left, Kris enters a secluded room containing a glowing prophecy panel titled **ROOTS**—depicting a house between two trees—and a branch-masked Organikk philosopher standing at the far end.)*
+Organikk Philosopher: "I heard something in between. Something in between."
+Organikk Philosopher: "It was mixed up."
+Organikk Philosopher: "[Scrambled words, randomly shuffled upon each interaction:]* "Lost where the forest would grow, the children followed the pointed tail.""
+Organikk Philosopher: "The poor children!"
+
+[Scene: Obj Dw Churchb Man]
+*(After exiting and re-entering the 100th window room eight times in a row, the room shifts into a sterile, hospital-like reception area.)*
+*(A tiny Mini-Rudinn sits behind a desk acting as a secretary, alongside a sink, a closed door, and a set of double doors leading into a darkened room.)*
+*(Kris talks to the Mini-Rudinn secretary.)*
+Mini-Rudinn: "KRIS, THERE YOU ARE. THE PATIENTS ARE WAITING FOR YOU."
+*(Talking again:)*
+Mini-Rudinn: "YES, I KNOW I'M QUITE SMALL FOR A SECRETARY."
+Mini-Rudinn: "BUT, KNOCKOFFS DON'T HAVE THE RIGHT TO COMPLAIN..."
+*(Kris checks the side door.)*
+*(It seems to be occupied.)*
+*(Kris checks the sink.)*
+*(It's a sink.)*
+*(It would be ridiculous if you painted something and there was nowhere to wash your hands.)*
+*(Kris steps through the double doors into the darkened room, their silhouette turning pitch-black in the shadows. Inside stands a lone tree, an easel where someone is painting, and a mysterious figure.)*
+*(Kris inspects the tree.)*
+*(He is behind the tree...)*
+*(Kris steps behind the tree.)*
+*(Well, there is a man here.)*
+*(Well, he seems to be pointing at something and nodding.)*
+*(A blank canvas appears nearby.)*
+*(Kris talks to the person painting at the other easel.)*
+Art Club Member: "Oh...! I'm sorry. I was so into drawing I didn't notice you!"
+Art Club Member: "Are you here for Art Club?"
+Art Club Member: "Right, this is where we draw pictures, and don't kill each other!"
+Art Club Member: "... What am I drawing? Oh, don't look. I'm not finished yet..."
+*(Talking again:)*
+Art Club Member: "How did I get here? Hmm..."
+Art Club Member: "I can't say I remember."
+Art Club Member: "... I was in such a rush, I didn't look where I was going at all!"
+*(Kris inspects the other easel.)*
+*(Someone seems to be making a painting of a tree.)*
+*(However, strangely, it seems that they haven't drawn the bark yet.)*
+*(Kris inspects the blank canvas.)*
+*(Well, there is a canvas here.)*
+*(Will you draw?)*
+*Will you draw?*
+[Player Choice: ♥ Yes]
+*(The room fades completely to pitch black.)*
+*(Kris picked up a pencil.)*
+*(They began by sketching what they had seen behind the tree.)*
+*(But, as they sketched, the line began to err, as if the pencil had lost its way.)*
+*(So they started again, drawing over the lines they had already made.)*
+*(Many times, they would suddenly halt, or the pencil drifted into a new drawing...)*
+*(So, they started over, over, over again.)*
+*(Through many repetitions, their movements became faster and smoother...)*
+*(... until without looking, they had completed a sketch in a single, wild line.)*
+*(...)*
+*(In the end, as a result of layering the sketches on top of each other...)*
+*(... The surface of the canvas was nothing more than a monochrome smear.)*
+*(...)*
+*(Next, a tree was painted over it...)*
+*(... painted over everything...)*
+*(... leaving nothing but a simple still life.)*
+*(... After all, there wasn't anything to look at in the room besides a single tree.)*
+*(...)*
+*(Kris got up. It seemed the painting was complete.)*
+*(...)*
+*(But, their hand, smudged with graphite...)*
+*(... was still moving, as if to trace some unseen shape.)*
+*(An Egg was picked up from a nearby easel.)*
+*(The darkness lifts. The man, the Art Club Member, and the canvases have all vanished.)*
+[Player Choice: No]
+*(You admired the texture of the canvas.)*
+*(Kris inspects the tree again.)*
+*(Well, there is not a man here.)*
+*(Kris returns to the hospital reception room and washes their hands at the sink.)*
+*(It's a sink.)*
+*(You ran water over your hands, and dried them.)*
+*(Between your fingers, a faint grey crease glittered stubbornly.)*
+*(... You can never wash it all away.)*
+*(Checking the sink again:)*
+*(It's a sink.)*
+*(Kris talks to the Mini-Rudinn secretary on the way out.)*
+Mini-Rudinn: "WELL? HOW DID THE SESSION GO?"
+Mini-Rudinn: "THEY SAY ART IS THERAPEUTIC."
+Mini-Rudinn: "... WHICH ONE OF YOU WAS THE PATIENT, ANYWAY?"
+*(Talking again:)*
+Mini-Rudinn: "WELL, YOU GOT PAID, DIDN'T YOU?"
 
 [Scene: Obj 2Nd Sanctuary Gallery]
 *(Kris follows the path Susie ran down, arriving at an archaeological gallery.)*
@@ -4141,10 +4780,6 @@ Ralsei: "If we can do that, then..."
 *(Ralsei looks around.)*
 Ralsei: "Kris, w... where's Susie?"
 *(Susie runs back in.)*
-Ralsei: "SUSIE"
-Ralsei: "[Horrified face]* SUSIE, WAIT!!"
-*(Kris and Ralsei follow her.)*
-SYSTEM: [NOTE: SUSIE BROKE THE LAST PROPHECY. PLAYERS WILL NEVER SEE THE SPECIFIC ENDING OF THE PROPHECY. ONLY SUSIE, RALSEI AND THE KNIGHT KNOW THE FINAL TRAGEDY (also Kris potentially knowing the ending). IT IS HEAVILY IMPLIED THAT SOMETHING TERRIBLE HAPPENS, GIVEN THAT THE DELTA RUNE TRIANGLE IS SHATTERED IN HALF EXACTLY ON SUSIE'S SIDE.]
 
 [Scene: Obj Prophecy Break]
 *THE LAST PROPHECY. THE STORY'S END.*
@@ -4152,12 +4787,12 @@ SYSTEM: [NOTE: SUSIE BROKE THE LAST PROPHECY. PLAYERS WILL NEVER SEE THE SPECIFI
 *THE FINAL TRAGEDY UNVEILS.*
 *(The final stained-glass window floats in the void. It depicts the end of the prophecy, featuring the DELTA RUNE symbol.)*
 *(Susie stands in front of it, her eyes wide with horror.)*
-Ralsei: "[Horrified face]* SUSIE, DON'T LOOK--"
+Ralsei: "[Horrified face]* * SUSIE, DON'T LOOK--"
 *(Susie clenches her fist. She punches the stained-glass window with all her might.)*
 *(CRASH!)*
 *(Ralsei runs up to her. He looks at the shattered glass, his eyes widening in absolute horror as he realizes what she just saw.)*
-Ralsei: "S-Susie, I'm sorry, I-"
-Ralsei: "I'm sorry, I--"
+Ralsei: "S-Susie, I'm sorry, I--"
+Ralsei: "I, I'm sorry, I--"
 Ralsei: "I'm sorry, I--"
 Susie: "Shut up."
 *(Susie turns to Ralsei. She grabs him by the collar of his robes. Her hand is bleeding heavily from the shattered glass.)*
@@ -4166,7 +4801,7 @@ Susie: "You're worried about THAT!? Seriously!?"
 Susie: "..."
 Susie: "... this stupid prophecy?"
 Susie: "Like something like that would happen."
-Susie: "I wouldn't... Kris wouldn't let that happen..."
+Susie: "I wouldn't let it happen... Kris wouldn't let it happen..."
 Susie: "And obviously YOU wouldn't let it happen."
 Susie: "So..."
 Susie: "Why wouldn't you laugh?"
@@ -4176,7 +4811,8 @@ Susie: "So stop crying, 'k?"
 Susie: "Everything's gonna be all right."
 *(Susie lets go of him. As she pulls her hand away, her bloody knuckles brush against his cheek, leaving a bright red smear across his white fur.)*
 Susie: "Heh."
-Susie: "Hey, Kris. Let's go seal the fountain, OK?"
+Susie: "Hey, Kris."
+Susie: "Let's go seal the fountain, OK?"
 *(Susie walks away into the darkness, not looking back.)*
 *(Ralsei stands there, trembling, the blood stark against his face.)*
 Ralsei: "Susie..."
@@ -4188,33 +4824,37 @@ Ralsei: "... how?"
 *(Ralsei looks down, his voice trembling.)*
 Ralsei: "I'm sorry, Kris."
 Ralsei: "I'm sorry I didn't say the whole prophecy at first."
-Ralsei: "I just..."
+Ralsei: "I just"
 Ralsei: "I thought if I said something different"
 Ralsei: "If we did something different"
 Ralsei: "If we were just kind enough"
 Ralsei: "Perhaps by the time we got here... it would change."
 Ralsei: "But... but no matter what we do..."
+*(Ralsei lifts his head.)*
 Ralsei: "Our fate..."
 Ralsei: "... is already decided."
-*(Ralsei looks around, concerned.)*
+*(Ralsei falls to his knees and begins to cry, covering his face.)*
 Ralsei: "..."
 Ralsei: "S-sorry... don't look at me... I..."
 Ralsei: "I don't mean to always..."
 Ralsei: "Make everything about me..."
 Ralsei: "I'm sorry. I..."
+*(Ralsei wipes his tears away and forces a smile.)*
 Ralsei: "Everything's OK, Kris. Look, I..."
-Ralsei: "[Eyes wet, smile visibly forced, sprite trembling]* I'm smiling!"
-[Player Choice: ♥ It's okay not to smile]
-[Player Choice: Good. Keep smiling]
-*(Kris gently places a hand on Ralsei's shoulder.)*
+Ralsei: "[Eyes wet, smile visibly forced, sprite trembling]* * I'm smiling!"
+*Choose an option*
+[Player Choice: It's okay not to smile]
+*(Kris kneels beside Ralsei and gently places a hand on his shoulder.)*
 Ralsei: "K... Kris? Kris, you..."
 Ralsei: "Haha..."
+*(Ralsei's forced smile falters, turning sad.)*
 Ralsei: "I... I'm scared..."
 Ralsei: "It's getting harder and harder"
 Ralsei: "To just stand there smiling all the time."
-Ralsei: "To be the one..."
-Ralsei: "Pretending I'm not afraid, to..."
-Ralsei: "But..."
+Ralsei: "To be the one"
+Ralsei: "Pretending I'm not afraid, too."
+Ralsei: "But"
+Ralsei: "I"
 Ralsei: "Being with you two..."
 Ralsei: "I..."
 Ralsei: "The more I'm with you two, I realize..."
@@ -4222,6 +4862,7 @@ Ralsei: "Friendship... isn't just..."
 Ralsei: "About being happy all the time."
 Ralsei: "It's something far, far greater than I could've imagined..."
 Ralsei: "..."
+*(Normal Route)*
 Ralsei: "I... I want to. I want to believe again."
 Ralsei: "I want to believe... it can change!"
 Ralsei: "That there isn't just one ending!"
@@ -4229,11 +4870,35 @@ Ralsei: "Susie's hope... Her naive hope..."
 Ralsei: "It's... infectious, isn't it, Kris?"
 Ralsei: "... So, until we see fate with our own eyes..."
 Ralsei: "Let's believe, too."
+*(Weird / Snowgrave Route)*
+Ralsei: "I... I want to. I want to believe again."
+Ralsei: "I want to believe... it can change!"
+Ralsei: "That there isn't just one ending!"
+Ralsei: "But..."
+Ralsei: "What would that be...?"
+Ralsei: "If there was something else, what would it be...?"
+Ralsei: "And how do we know"
+Ralsei: "It wouldn't be something even worse?"
+Ralsei: "..."
+Ralsei: "... Kris..."
+Ralsei: "Nevermind. I'll see you tomorrow, okay?"
+*(Kris lowers their hand and stands back up. Ralsei stands up too, lifting his head.)*
 Ralsei: "... Kris, you can go to the fountain now."
 Ralsei: "Susie's waiting."
-Ralsei: "Umm... Kris?"
-Ralsei: "You were cool when you played the piano earlier!"
-*(You tried to return to the previous room.)*
+*(Ralsei turns away, facing upward.)*
+*(Optional — if Kris walks toward the fountain to the right:)*
+Ralsei: "(Head down) Umm... Kris?"
+Ralsei: "You were"
+Ralsei: "(Smiling) You were cool when you played the piano earlier!"
+[Player Choice: ♥ Good. Keep smiling]
+Ralsei: "Of... of course! You can count on me!"
+Ralsei: "I'll... make sure we..."
+Ralsei: "... have a wonderful adventure tomorrow!"
+Ralsei: "The next day, too..."
+Ralsei: "After all, that's what you want, isn't it?"
+Ralsei: "..."
+*(Ralsei turns away, facing upward, remaining on his knees.)*
+*(Optional - if Kris tries to return to the previous room:)*
 *(It seems the way is blocked.)*
 *(You put out your hand...)*
 *(And, just out of view, just perfectly out of view,)*
@@ -4243,7 +4908,7 @@ Ralsei: "You were cool when you played the piano earlier!"
 *(ONLY THEN, WILL THE WORLDS BE SAVED)*
 
 [Scene: Obj Final Fountain Seal]
-*(Kris and Susie stand before the final fountain. Silhouettes of them and Ralsei are reflected in the swirling darkness.)*
+*(Kris and Susie stand before the final fountain. Silhouettes of Kris and Susie are reflected in the swirling darkness.)*
 Susie: "..."
 Susie: "Hey, Kris..."
 Susie: "..."
@@ -4269,7 +4934,7 @@ Susie: "... aren't you, dumbass?"
 *(Shined on in front of you, and for a moment...)*
 *(It was as if all the darkness had been blown away.)*
 *(As if in imitation, your SOUL began to glow...)*
-*(Kris steps into the fountain. The screen is consumed by white light.)*
+*(The SOUL steps into the fountain. The screen is consumed by white light.)*
 --- ARC: "Church After (Same Night) ---"
 
 [Scene: Obj Church After]
@@ -4314,7 +4979,7 @@ Susie: "... we have to."
 Susie: "..."
 Susie: "..."
 Susie: "..."
-*(Susie walks away. Kris stays behind, looking at the door.)*
+*(Susie standing sillently. Kris stays behind, looking at the door.)*
 --- ARC: "Night - Home ---"
 
 [Scene: Obj Home Return Night]
@@ -4359,7 +5024,7 @@ Toriel: "Kris, is... Susie OK?"
 Sans: "hey, she'll be fine."
 Sans: "i'm sure she'll figure it all out."
 Sans: "meanwhile, let's get back to business."
-*(Sans sits in the armchair.)*
+*(Sans sits at the corner of the armchair.)*
 Sans: "kris, what about you? you wanna party?"
 Toriel: "Kris!! Party!! Party!! Board games!!"
 Sans: "and hey, we don't gotta just do disco dancin', kid."
@@ -4368,10 +5033,11 @@ Sans: "how 'bout we pump up the tunes?"
 Toriel: "Pump the tunes! Pump the tunes!! Pump the tunes!!"
 Toriel: "Hahaha!!"
 *(Toriel falls over laughing.)*
+*(Kris walks through the house while Sans standing up.)*
 Toriel: "Kris? Where are you going? You're going to bed already?"
 Toriel: "There are pancakes in the fridge if you want them, dear..."
 Toriel: "Goodnight, honey!"
-*(Kris walks through the house.)*
+*(Sans helping Toriel to stand up. Both of them dancing again.)*
 *(The fridge. A bottle of ketchup stands defiant.)*
 *(The sink. Someone has cleared the white fur out of the drain.)*
 *(There's some cinnamony batter caked on the stovetop.)*

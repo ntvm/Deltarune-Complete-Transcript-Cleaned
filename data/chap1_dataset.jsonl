@@ -577,7 +577,7 @@
 {"context": "Scene: Obj Thrashmaker Event", "speaker": "Narrator", "text": "Kris designs the Thrash Machine"}
 {"context": "Scene: Obj Thrashmaker Event", "speaker": "Lancer", "text": "Wow!! Looks nasty! Are you sure you aren't evil!?"}
 {"context": "Scene: Obj Thrashmaker Event", "speaker": "Ralsei", "text": "Err, no, I suppose we just have a knack for it."}
-{"context": "Scene: Obj Thrashmaker Event", "speaker": "Susuie", "text": "Haha, tricked you, idiots! NEVER do something someone else can do FOR you!"}
+{"context": "Scene: Obj Thrashmaker Event", "speaker": "Susie", "text": "Haha, tricked you, idiots! NEVER do something someone else can do FOR you!"}
 {"context": "Scene: Obj Thrashmaker Event", "speaker": "Narrator", "text": "Kris and Ralsei design a \"Thrash Machine.\""}
 {"context": "Scene: Obj Susie Lancer Chillout", "speaker": "Narrator", "text": "The party enters a small, shadowy clearing in the forest. Susie is lounging on a large, dark box, her arms behind her head, looking supremely bored. A nervous Rudinn stands behind her, diligently fanning her with a giant leaf. Nearby, Lancer is doing the same, though his Rudinn seems significantly less enthusiastic."}
 {"context": "Scene: Obj Susie Lancer Chillout", "speaker": "Narrator", "text": "Kris approaches the observing Rudinn"}
@@ -658,6 +658,30 @@
 {"context": "Scene: Obj Thrashafter Follow", "speaker": "Lancer", "text": "Yumn yumn yumn! It tastes like friendship!"}
 {"context": "Scene: Obj Thrashafter Follow", "speaker": "Susie", "text": "What's THAT taste like???"}
 {"context": "Scene: Obj Thrashafter Follow", "speaker": "Lancer", "text": "Hahaha!! Like my teeth are disintegrating!!"}
+{"context": "Scene: Obj Thrashafter Follow", "speaker": "Narrator", "text": "The party comes to consumable item out of reach."}
+{"context": "Scene: Obj Thrashafter Follow", "speaker": "Susie", "text": "... damn, the last piece's too high to reach."}
+{"context": "Scene: Obj Thrashafter Follow", "speaker": "Ralsei", "text": "Worry not, Susie!"}
+{"context": "Scene: Obj Thrashafter Follow", "speaker": "Ralsei", "text": "I have a <span class=\"Y\">Special Transformation</span> for times like this!"}
+{"context": "Scene: Obj Thrashafter Follow", "speaker": "Susie", "text": "R-really!?"}
+{"context": "Scene: Obj Thrashafter Follow", "speaker": "Ralsei", "text": "Watch and learn, Team!!"}
+{"context": "Scene: Obj Thrashafter Follow", "speaker": "Narrator", "text": "Ralsei puts his hands on the ground."}
+{"context": "Scene: Obj Thrashafter Follow", "speaker": "Ralsei", "text": "Look! <span class=\"Y\">Stool Forme!</span>"}
+{"context": "Scene: Obj Thrashafter Follow", "speaker": "Susie", "text": "... all you did was put your hands on the ground."}
+{"context": "Scene: Obj Thrashafter Follow", "speaker": "Ralsei", "text": "Hey, don't act so jealous."}
+{"context": "Scene: Obj Thrashafter Follow", "speaker": "Narrator", "text": "Susie gets the puzzle piece and the party finds a piece of Dark Candy."}
+{"context": "Scene: Obj Thrashafter Follow", "speaker": "Susie", "text": "Heheh, got it."}
+{"context": "Scene: Obj Thrashafter Follow", "speaker": "Ralsei", "text": "Ooo, tell me what it tastes like!"}
+{"context": "Scene: Obj Thrashafter Follow", "speaker": "Lancer", "text": "Huh? You haven't had it before?"}
+{"context": "Scene: Obj Thrashafter Follow", "speaker": "Ralsei", "text": "Oh... I mean, I've always wondered what it's like..."}
+{"context": "Scene: Obj Thrashafter Follow", "speaker": "Ralsei", "text": "But I'm not allowed to pick it for myself..."}
+{"context": "Scene: Obj Thrashafter Follow", "speaker": "Lancer", "text": "..."}
+{"context": "Scene: Obj Thrashafter Follow", "speaker": "Susie", "text": "Well, you tell me what it tastes like."}
+{"context": "Scene: Obj Thrashafter Follow", "speaker": "Lancer", "text": "You're giving it to me...?"}
+{"context": "Scene: Obj Thrashafter Follow", "speaker": "Lancer", "text": "I thought you were hungry."}
+{"context": "Scene: Obj Thrashafter Follow", "speaker": "Susie", "text": "... I, uh, changed my mind."}
+{"context": "Scene: Obj Thrashafter Follow", "speaker": "Lancer", "text": "Hoho!!! *Candy joins the team!!"}
+{"context": "Scene: Obj Thrashafter Follow", "speaker": "Narrator", "text": "Candy joined the party!"}
+{"context": "Scene: Obj Thrashafter Follow", "speaker": "Susie", "text": "ALRIGHT ALREADY!!!"}
 {"context": "Scene: Obj Thrashafter Follow", "speaker": "Lancer", "text": "Just walking along with you guys... Feels nice."}
 {"context": "Scene: Obj Thrashafter Follow", "speaker": "Lancer", "text": "Like I'm doing something... important."}
 {"context": "Scene: Obj Thrashafter Follow", "speaker": "Ralsei", "text": "That's because you're alongside the Lightners, Lancer."}
@@ -708,30 +732,6 @@
 {"context": "Scene: Obj Thrashafter Follow", "speaker": "Narrator", "text": "Lancer runs off."}
 {"context": "Scene: Obj Thrashafter Follow", "speaker": "Susie", "text": "H... Hey! Wait a second!! Lancer!!"}
 {"context": "Scene: Obj Thrashafter Follow", "speaker": "Susie", "text": "Why are you acting so weird?!"}
-{"context": "Scene: Obj Thrashafter Follow", "speaker": "Narrator", "text": "The party comes to a puzzle where a piece is out of reach."}
-{"context": "Scene: Obj Thrashafter Follow", "speaker": "Susie", "text": "... damn, the last piece's too high to reach."}
-{"context": "Scene: Obj Thrashafter Follow", "speaker": "Ralsei", "text": "Worry not, Susie!"}
-{"context": "Scene: Obj Thrashafter Follow", "speaker": "Ralsei", "text": "I have a <span class=\"Y\">Special Transformation</span> for times like this!"}
-{"context": "Scene: Obj Thrashafter Follow", "speaker": "Susie", "text": "R-really!?"}
-{"context": "Scene: Obj Thrashafter Follow", "speaker": "Ralsei", "text": "Watch and learn, Team!!"}
-{"context": "Scene: Obj Thrashafter Follow", "speaker": "Narrator", "text": "Ralsei puts his hands on the ground."}
-{"context": "Scene: Obj Thrashafter Follow", "speaker": "Ralsei", "text": "Look! <span class=\"Y\">Stool Forme!</span>"}
-{"context": "Scene: Obj Thrashafter Follow", "speaker": "Susie", "text": "... all you did was put your hands on the ground."}
-{"context": "Scene: Obj Thrashafter Follow", "speaker": "Ralsei", "text": "Hey, don't act so jealous."}
-{"context": "Scene: Obj Thrashafter Follow", "speaker": "Narrator", "text": "Susie gets the puzzle piece and the party finds a piece of Dark Candy."}
-{"context": "Scene: Obj Thrashafter Follow", "speaker": "Susie", "text": "Heheh, got it."}
-{"context": "Scene: Obj Thrashafter Follow", "speaker": "Ralsei", "text": "Ooo, tell me what it tastes like!"}
-{"context": "Scene: Obj Thrashafter Follow", "speaker": "Lancer", "text": "Huh? You haven't had it before?"}
-{"context": "Scene: Obj Thrashafter Follow", "speaker": "Ralsei", "text": "Oh... I mean, I've always wondered what it's like..."}
-{"context": "Scene: Obj Thrashafter Follow", "speaker": "Ralsei", "text": "But I'm not allowed to pick it for myself..."}
-{"context": "Scene: Obj Thrashafter Follow", "speaker": "Lancer", "text": "..."}
-{"context": "Scene: Obj Thrashafter Follow", "speaker": "Susie", "text": "Well, you tell me what it tastes like."}
-{"context": "Scene: Obj Thrashafter Follow", "speaker": "Lancer", "text": "You're giving it to me...?"}
-{"context": "Scene: Obj Thrashafter Follow", "speaker": "Lancer", "text": "I thought you were hungry."}
-{"context": "Scene: Obj Thrashafter Follow", "speaker": "Susie", "text": "... I, uh, changed my mind."}
-{"context": "Scene: Obj Thrashafter Follow", "speaker": "Lancer", "text": "Hoho!!! *Candy joins the team!!"}
-{"context": "Scene: Obj Thrashafter Follow", "speaker": "Narrator", "text": "Candy joined the party!"}
-{"context": "Scene: Obj Thrashafter Follow", "speaker": "Susie", "text": "ALRIGHT ALREADY!!!"}
 {"context": "Scene: Obj Thrashafter Follow", "speaker": "Lancer", "text": "... but w-what if you had to fight..."}
 {"context": "Scene: Obj Thrashafter Follow", "speaker": "Susie", "text": "Everybody bleeds, right? Don't worry about it. Whoever it is, they'll be cold on the ground before you can blink."}
 {"context": "Scene: Obj Thrashafter Follow", "speaker": "Lancer", "text": "B... But Susie..."}
@@ -746,7 +746,7 @@
 {"context": "Scene: Obj Thrashafter Follow", "speaker": "Susie", "text": "H... Hey! Wait a second!! Lancer!!"}
 {"context": "Scene: Obj Thrashafter Follow", "speaker": "Susie", "text": "Why are you acting so weird?!"}
 {"context": "Scene: Obj Thrashafter Follow", "speaker": "Ralsei", "text": "S-Susie, wait...!"}
-{"context": "Scene: Obj Thrashafter Follow", "speaker": "Narrator", "text": "You ran not fast enough. The Castle gates wa"}
+{"context": "Scene: Obj Thrashafter Follow", "speaker": "Narrator", "text": "You ran not fast enough. The Castle gates was closed and party was encircled"}
 {"context": "Scene: Obj Prisonevent", "speaker": "Some_Darkner", "text": "Heheheh... You poor Lightners... We were told to keep you imprisoned for eternity... too bad! ... Would have loved to see you guys punished!! Hahaha!!"}
 {"context": "Scene: Obj Prisonevent", "speaker": "Narrator", "text": "The cell is cold and damp, the air thick with the smell of moss and despair. Kris and Ralsei are slumped against the back wall, the energy drained from them after their capture."}
 {"context": "Scene: Obj Prisonevent", "speaker": "Ralsei", "text": "O... Ow... Well this is a fine how-do-you-do, isn't it, Kris? Imprisoned for eternity... ... That sounds like it might take a while. ... ... and Susie! Where's Susie!? We have to find her, Kris... Before she gets hurt! ... or, um, hurts someone else... Maybe there's something we can escape with in here...?"}
@@ -944,63 +944,217 @@
 {"context": "Scene: Hometown", "speaker": "Undyne", "text": "Aww, you wanna help me? Sure, punk. Get someone to rob the bank so I can suplex them! ... wait, do we even have a bank? Hey, get someone to build a bank...!"}
 {"context": "Scene: Hometown", "speaker": "Player", "text": "Nothing"}
 {"context": "Scene: Hometown", "speaker": "Undyne", "text": "Don't do anything illegal, you little punk~! And lemme know if you get a lead on any purple girls. There's one wanted on SEVERAL counts of Comic Mischief."}
-{"context": "Scene: Hometown", "speaker": "Narrator", "text": "Kris sees Noelle outside the Holiday house."}
-{"context": "Scene: Hometown", "speaker": "Noelle", "text": "Oh, hi, Kris! Did you need help with your homework again? I know you were having trouble last time, so, um, I actually got a few things ready for you, in case -- Ah, wait, sorry! I can't right now... I forgot my house key again, and... Sorry, Kris, I'll help you later, if that's ok. See you at school, Kris! ... ... Umm, Kris? Did you... want to talk about something?"}
-{"context": "Scene: Hometown", "speaker": "Narrator", "text": "Choose an option"}
-{"context": "Scene: Hometown", "speaker": "Player", "text": "Susie"}
-{"context": "Scene: Hometown", "speaker": "Noelle", "text": "Susie! That's right, you were with Susie! When you didn't come back to class, I was worried, but... Everything turned out OK! I think? ... ... Umm, Kris? Can I ask something, if that's OK? Susie... I'm kind of... curious what she's like, you know? I mean, who DOESN'T wonder about her? She never talks to anyone. So, Kris, could you tell me about her? If that's ok..."}
-{"context": "Scene: Hometown", "speaker": "Player", "text": "She's nice"}
-{"context": "Scene: Hometown", "speaker": "Noelle", "text": "What...? She's... a nice person? Really!? L-like, really!? Honestly!? Truly!? I mean, that's just what I was hoping, but... W-wait, this isn't another trick, is it, Kris? Like when you put ketchup on your arms and told me it was blood? ... R-really? You're serious? You're totally serious? ... gosh, then maybe I should try talking to her... B-but if I die, you're paying for my funeral, Kris! (Though, honestly, if she's nice I might die, too...)"}
-{"context": "Scene: Hometown", "speaker": "Player", "text": "Terrible"}
-{"context": "Scene: Hometown", "speaker": "Noelle", "text": "She WHAT? She smashed you against the LOCKERS? Gosh, Kris, I'm really sorry. That's just awful. I... I'd THOUGHT Susie was good, just... Maybe it would take someone special to find her good side. ... but she really IS terrible, isn't she...? Kris... I'm SO sorry you have to go through this."}
-{"context": "Scene: Hometown", "speaker": "Player", "text": "Eats Chalk"}
-{"context": "Scene: Hometown", "speaker": "Noelle", "text": "What? She was EATING the chalk??? R... really...? Wait! You're teasing me, aren't you, Kris? L-like when you told me ICE-E was real and eats kids... So Dess smacked you with a wiffle bat 'til you stopped lying. ... Huh? You're telling the truth? Seriously? ... Umm, then... what color chalk does she like? And, do you think she likes the thin or the thick kind...? (Wait, maybe making her a lunchbox full of chalk is stupid...)"}
-{"context": "Scene: Hometown", "speaker": "Player", "text": "... (Say nothing)"}
-{"context": "Scene: Hometown", "speaker": "Noelle", "text": "Seriously, Kris? But I help you ALL the time! The LEAST you can do is give me a LITTLE information! Like, d-does she like metal music!? Is she really an obligate carnivore!? D... Does she really have a tail underneath her jacket!? Or, or... or... Sorry Kris, it's not any of my business, is it...? (I blew it, didn't I...)"}
-{"context": "Scene: Hometown", "speaker": "Player", "text": "Key"}
-{"context": "Scene: Hometown", "speaker": "Noelle", "text": "... huh? Why don't I ask my mom for the key? I... I mean, um... I... you know, She doesn't like it when I bother her when she's working. Don't worry, OK? I'll just go over to Catti's."}
-{"context": "Scene: Hometown", "speaker": "Player", "text": "Anything"}
-{"context": "Scene: Hometown", "speaker": "Noelle", "text": "Umm... Kris...? Are you feeling alright? Normally you're not so... talkative. Oh! I don't mean to sound like something's wrong with you. ... ... Umm, Kris, is something wrong? Why did you go to the hospital to see my dad...? I mean, I'm sure he appreciated it, but... um... Gosh, I'm sorry, Kris. Forget I said anything! Tell Azzy I said hi, Kris!"}
-{"context": "Scene: Hometown", "speaker": "Narrator", "text": "Kris stops by the new grocery store."}
-{"context": "Scene: Hometown", "speaker": "Sans", "text": "hey, look who's walkin' around. how are ya, kid?"}
-{"context": "Scene: Hometown", "speaker": "Narrator", "text": "Choose an option"}
-{"context": "Scene: Hometown", "speaker": "Player", "text": "Great to see you again"}
-{"context": "Scene: Hometown", "speaker": "Sans", "text": "yeah, it's real nice, isn't it? especially considering i've never met you before. the name's sans. sans the skeleton. i'm new in town. what's up?"}
-{"context": "Scene: Hometown", "speaker": "Player", "text": "Who the hell are you?"}
-{"context": "Scene: Hometown", "speaker": "Sans", "text": "hmm... y'know, good question. i'm sans. your friendly neighborhood skeleton. what's up?"}
-{"context": "Scene: Hometown", "speaker": "Sans", "text": "what's up?"}
-{"context": "Scene: Hometown", "speaker": "Narrator", "text": "Choose an option"}
-{"context": "Scene: Hometown", "speaker": "Player", "text": "Store"}
-{"context": "Scene: Hometown", "speaker": "Sans", "text": "behind me? yeah, that's the grocery store. unfortunately, it's closed. what a pain. i really wanted to buy some milk. someone oughta complain to the guy who runs it."}
-{"context": "Scene: Hometown", "speaker": "Player", "text": "Friends"}
-{"context": "Scene: Hometown", "speaker": "Sans", "text": "we just moved here, so i hardly know anyone. why, got anyone i should know better?"}
-{"context": "Scene: Hometown", "speaker": "Player", "text": "My Mom"}
-{"context": "Scene: Hometown", "speaker": "Sans", "text": "your mother, huh...? too late. i already \"befriended\" your mom last night. she's great. came to the store to buy chocolate kisses. said she's gotta lock her door to stop you from eating 'em. heheheh... you sound like a fun kid, huh?"}
-{"context": "Scene: Hometown", "speaker": "Player", "text": "My Teacher"}
-{"context": "Scene: Hometown", "speaker": "Sans", "text": "alphys. yeah. i know about her. came into the store with a suitcase and sunglasses. thought she was part of the mob. she opened the case and stuffed it full of instant noodles. paid in small bills, then slunk out of the place, pajamas trailing on the floor. anyway, our relationship is, uh, purely business. so, uh, i guess i'll just let her do her thing."}
-{"context": "Scene: Hometown", "speaker": "Player", "text": "Nobody"}
-{"context": "Scene: Hometown", "speaker": "Sans", "text": "harsh, but fair."}
-{"context": "Scene: Hometown", "speaker": "Player", "text": "Me"}
-{"context": "Scene: Hometown", "speaker": "Sans", "text": "woah there, tiger. you can't just jump straight into friendship. it takes time. ... alright, that's enough time. take this. call it whenever you feel like."}
-{"context": "Scene: Hometown", "speaker": "Narrator", "text": "You got Sans's Number."}
-{"context": "Scene: Hometown", "speaker": "Player", "text": "Leave"}
-{"context": "Scene: Hometown", "speaker": "Sans", "text": "oh, you've got something better to do? me too. anyway, i'll be standing here doing nothing."}
-{"context": "Scene: Hometown", "speaker": "Narrator", "text": "Later, Sans calls Kris."}
-{"context": "Scene: Hometown", "speaker": "Sans", "text": "... hey bud. ... are you busy tomorrow...? i need some help with something. it'd be great if you could come over. i live just next door, ya know."}
-{"context": "Scene: Hometown", "speaker": "Narrator", "text": "Choose an option"}
-{"context": "Scene: Hometown", "speaker": "Player", "text": "Yes"}
-{"context": "Scene: Hometown", "speaker": "Sans", "text": "wow... you answered quickly, huh. that's not good. i'm a total stranger. you should probably hesitate more. huh...? what are we going to be doing? oh, i'm not going to be there. that'd be weird. it's just gonna be you and my little brother. he needs friends. thanks for hanging out with him. see ya."}
-{"context": "Scene: Hometown", "speaker": "Player", "text": "No"}
-{"context": "Scene: Hometown", "speaker": "Sans", "text": "... hmm, well, that's disappointing. alright, alright, lemme sweeten the deal for ya. if you come over... i, will personally, not even be there. it'll just be you and my little brother. since he's new here, he needs friends. anyway, thanks for agreeing to hang out with him. see ya."}
-{"context": "Scene: Obj Rudy", "speaker": "Narrator", "text": "Kris visits the hospital."}
-{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Well jingle my goshdarn bells! Looks like Krismas came early! Alright, Kris. Just gimme the straight shot. Why you here? Did your mom make you come here?"}
+{"context": "Scene: Obj Rudy", "speaker": "Narrator", "text": "Kris enters the hospital room, overhearing Noelle and Rudy talking."}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "Ahahaha... DAD!"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "I can't just SAY that to her!"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "Oh my god... I'd DIE."}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "I'd LITERALLY die."}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Noelle. Sweetheart."}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "First time I laid eyes on your mother..."}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "I walked right up and told her she was a HOT piece of work."}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "R...Really?"}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Yeah, she slapped me so hard I blacked out!"}
+{"context": "Scene: Obj Rudy", "speaker": "Narrator", "text": "Rudy laughs heartily, then suddenly breaks into a coughing fit."}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "Hahaha...!"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "Dad, that doesn't help at all!"}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Anyhow, how's Dragon Blazers III?"}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Beat it yet?"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "Nah, I'm still at the Ice Palace."}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "I've been kind of..."}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "... kind of waiting to finish it with you, Dad."}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "..."}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Noelle..."}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Maybe..."}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Maybe you shouldn't wait."}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "D... Dad?"}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "You should bring it HERE!"}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "I'm bored as hell!"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "Har har har!"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "FINE, you win!"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "I'll bring it next time!"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "Oh, it's getting late..."}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "Guess I better go."}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "I've got HOMEWORK."}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Oh."}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "That's the group project voice."}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Bird guy again?"}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "What's his name? Nerdly?"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "It's, um, Berdly..."}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "He's not that bad, dad."}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "I'll kick his ass."}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "Hahaha..."}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "Dad, you're not even supposed to get up."}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Bring him by the window! I'll throw something at him!"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "GOODBYE, dad."}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Bye, honey."}
+{"context": "Scene: Obj Rudy", "speaker": "Narrator", "text": "Noelle walks toward the exit, then stops as she notices Kris standing by the door."}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "... oh?"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "Hi, Kris...?"}
+{"context": "Scene: Obj Rudy", "speaker": "Narrator", "text": "Noelle hurries out of the hospital room, nudging Kris aside as she leaves."}
+{"context": "Scene: Obj Rudy", "speaker": "Narrator", "text": "Kris approaches Rudy's bed and talks to him."}
+{"context": "Scene: Obj Rudy", "speaker": "Narrator", "text": "First conversation"}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Well jingle my goshdarn bells! Looks like Krismas came early!"}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Alright, Kris. Just gimme the straight shot."}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Why you here?"}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Did your mom make you come here?"}
+{"context": "Scene: Obj Rudy", "speaker": "Narrator", "text": "Choose an option"}
+{"context": "Scene: Obj Rudy", "speaker": "Player", "text": "Yes"}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Hahaha, that's what I thought!"}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "She's a PEACH, huh...?"}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Fuzzy n' sweet on the outside, a total NUT on the inside!"}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Oh, your dad? Yeah, he's a real fruit himself too."}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Which one? I dunno, probably a hairy one... like a kiwi."}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Hahahaha!!!"}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Okay, okay, seriously, you wanna chat or something?"}
 {"context": "Scene: Obj Rudy", "speaker": "Player", "text": "No"}
-{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Really? You've grown up a lot, Kris. I'm proud of you. Wasn't too long ago you were just the creepy kid next door. Now you're the creepy kid right in front of me! Hahahaha!!!"}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Really?"}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "You've grown up a lot, Kris."}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "I'm proud of you."}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Wasn't too long ago you were just the creepy kid next door."}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Now you're the creepy kid right in front of me!"}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Hahahaha!!!"}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Okay, okay, seriously, you wanna chat or something?"}
+{"context": "Scene: Obj Rudy", "speaker": "Narrator", "text": "Subsequent conversations"}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Hey, Kris, you wanna chat or something?"}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Don't worry, there's no way you can bore me right now!"}
+{"context": "Scene: Obj Rudy", "speaker": "Narrator", "text": "Choose an option"}
+{"context": "Scene: Obj Rudy", "speaker": "Player", "text": "Noelle"}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "She's a sweetheart, isn't she, Kris?"}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Smart, kind, sweet... couldn't ask for a better daughter."}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "I just wish she wasn't so... defenseless."}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Scary movies, bugs, Santa Claus... everything scares her."}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "And when it happens, she freezes like a deer in headlights."}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Remember she used to even be afraid of humans under the bed?"}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "(Kris, it was NOT nice of you to hide under there, by the way!)"}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "... anyhow, that's what's tough about being in here, Kris."}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Not what's going on with me."}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Just that... in the meantime, I can't be there to protect her."}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Keep an eye out for her, OK?"}
+{"context": "Scene: Obj Rudy", "speaker": "Player", "text": "Family"}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Kris, even if we've grown apart, we still love your family."}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "After all, me and Asgore were college pals, right?"}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Oh hey... now that Asriel's off to college..."}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Y'think he's doing any CRAZY parties, like me and your dad?"}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Heh, I'm just pulling your leg. Your dad was no party animal."}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Your MOTHER on the other hand...! Whoo!"}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "She'd always fuss about going, but once the party started..."}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Yikes, man!"}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Once she hit me clear across the room with a key lime pie!"}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "I got smashed into the snack table and toppled everything!"}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Tasty pie though. Couldn't complain."}
+{"context": "Scene: Obj Rudy", "speaker": "Player", "text": "Illness"}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "... So, why am I in here...?"}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Well, they found some crap, so it's just some tests."}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Yeah, it's no big deal. Nothing a Holiday can't handle."}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "I'll be outta here in a jiff, then I can go back to, I dunno..."}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Yelling at you for getting tangled in our light display."}
+{"context": "Scene: Obj Rudy", "speaker": "Player", "text": "Nothing"}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "Then what the hell're you here for, Kris!? To gawk!?"}
+{"context": "Scene: Obj Rudy", "speaker": "Rudy", "text": "You thought this was the zoo or something!? C'mon!"}
+{"context": "Scene: Obj Rudy", "speaker": "Narrator", "text": "Kris sees Noelle outside the Holiday house."}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "Oh, hi, Kris! Did you need help with your homework again?"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "I know you were having trouble last time, so, um, I actually got a few things ready for you, in case -- Ah, wait, sorry!"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "I can't right now... I forgot my house key again, and... Sorry, Kris, I'll help you later, if that's ok. See you at school, Kris!"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "..."}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "..."}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "Umm, Kris? Did you... want to talk about something?"}
+{"context": "Scene: Obj Rudy", "speaker": "Narrator", "text": "Choose an option"}
+{"context": "Scene: Obj Rudy", "speaker": "Player", "text": "Susie"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "Susie! That's right, you were with Susie! When you didn't come back to class, I was worried, but... Everything turned out OK! I think?"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "... ..."}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "Umm, Kris? Can I ask something, if that's OK? Susie... I'm kind of... curious what she's like, you know?"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "I mean, who DOESN'T wonder about her? She never talks to anyone. So, Kris, could you tell me about her? If that's ok..."}
+{"context": "Scene: Obj Rudy", "speaker": "Player", "text": "She's nice"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "What...? She's... a nice person? Really!? L-like, really!? Honestly!? Truly!?"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "I mean, that's just what I was hoping, but..."}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "W-wait, this isn't another trick, is it, Kris?"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "Like when you put ketchup on your arms and told me it was blood?"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "... R-really? You're serious? You're totally serious?"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "... gosh, then maybe I should try talking to her..."}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "B-but if I die, you're paying for my funeral, Kris!"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "(Though, honestly, if she's nice I might die, too...)"}
+{"context": "Scene: Obj Rudy", "speaker": "Player", "text": "Terrible"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "She WHAT? She smashed you against the LOCKERS?"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "Gosh, Kris, I'm really sorry. That's just awful."}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "I... I'd THOUGHT Susie was good, just..."}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "Maybe it would take someone special to find her good side."}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "... but she really IS terrible, isn't she...?"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "Kris... I'm SO sorry you have to go through this."}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "In fact, I wonder if... d-do you think...?"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "I wonder if Alphys would let us switch partners, I mean?"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "You know, so you wouldn't have to be the one, who, um,"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "Gets to be, slammed into lockers, and stuff, anymore."}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "(Wait, I don't think I phrased that correctly...)"}
+{"context": "Scene: Obj Rudy", "speaker": "Player", "text": "Eats Chalk"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "What? She was EATING the chalk???"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "R... really...? Wait! You're teasing me, aren't you, Kris?"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "L-like when you told me ICE-E was real and eats kids..."}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "So Dess smacked you with a wiffle bat 'til you stopped lying."}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "... Huh? You're telling the truth? Seriously?"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "... Umm, then... what color chalk does she like?"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "And, do you think she likes the thin or the thick kind...?"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "(Wait, maybe making her a lunchbox full of chalk is stupid...)"}
+{"context": "Scene: Obj Rudy", "speaker": "Player", "text": "... (Say nothing)"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "Seriously, Kris? But I help you ALL the time!"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "The LEAST you can do is give me a LITTLE information!"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "Like, d-does she like metal music!? Is she really an obligate carnivore!?"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "D... Does she really have a tail underneath her jacket!?"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "Or, or... or... Sorry Kris, it's not any of my business, is it...?"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "(I blew it, didn't I...)"}
+{"context": "Scene: Obj Rudy", "speaker": "Player", "text": "Key"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "... huh? Why don't I ask my mom for the key?"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "I... I mean, um..."}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "I... you know, She doesn't like it when I bother her when she's working."}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "Don't worry, OK? I'll just go over to Catti's."}
+{"context": "Scene: Obj Rudy", "speaker": "Player", "text": "Anything"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "Umm... Kris...? Are you feeling alright?"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "Normally you're not so... talkative."}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "Oh! I don't mean to sound like something's wrong with you."}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "... ..."}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "Umm, Kris, is something wrong?"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "Why did you go to the hospital to see my dad...?"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "I mean, I'm sure he appreciated it, but..."}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "um..."}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "Gosh, I'm sorry, Kris."}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "Forget I said anything!"}
+{"context": "Scene: Obj Rudy", "speaker": "Noelle", "text": "Tell Azzy I said hi, Kris!"}
+{"context": "Scene: Obj Rudy", "speaker": "Narrator", "text": "Kris stops by the new grocery store."}
+{"context": "Scene: Obj Rudy", "speaker": "Sans", "text": "hey, look who's walkin' around. how are ya, kid?"}
+{"context": "Scene: Obj Rudy", "speaker": "Narrator", "text": "Choose an option"}
+{"context": "Scene: Obj Rudy", "speaker": "Player", "text": "Great to see you again"}
+{"context": "Scene: Obj Rudy", "speaker": "Sans", "text": "yeah, it's real nice, isn't it? especially considering i've never met you before. the name's sans. sans the skeleton. i'm new in town. what's up?"}
+{"context": "Scene: Obj Rudy", "speaker": "Player", "text": "Who the hell are you?"}
+{"context": "Scene: Obj Rudy", "speaker": "Sans", "text": "hmm... y'know, good question. i'm sans. your friendly neighborhood skeleton. what's up?"}
+{"context": "Scene: Obj Rudy", "speaker": "Sans", "text": "what's up?"}
+{"context": "Scene: Obj Rudy", "speaker": "Narrator", "text": "Choose an option"}
+{"context": "Scene: Obj Rudy", "speaker": "Player", "text": "Store"}
+{"context": "Scene: Obj Rudy", "speaker": "Sans", "text": "behind me? yeah, that's the grocery store. unfortunately, it's closed. what a pain. i really wanted to buy some milk. someone oughta complain to the guy who runs it."}
+{"context": "Scene: Obj Rudy", "speaker": "Player", "text": "Friends"}
+{"context": "Scene: Obj Rudy", "speaker": "Sans", "text": "we just moved here, so i hardly know anyone. why, got anyone i should know better?"}
+{"context": "Scene: Obj Rudy", "speaker": "Player", "text": "My Mom"}
+{"context": "Scene: Obj Rudy", "speaker": "Sans", "text": "your mother, huh...? too late. i already \"befriended\" your mom last night. she's great. came to the store to buy chocolate kisses. said she's gotta lock her door to stop you from eating 'em. heheheh... you sound like a fun kid, huh?"}
+{"context": "Scene: Obj Rudy", "speaker": "Player", "text": "My Teacher"}
+{"context": "Scene: Obj Rudy", "speaker": "Sans", "text": "alphys. yeah. i know about her. came into the store with a suitcase and sunglasses. thought she was part of the mob. she opened the case and stuffed it full of instant noodles. paid in small bills, then slunk out of the place, pajamas trailing on the floor. anyway, our relationship is, uh, purely business. so, uh, i guess i'll just let her do her thing."}
+{"context": "Scene: Obj Rudy", "speaker": "Player", "text": "Nobody"}
+{"context": "Scene: Obj Rudy", "speaker": "Sans", "text": "harsh, but fair."}
+{"context": "Scene: Obj Rudy", "speaker": "Player", "text": "Me"}
+{"context": "Scene: Obj Rudy", "speaker": "Sans", "text": "woah there, tiger. you can't just jump straight into friendship. it takes time. ... alright, that's enough time. take this. call it whenever you feel like."}
+{"context": "Scene: Obj Rudy", "speaker": "Narrator", "text": "You got Sans's Number."}
+{"context": "Scene: Obj Rudy", "speaker": "Player", "text": "Leave"}
+{"context": "Scene: Obj Rudy", "speaker": "Sans", "text": "oh, you've got something better to do? me too. anyway, i'll be standing here doing nothing."}
+{"context": "Scene: Obj Rudy", "speaker": "Narrator", "text": "Later, Sans calls Kris."}
+{"context": "Scene: Obj Rudy", "speaker": "Sans", "text": "... hey bud. ... are you busy tomorrow...? i need some help with something. it'd be great if you could come over. i live just next door, ya know."}
+{"context": "Scene: Obj Rudy", "speaker": "Narrator", "text": "Choose an option"}
+{"context": "Scene: Obj Rudy", "speaker": "Player", "text": "Yes"}
+{"context": "Scene: Obj Rudy", "speaker": "Sans", "text": "wow... you answered quickly, huh. that's not good. i'm a total stranger. you should probably hesitate more. huh...? what are we going to be doing? oh, i'm not going to be there. that'd be weird. it's just gonna be you and my little brother. he needs friends. thanks for hanging out with him. see ya."}
+{"context": "Scene: Obj Rudy", "speaker": "Player", "text": "No"}
+{"context": "Scene: Obj Rudy", "speaker": "Sans", "text": "... hmm, well, that's disappointing. alright, alright, lemme sweeten the deal for ya. if you come over... i, will personally, not even be there. it'll just be you and my little brother. since he's new here, he needs friends. anyway, thanks for agreeing to hang out with him. see ya."}
 {"context": "Scene: Obj Flowershop Event", "speaker": "Narrator", "text": "Kris visits Asgore's flower shop."}
 {"context": "Scene: Obj Flowershop Event", "speaker": "Asgore", "text": "Howdy! How can I... ... Oh! Kris! ... Oh. I'm sorry. I forgot if you don't like hugs like that. Well now, make yourself at home, Kris. You can help yourself to anything you like. Oh, Kris. Before you go... Here. For your mother... Our secret."}
 {"context": "Scene: Obj Flowershop Event", "speaker": "Narrator", "text": "You got the Bouquet of Flowers."}
 {"context": "Scene: Home", "speaker": "Narrator", "text": "obj_town_event"}
 {"context": "Scene: Home", "speaker": "Narrator", "text": "Kris arrives home."}
+{"context": "Scene: Home", "speaker": "Toriel", "text": "Welcome home, honey! Did you have fun with your friend today? By the way, I just finished baking a pie... If you go to bed, it will be cool when you wake. ... but do not eat it all this time, all right?"}
 {"context": "Scene: Home", "speaker": "Toriel", "text": "Kris? What is it, honey?"}
 {"context": "Scene: Home", "speaker": "Narrator", "text": "Choose an option"}
 {"context": "Scene: Home", "speaker": "Player", "text": "Me"}
@@ -1013,7 +1167,6 @@
 {"context": "Scene: Home", "speaker": "Toriel", "text": "Oh, Kris...? Flowers? For your mother...? How sweet... ... These are from HIM, are they not. ... Err, well, worry not, Kris, I will... ... find some place for them."}
 {"context": "Scene: Home", "speaker": "Player", "text": "Nevermind"}
 {"context": "Scene: Home", "speaker": "Toriel", "text": "Kris, perhaps you should go to bed early tonight... You do not look quite yourself."}
-{"context": "Scene: Home", "speaker": "Toriel", "text": "Welcome home, honey! Did you have fun with your friend today? By the way, I just finished baking a pie... If you go to bed, it will be cool when you wake. ... but do not eat it all this time, all right?"}
 {"context": "Scene: Scr Text", "speaker": "Narrator", "text": "Kris goes to their room."}
 {"context": "Scene: Scr Text", "speaker": "Narrator", "text": "It's your bed."}
 {"context": "Scene: Scr Text", "speaker": "Narrator", "text": "If you go to bed, this chapter of your adventures will end."}
