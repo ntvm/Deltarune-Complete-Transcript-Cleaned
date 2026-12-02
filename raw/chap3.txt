@@ -452,6 +452,8 @@ KRIS
 > SALSA
 > JAM
 
+[NOTE: On the Normal Route, Kris deliberately coughs to hint at the correct answer ("PIE") to the player. On the Weird Route (Snowgrave), Kris stays completely silent and refuses to give any hint.]
+
 **Susie:** * Uhh...
 **Susie:** * Uhh, well, you'd know.
 
@@ -1175,7 +1177,7 @@ Elnina: * Goodbye...
 *   Director - Mr. "Ant" Tenna
 *   Special Thanks - Dark Fountain That Gives The World Form
 
-**Mr. Tenna::** * STOP! STOP! STOP!!!
+**Mr. Tenna:** * STOP! STOP! STOP!!!
 **Mr. Tenna:** * It CAN'T be over already!! NO!!
 *(The "FUN-O-METER" thermometer rises to 80%.)*
 **Mr. Tenna:** * The FUN-O-METER's still only at 80%!!
@@ -1524,8 +1526,8 @@ Elnina: * Goodbye...
 
 *(Kris approaches the cat.)*
 
-**Rabbik:** * (By the way, I accidentally came here stuck on your clothes.)
-**Rabbik:** * (I'm sure you'll take me back to Castle Town later.)
+**Rabbick:** * (By the way, I accidentally came here stuck on your clothes.)
+**Rabbick:** * (I'm sure you'll take me back to Castle Town later.)
 
 *(Kris approaches the first curtain.)*
 *(Shadowguy let out a funny scream while putting on his socks. Then the curtain closed again.)*
@@ -2772,56 +2774,205 @@ Umm, let's just go, Susie...
 
 *(Zipper steps aside. The team enters the door.)*
 
-###**obj_darkness_void**
+###**obj_room_puzzle_closet_1a**
 
-*(The scene shifts to a dark room, illuminated by old TVs hanging from wires.)*
+*(Susie walks ahead toward the right side of the room while Kris and Ralsei lag behind. Ralsei looks down, speaking quietly so Susie won't hear.)*
 
-**Susie:** * Where the heck is this...?
-**Susie:** * It's kinda cold in here...
+**Ralsei:** * (Umm... Kris... Since now seems like a good moment...)
+**Ralsei:** * (.. We haven't really been able to... discuss much for a while.)
 
-*(The team walks forward.)*
+>**(Choose an option)**
+>
+> > **Ask Susie how she's doing**
+> >
+> > *(Ralsei looks down as Kris walks over to Susie on the right.)*
+> >
+> > **Susie:** * ... what?
+> > **Susie:** * You wanna say something?
+> > **Susie:** * "Ask Susie how she's doing?"
+> >
+> > *(Susie looks up, thinking.)*
+> >
+> > **Susie:** * ... uh, good, I guess.
+> > **Susie:** * (Honestly? Playing with Ralsei and you has been great. Just...)
+> >
+> > *(Susie looks down.)*
+> >
+> > **Susie:** * (We kinda... skipped over the whole, Dark World's not real thing.)
+> > **Susie:** * (I mean, I kind of knew it... couldn't be, you know.)
+> > **Susie:** * (Like, going on adventures, making friends...)
+> > **Susie:** * (It... it already all sounds like a dream.)
+> > **Susie:** * (So the fact that it kind of is...)
+> >
+> > >**(Choose an option)**
+> > >
+> > > > **I'm not a dream:**
+> > > >
+> > > > *(Susie looks surprised for a moment, then bursts out laughing.)*
+> > > >
+> > > > **Susie:** * Hahahaha!
+> > > > **Susie:** * The stupid, creepy way you said that... pretty good.
+> > > > **Susie:** * Arright, Kris. If Ralsei can't come to the Light World...
+> > > > **Susie:** * Then YOU'RE gonna wear doggy ears and do my homework.
+> > > > **Susie:** * ... stop howling! Man, you're such a pain in the ass. Heh.
+> > >
+> > > > ♥ **Your friendships are real:**
+> > > >
+> > > > *(Susie looks surprised for a moment, then bursts out laughing.)*
+> > > >
+> > > > **Susie:** * Hahahaha!
+> > > > **Susie:** * The stupid, fake-heroic way you said that... pretty good.
+> > > > **Susie:** * Arright, Kris. If Ralsei can't come to the Light World...
+> > > > **Susie:** * Then YOU'RE gonna wear doggy ears and do my homework.
+> > > > **Susie:** * ... stop howling! Man, you're such a pain in the ass. Heh.
+> > >
+> > > > **Sucks to be you:**
+> > > >
+> > > > **Susie:** * Haha, like you're one to talk, idiot!
+> > > > **Susie:** * You got so few friends...
+> > > > **Susie:** * Your mom was even happy you, heh...
+> > > > **Susie:** * ... uh, made friends with me, I guess.
+> > > > **Susie:** * ...
+> > > >
+> > > > *(Susie looks aside with a small smile.)*
+> > > >
+> > > > **Susie:** * ... man, we could've been friends way before.
+> > > > **Susie:** * Isn't that stupid...?
+> >
+> > **Susie:** * ... But yeah, maybe it's not real. The dark world.
+> >
+> > *(Susie looks down.)*
+> >
+> > **Susie:** * (I just wish Ralsei would realize...)
+> > **Susie:** * (That doesn't matter to me so much.)
+> >
+> > *(Kris and Susie walk back over toward Ralsei.)*
+> >
+> > **Ralsei:** * (Seems like everything went alright...?)
+>
+> > ♥ **Ask Ralsei how he's doing**
+> >
+> > *(Ralsei blushes in surprise.)*
+> >
+> > **Ralsei:** * Huh? How I'm doing? Umm...
+> > **Ralsei:** * Those games were a lot of fun, weren't they?
+> > **Ralsei:** * I've never played such a game before... I kind of...
+> >
+> > *(Ralsei looks down sadly.)*
+> >
+> > **Ralsei:** * I kind of got so wrapped up...
+> >
+> > >**(Choose an option)**
+> > >
+> > > > **It's okay / Glad you had fun:**
+> > > >
+> > > > **Ralsei:** *(Blushing)* * Haha! Kris, you're always so kind...
+> > >
+> > > > **You got carried away:**
+> > > >
+> > > > **Ralsei:** *(Looking down)* * E-Exactly! I knew I got a little too carried away!
+> >
+> > **Ralsei:** * ... um... Anyway, those games were fun, but...
+> > **Ralsei:** * ... I'm not sure they could replace the festival...
+> > **Ralsei:** * ...
+> > **Ralsei:** * Kris, can... I ask something selfish?
+> > **Ralsei:** * On the day of the festival...
+> > **Ralsei:** * Perhaps... if you could purchase some ice cream or something...
+> >
+> > >**(Choose an option)**
+> > >
+> > > > **Who should I go with?:**
+> > > >
+> > > > *(Ralsei looks surprised.)*
+> > > >
+> > > > >**(Choose an option)**
+> > > > >
+> > > > > > ♥ **Noelle:**
+> > > > > >
+> > > > > > > ♥ *(Normal Route)*
+> > > > > > >
+> > > > > > > **Ralsei:** * Noelle...?
+> > > > > > > **Ralsei:** * Umm, I'm sure if Susie was with you, too...
+> > > > > > > **Ralsei:** * Noelle would probably really appreciate it!
+> > > > > > > **Ralsei:** * I'm sure the three of you would have a lot of fun!
+> > > > > > > **Ralsei:** * Umm, if it's... the three of you.
+> > > > > >
+> > > > > > >*(Weird / Snowgrave Route)*
+> > > > > > >
+> > > > > > > **Ralsei:** * N... Noelle?
+> > > > > > > **Ralsei:** * Kris, I...
+> > > > > > > **Ralsei:** * I think that's...
+> > > > > > > **Ralsei:** * ...
+> > > > > > > **Ralsei:** * A bad choice.
+> > > > > > > **Ralsei:** * I mean, I'm sorry! A bad choice to, make alone.
+> > > > > > > **Ralsei:** * Noelle, might want to go with Susie...
+> > > > > > > **Ralsei:** * I hope you can... figure out a nice solution!
+> > > > >
+> > > > > > **You (Ralsei):**
+> > > > > >
+> > > > > > **Ralsei:** *(Blushing)* * K-Kris! Y-You know I can't go...
+> > > > > > **Ralsei:** *(Hiding face)* * Umm, maybe I should ask Susie to get YOU an ice cream?
+> > > > > > **Ralsei:** *(Peeking out)* * And, um... ride the ferris wheel with you for me...?
+> > > > > > **Ralsei:** * W-wait! Just... Make sure Susie has a good time!
+> > > > > > **Ralsei:** * Make sure she's not lonely... is all I'm asking.
+> > > > >
+> > > > > > **Berdly:**
+> > > > > >
+> > > > > > **Ralsei:** * ...
+> > > > > > **Ralsei:** * Berdly?
+> > > > > > **Ralsei:** * ...
+> > > > > > **Ralsei:** * Umm, you don't have to repeat yourself so loudly, Kris.
+> > > > > > **Ralsei:** * I - you don't have to repeat yourself, Kris.
+> > > > > > **Ralsei:** * If, it's what you really want, Kris!
+> > > > > > **Ralsei:** * I'm sure Susie would be happy to see you, um, spread your wings...
+> > > > >
+> > > > > > **Nobody / Stay in Castle Town:**
+> > > > > >
+> > > > > > **Ralsei:** * You mean... maybe...
+> > > > > > **Ralsei:** * You and Susie could just go to the Castle Town together?
+> > > > > > **Ralsei:** * And spend time with... all of us instead...?
+> > > > > > **Ralsei:** * Kris... That would be really sweet.
+> > > > > > **Ralsei:** * (Umm, I hope that's what you meant...)
+> > >
+> > > > **With whose money?:**
+> > > >
+> > > > **Ralsei:** * O-Of course, Kris! I mean, it'd be your money!
+> > > > **Ralsei:** * And it's not like... I would've contributed anything, anyway.
+> > > > **Ralsei:** * I realized, you know...
+> > > > **Ralsei:** * Being friends is... a responsibility.
+> > > > **Ralsei:** * A responsibility... I can't... fully complete.
+> > > > **Ralsei:** * The cakes I bake, the cotton candy we eat, it might be yummy.
+> > > > **Ralsei:** * ... But, when you return to the Light World, you won't be full.
+> > > > **Ralsei:** * Kris, at least as long as you're there...
+> > > > **Ralsei:** * I can know she won't be lonely, or hungry.
+> > > > **Ralsei:** * ... Thank you, Kris.
+> > >
+> > > > **Sure / Okay:**
+> > > >
+> > > > **Ralsei:** * Thank you, Kris!
+> > > > **Ralsei:** * I realized... being friends is... a responsibility.
+> > > > **Ralsei:** * A responsibility... I can't... fully complete.
+> > > > **Ralsei:** * The cakes I bake, the cotton candy we eat, it might be yummy.
+> > > > **Ralsei:** * ... But, when you return to the Light World, you won't be full.
+> > > > **Ralsei:** * Kris, at least as long as you're there...
+> > > > **Ralsei:** * I can know she won't be lonely, or hungry.
+> > > > **Ralsei:** * ... Thank you, Kris.
+> >
+> > *(Susie walks back in from the right.)*
+> >
+> > **Susie:** * Hey, are you guys going to hang around talking all day or what?
+> > **Susie:** * Let's go.
+>
+> > **Don't**
+> >
+> > **Ralsei:** * (Umm, okay...!)
+> >
+> > *(Susie walks back in from the right.)*
+> >
+> > **Susie:** * Hey, are you guys going to hang around talking all day or what?
+> > **Susie:** * Let's go.
 
-**Ralsei:** * Umm... Kris... Since now seems like a good moment...
-**Ralsei:** * We haven't really been able to... discuss much for a while.
-**Ralsei:** * I wonder if you should... ask Susie how she's doing...?
-> ♥ Ask Susie how she's doing / Ask Ralsei how he's doing / Don't
-
-*(Kris turns to Susie.)*
-
-**Susie:** * ... what?
-**Susie:** * You wanna say something about Ralsei?
-
-*(Kris turns to Ralsei.)*
-
-**Ralsei:** * Ask Susie how she's doing?
-
-*(Kris turns to Susie.)*
-
-**Susie:** * Ask Susie how she's doing?
-**Susie:** * ... uh, good, I guess.
-**Susie:** * Honestly? Playing with Ralsei and you has been great. Just...
-**Susie:** * We kinda... skipped over the whole, Dark World's not real thing.
-**Susie:** * I mean, I kind of knew it... couldn't be, you know.
-**Susie:** * Like, going on adventures, making friends...
-**Susie:** * It... it already all sounds like a dream.
-**Susie:** * So the fact that it kind of is...
-**Susie:** * ... doesn't mess me up so much.
-> Sucks to be you / I'm not a dream / ♥ Your friendships are real
-
-**Susie:** * Hahahaha!
-**Susie:** * The stupid, fake-heroic way you said that... pretty good.
-**Susie:** * Alright, Kris. If Ralsei can't come to the Light World...
-**Susie:** * Then YOU'RE gonna wear doggy ears and do my homework.
-**Susie:** * ... stop howling! Man, you're such a pain in the ass. Heh.
-**Susie:** * ... But yeah, maybe it's not real. The dark world.
-**Susie:** * I just wish Ralsei would realize...
-**Susie:** * That doesn't matter to me so much.
-
-*(Ralsei approaches them.)*
-
-**Ralsei:** * Seems like everything went alright...?
-
-*(The team moves on. They enter the next room with six large screens.)*
+*(The team moves on together. They enter the next room with six large screens.)*
 
 ###**obj_censored_room**
 

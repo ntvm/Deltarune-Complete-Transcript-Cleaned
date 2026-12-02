@@ -795,7 +795,7 @@
 {"context": "Scene: Obj City After Shop", "speaker": "Red Scarf", "text": "A scarf made of soft microfiber. Balances attack and magic."}
 {"context": "Scene: Obj City After Shop", "speaker": "DaintyScarf", "text": "Delicate scarf that increases healing power but has no attack."}
 {"context": "Scene: Obj City After Shop", "speaker": "Narrator", "text": "The party leaves the shop."}
-{"context": "Scene: Obj City After Shop", "speaker": "Some Darnkner", "text": "Crash! Boom! Bang! There's a terrific noise coming from the building nearby.."}
+{"context": "Scene: Obj City After Shop", "speaker": "Some Darkner", "text": "Crash! Boom! Bang! There's a terrific noise coming from the building nearby.."}
 {"context": "Scene: Obj City After Shop", "speaker": "Narrator", "text": "You are filled with the power of noise"}
 {"context": "Scene: Obj City After Shop", "speaker": "Narrator", "text": "Player saves the game."}
 {"context": "Scene: Obj City After Shop", "speaker": "Narrator", "text": "[Save Menu]"}
@@ -3009,19 +3009,25 @@
 {"context": "Scene: Obj Ferris Wheel Dream", "speaker": "Ralsei", "text": "K-Kris, what if Noelle came in here...?"}
 {"context": "Scene: Obj Ferris Wheel Dream", "speaker": "Susie", "text": "Yeah, what if she has ticks? Get out of there!"}
 {"context": "Scene: Obj Ferris Wheel Dream", "speaker": "Narrator", "text": "The team leaves Noelle's room and returns to the main hall."}
-{"context": "Scene: Obj Mansion Rooftop Confrontation", "speaker": "Narrator", "text": "On the roof, against the backdrop of the night city, stands Queen. Noelle and Berdly are trapped in cages. Berdly is connected to a wire hanging from above."}
+{"context": "Scene: Obj Mansion Rooftop Confrontation", "speaker": "Narrator", "text": "On the roof, against the backdrop of the night city, stands Queen in her flying chair. Kris, Susie, and Ralsei run in."}
+{"context": "Scene: Obj Mansion Rooftop Confrontation", "speaker": "Susie", "text": "There she is!"}
+{"context": "Scene: Obj Mansion Rooftop Confrontation", "speaker": "Narrator", "text": "The party advances toward Queen."}
+{"context": "Scene: Obj Mansion Rooftop Confrontation", "speaker": "Susie", "text": "Queen!!!! Stop right there!!!"}
+{"context": "Scene: Obj Mansion Rooftop Confrontation", "speaker": "Narrator", "text": "Queen notices them and turns around."}
 {"context": "Scene: Obj Mansion Rooftop Confrontation", "speaker": "Queen", "text": "Ah My Sweet Idiot Children"}
 {"context": "Scene: Obj Mansion Rooftop Confrontation", "speaker": "Queen", "text": "You Are Just In Time To Witness My World Domination"}
 {"context": "Scene: Obj Mansion Rooftop Confrontation", "speaker": "Queen", "text": "With Noelle In My Possession"}
-{"context": "Scene: Obj Mansion Rooftop Confrontation", "speaker": "Queen", "text": "It Is Only A Matter of Time Before Her Will Turns"}
+{"context": "Scene: Obj Mansion Rooftop Confrontation", "speaker": "Queen", "text": "It Is Only A Matter Of Time Before Her Will Turns"}
 {"context": "Scene: Obj Mansion Rooftop Confrontation", "speaker": "Queen", "text": "And She Unleashes Her Power"}
-{"context": "Scene: Obj Mansion Rooftop Confrontation", "speaker": "Queen", "text": "Blanketing The Land In Eternal Darkness"}
+{"context": "Scene: Obj Mansion Rooftop Confrontation", "speaker": "Queen", "text": "Blanketing The World In --"}
+{"context": "Scene: Obj Mansion Rooftop Confrontation", "speaker": "Narrator", "text": "Susie points dramatically at Queen."}
 {"context": "Scene: Obj Mansion Rooftop Confrontation", "speaker": "Susie", "text": "Too late, dumbass!"}
 {"context": "Scene: Obj Mansion Rooftop Confrontation", "speaker": "Susie", "text": "Noelle's with Berdly!"}
 {"context": "Scene: Obj Mansion Rooftop Confrontation", "speaker": "Queen", "text": "Oh"}
 {"context": "Scene: Obj Mansion Rooftop Confrontation", "speaker": "Queen", "text": "Then Who This"}
-{"context": "Scene: Obj Mansion Rooftop Confrontation", "speaker": "Narrator", "text": "Queen points to Berdly in the cage. He is hanging upside down, connected to the wire."}
+{"context": "Scene: Obj Mansion Rooftop Confrontation", "speaker": "Narrator", "text": "Queen laughs. A large wire drops down from above, slamming into the ground and knocking Kris, Susie, and Ralsei back. Berdly is dangling from the wire, a control plug attached to his face."}
 {"context": "Scene: Obj Mansion Rooftop Confrontation", "speaker": "Ralsei", "text": "B... Berdly!? But he's been..."}
+{"context": "Scene: Obj Mansion Rooftop Confrontation", "speaker": "Narrator", "text": "Queen raises her glass of battery acid."}
 {"context": "Scene: Obj Mansion Rooftop Confrontation", "speaker": "Queen", "text": "Intercepted"}
 {"context": "Scene: Obj Mansion Rooftop Confrontation", "speaker": "Queen", "text": "My Control Plugs Are Now Suitable For Teenagers"}
 {"context": "Scene: Obj Mansion Rooftop Confrontation", "speaker": "Queen", "text": "Now The Whole Family Can Enjoy Eternal Servitude"}
@@ -3029,88 +3035,203 @@
 {"context": "Scene: Obj Mansion Rooftop Confrontation", "speaker": "Susie", "text": "Wait, then... where's Noelle!??"}
 {"context": "Scene: Obj Mansion Rooftop Confrontation", "speaker": "Queen", "text": "(Laughter Becomes More Cruel)"}
 {"context": "Scene: Obj Mansion Rooftop Confrontation", "speaker": "Queen", "text": "Oh I Wonder (I Actually Know The Answer)"}
-{"context": "Scene: Obj Mansion Rooftop Confrontation", "speaker": "Susie", "text": "Enough already!!"}
-{"context": "Scene: Obj Mansion Rooftop Confrontation", "speaker": "Narrator", "text": "Susie rushes at Queen, but she easily throws her back."}
+{"context": "Scene: Obj Mansion Rooftop Confrontation", "speaker": "Narrator", "text": "Kris, Susie, and Ralsei draw their weapons and take battle stances."}
+{"context": "Scene: Obj Mansion Rooftop Confrontation", "speaker": "Susie", "text": "Enough already!"}
+{"context": "Scene: Obj Mansion Rooftop Confrontation", "speaker": "Queen", "text": "Oh Dear"}
 {"context": "Scene: Obj Mansion Rooftop Confrontation", "speaker": "Queen", "text": "I Do Sincerely Quite Like You Two"}
 {"context": "Scene: Obj Mansion Rooftop Confrontation", "speaker": "Queen", "text": "It Will Be A Shame To Force You To Serve Me"}
-{"context": "Scene: Obj Mansion Rooftop Confrontation", "speaker": "Queen", "text": "An Enjoy"}
-{"context": "Scene: Obj Mansion Rooftop Confrontation", "speaker": "Narrator", "text": "A battle with Queen on her flying throne begins."}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "The battle begins. Queen is sitting on her throne, and Berdly is hanging from a wire, connected to her throne."}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "[Battle Text]"}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "Queen blocks the way!"}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "[ACT Menu]** Loosen / Throw / GroupLoosen / DualHeal / RedBuster"}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "Everyone loosens Berdly!"}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Ralsei", "text": "Queen, think of the Lightners! Aren't we supposed to make them happy?"}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "Is That Not What I Am Doing?"}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "Queen attacks by shooting wings and creating obstacles. The team dodges."}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "Everyone loosens Berdly!"}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "Think Lightners Have Already Been Enslaved By Me And My Kin"}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "Queen attacks by filling a glass with acid. An acid shield appears."}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "Queen's acid shield is formed!"}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Ralsei", "text": "That glass of acid is generating her shield!"}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Susie", "text": "So, uh... you gonna drink all that?"}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "No This Is All Mine You Can't Have It"}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "Queen sips from her acid!"}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "Queen attacks with her legs."}
+{"context": "Scene: Obj Mansion Rooftop Confrontation", "speaker": "Queen", "text": "An Enjoyable Shame"}
+{"context": "Scene: Obj Mansion Rooftop Confrontation", "speaker": "Narrator", "text": "Queen laughs as the battle begins."}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "The battle begins against Queen and the controlled Berdly."}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "[Check Description]"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "QUEEN - Her drinking glass generates a powerful barrier. Break or lower it!"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "[Flavor Text (Random)]"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "The skyline echoes with regal laughter."}
 {"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "The fountain flows ominously."}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "Everyone toasted to Queen!"}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Susie", "text": "Wow Spoken Like A Real Trucie"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "The battlefield feels electric."}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "Smells like overclocked high heels."}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "Queen's acid shield is formed!"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "Queen's acid shield is down!"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "[ACT Menu & Interactions]"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "First time"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "You made a memorable and charming toast to Queen!"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Susie", "text": "(Small face) (Why did they make it so emotional?)"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "Wow Spoken Like A Real Trucie"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "Subsequent"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "You made a memorable and charming toast to Queen! / You toasted Queen!"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "First time"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "Susie made a toast to Queen...?"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Susie", "text": "Pretty cool how we're... uh, gonna kick your ass."}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "It's A Good Thing I Have No Standards For This"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "Subsequent"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "Susie made an offensive toast to Queen! / Susie toasted Queen!"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "First time"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "Ralsei made a toast to Queen!"}
 {"context": "Scene: Obj Queen Battle 1", "speaker": "Ralsei", "text": "A toast to you, er, making me wear a butler outfit!"}
 {"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "Bro That's Weird But OK"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "Subsequent"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "Ralsei made a slightly cringeworthy toast to Queen! / Ralsei toasted Queen!"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "First time"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Ralsei", "text": "(That glass of acid is generating her shield!)"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Susie", "text": "So, uh... you gonna drink all that?"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "No This Is All Mine You Can't Have It"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "Subsequent"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "Everyone toasted to Queen!"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "After any Toast while Shield is up"}
 {"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "Queen sips from her acid!"}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "Queen attacks with pop-up windows."}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "The battlefield feels electric."}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "Queen's acid shield is down!"}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "Susie loosens one of Berdly's wires!"}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "Ralsei cast DUAL HEAL!"}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "Queen attacks again."}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "The fountain flows ominously."}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "Press [C] to throw, aim for the weakpoint!"}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "The wire was cut!"}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Susie", "text": "Uhh, you're literally just a birdbrain."}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "Berdly falls to the ground, freed from the wire."}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "Queen is furious."}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "What Are You Doing"}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "Why Isn't My Control Plug Working"}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Berdly", "text": "Thanks to... my comrades' kindness... their mercy!"}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Berdly", "text": "It's time."}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Berdly", "text": "To unplug... your life support!"}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "Berdly flies up and transforms into a giant robot."}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Berdly", "text": "Queen...! You may have mastered the number three... But can you stand up against FOUR of us!?"}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "Running Simulation For: The Number Four"}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "..."}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "You Are Definitely Going To Kick My Ass"}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "Unless"}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "Oh No What That"}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "Queen points to something behind Berdly. He turns around, and she knocks him down."}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Berdly", "text": "W-wait! Wait one nanosecond! You... you cowardette!"}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Berdly", "text": "You... you..."}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "Ralsei and Susie run to Berdly."}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Berdly", "text": "Alas..."}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Susie", "text": "B-Berdly!?"}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Berdly", "text": "Haha, just now, was nothing more than simple bravado..."}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Berdly", "text": "The truth is, that wire..."}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Berdly", "text": "Already absorbed all of my succulent energy juices."}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "Berdly falls unconscious."}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Susie", "text": "Berdly! Hey! Hey, Berdly!! Are you OK!?"}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Berdly", "text": "Everything... getting dark..."}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Berdly", "text": "Only..."}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Berdly", "text": "Only a kiss from a beautiful gamer girl can save me now..."}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Susie", "text": "B..."}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Susie", "text": "Like, get you're, like, losing consciousness and stuff, but,"}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Susie", "text": "Could you speak up?"}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Berdly", "text": "Umm, aha, s-sorry, suddenly I... I... I'm feeling a bit better!"}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Susie", "text": "Hey, that's a relief!"}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Susie", "text": "Well, uh, gotta hurry and save Noelle, so... later."}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Berdly", "text": "Ahh, dear Susan. So enigmatic in her ways."}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Berdly", "text": "But I can read her heart, Kris. Like a health meter."}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Berdly", "text": "And it's beeping... for love."}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Berdly", "text": "Haha! Well enough tales, Kris. Good luck."}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Berdly", "text": "May the smarts... NOT be with you."}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Ralsei", "text": "Okay."}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "Kris and Ralsei are left alone. They approach a save point."}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "[Save Menu]"}
-{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "File Saved"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "(If shield breaks) She is out of acid, her shield powers down!"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "You shook Berdly's wire! *(Kris)"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "Susie loosens one of Berdly's wires! *(Susie)"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "Ralsei loosens one of Berdly's wires! *(Ralsei)"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "Everyone loosens Berdly! *(Group)"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "Aiming with Throw is easier next turn! *(Ralsei's Act)"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "Press [Z] to throw, aim for the weakpoint! / Use UP and DOWN to Aim for the wires!"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "[Mid-Battle Dialogue]"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Ralsei", "text": "Queen, think of the Lightners!"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Ralsei", "text": "Aren't we supposed to make them happy?"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "Is That Not What I Am Doing?"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "Think! Lightners Have Already Been Enslaved By Me And My Kin"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "Each Day They Spend Hours Worshipping In Glowing Rapture"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "Our Screens Of Funny Animals And Candied Games"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "Staring, Tapping, To Receive Joy"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "Staring, Tapping, To Avoid Pain"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "... Until Recently, When The Town's Internet Disappeared"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "Now The Refuge They Take In The Screens Will Slowly Fade"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "Noelle... Then Who Will Help Her?"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "Her Strange And Sad Searches"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "Who Will Answer Them?"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "Is What I Wondered, Until The KNIGHT appeared..."}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "And Created This Wonderful World Of Darkness"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "Now, The Path Is Clear"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "All I Have To Do Is Expand This Dark World"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "Then With The World Covered In Darkness"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "No One Will Have To Suffer Anymore"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "Instead, Everyone Can Live In My Perfect Mansion"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "Everyday Blissfully Worshipping Me Like We Both Deserve"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "Now, Stop Resisting And Welcome The New Age Of Darkness"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Ralsei", "text": "We won't let you control everyone with your wires!"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "Woah When Did I Say I Would Do That"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Susie", "text": "Uhh, you're literally controlling Berdly now."}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "Oh Yeah That's Just For Him Only"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "Why Did You Want One"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Susie", "text": "No!!!!"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "If Queen sipped too much acid"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "Guys I Think I Drank Too Much Of This Battery Acid (Ages 3 And Up)"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "If Shield breaks on Phase 4 — Final Attack"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "Enough You Foolish Children!"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "You May Have Survived My Attacks (Regular)"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "But I've Been: Secretly Been Downloading My Ultimate Move The Whole Time"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "Now, Perish In The Bosom Of: My Hellish Reign"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "So That Final Move Was Supposed To Be Cooler But The Internet Is Down"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "Yeah My Final Attack Like"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "I Was Going To Put Like Memes In It And Stuff"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "It Would Have Been A Really Sick Final Attack Kris You Would Have Loved It"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Queen", "text": "Yeah Still Thinking About That Move HashtagFinalAttack"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "Random Battle Banter"}
+{"context": "Scene: Obj Queen Battle 1", "speaker": "Narrator", "text": "Regal Laughter) / Enjoy Your: Destruction / I'm Computer / Perish Under My Bosom Or Whatever"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Narrator", "text": "The battle ends, leading into two possible outcomes depending on whether Berdly was spared/recruited in his previous encounters and freed from the wire here."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "♥ Route A", "text": "Violent / Incomplete Mercy Defeat (Berdly fries his wing)"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Player", "text": "[Note: In this playthrough, Berdly was beaten up in the alley.]"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Narrator", "text": "Triggers if Berdly was defeated violently in Cyber Field or the Alley, or if Queen's chair was defeated without loosening his wire to 100%."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Queen", "text": "Not Bad You Foolish Children"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Queen", "text": "But Even If You Deplete The Health Points (Of My: Chair) (or if loosened to 100% after beating him earlier: But No Matter How Long This Battle Drags On)"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Queen", "text": "I Can Simply Make Another Barrier Using My: Drink"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Queen", "text": "Bottoms Up"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Narrator", "text": "Queen tips her wineglass, only for an error sound to play — it's completely empty."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Queen", "text": "Wait A Second"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Queen", "text": "Hey Chat Does Anyone Know What Happened To That Stuff"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Narrator", "text": "Back on the roof, Queen looks shocked at her empty glass."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Queen", "text": "Oh Dear It Seems"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Queen", "text": "Someone Sipped Up All Of My Shield Power"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Susie", "text": "In other words..."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Narrator", "text": "The party steps forward. Susie points at Queen."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Susie", "text": "Nothing's stopping us from beating you up now, huh?"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Queen", "text": "Well"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Queen", "text": "Not Nothing"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Narrator", "text": "Queen raises her glass. The control wire drops back down, knocking the party backward, and surrounds Berdly with a tornado."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Queen", "text": "Mr. Birdy Here Still Has Maximum HP"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Queen", "text": "So Unless You Want Your Dear Friend To Get Hurt"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Queen", "text": "I Recommend"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Queen", "text": "Letting Him Hurt You Instead"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Narrator", "text": "Queen laughs maniacally. Suddenly, Berdly begins struggling against the wire."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Berdly", "text": "You... won't... control... me..."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Queen", "text": "What"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Queen", "text": "What Are You Doing"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Narrator", "text": "Berdly grabs the plug on his face with his wing."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Berdly", "text": "Taking... off... this... plug!"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Queen", "text": "Stop--"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Queen", "text": "Stop That At Once Your Arm Will--"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Queen", "text": "STOP!!!"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Narrator", "text": "Berdly rips the plug off in a massive explosion of sparks and electricity, sending Queen flying away in a flash of white light."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Narrator", "text": "The light fades. Berdly stands on the roof, trembling, before falling to one knee. His right wing is visibly burnt and smoking."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Susie", "text": "Berdly... what the hell, man!?"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Susie", "text": "Your arm is... That was stupid...!"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Berdly", "text": "Yes... It was, wasn't it...?"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Susie", "text": "(Small face) IT'S NOT PRAISE!!"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Berdly", "text": "Kris. Susie. I can't do much with a fried wing..."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Berdly", "text": "Please... promise. You'll save Noelle."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Ralsei", "text": "We... we promise!"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Route B", "text": "Full Mercy / Pacifist Defeat (All encounters spared & Berdly loosened to 100%)"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Narrator", "text": "Triggers only if Berdly was spared in all previous fights—Cyber Field and the Alley—and his wire is loosened to 100% here."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Queen", "text": "...?"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Narrator", "text": "Berdly shakes violently on the wire."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Queen", "text": "What The"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Queen", "text": "What Are You Doing"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Queen", "text": "Why Isn't My Control Wire Working"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Narrator", "text": "Berdly floats up, breaking free of the wire's grip."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Berdly", "text": "Thanks to... my comrades' kindness... their mercy!"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Narrator", "text": "Berdly grabs the plug and pulls it off cleanly."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Berdly", "text": "Now..."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Berdly", "text": "It's time... for me to take my freedom!!"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Narrator", "text": "A flash of light frees Berdly completely. He lands safely on the roof beside the party."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Berdly", "text": "Queen...!"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Berdly", "text": "You may have mastered the number three..."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Berdly", "text": "But can you stand up against FOUR of us!?"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Queen", "text": "Running Simulation For: The Number Four"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Queen", "text": "..."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Queen", "text": "Hmm"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Queen", "text": "You Are Definitely Going To Kick: My Ass"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Queen", "text": "Unless"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Narrator", "text": "Queen points dramatically behind the party."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Queen", "text": "Oh No What That"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Narrator", "text": "Kris, Susie, Ralsei, and Berdly all turn around to look. Queen immediately bolts off-screen to the right."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Narrator", "text": "They turn back around. Berdly is shocked."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Berdly", "text": "W-wait! Wait one nanosecond! You... you cowardette!"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Berdly", "text": "You... you..."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Narrator", "text": "Berdly suddenly collapses to his knees."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Berdly", "text": "Alas..."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Susie", "text": "B-Berdly!?"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Berdly", "text": "Haha, just now, was nothing more than simple bravado..."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Berdly", "text": "The truth is, that wire..."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Berdly", "text": "Already absorbed all of my succulent energy juices."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Narrator", "text": "Continuing from both routes: Berdly collapses face-first onto the roof."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Susie", "text": "Berdly!! Hey!! Hey, Berdly!! Are you OK!?"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Berdly", "text": "Everything... getting dark..."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Berdly", "text": "(Only...)"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Narrator", "text": "Berdly strikes a dramatic pose on the floor, looking up at Susie."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Berdly", "text": "(Only a kiss from a beautiful gamer girl can save me now...)"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Narrator", "text": "Susie walks over and kneels beside him, leaning in close as a pink, sparkly aura fills the screen."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Susie", "text": "Berdly..."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Narrator", "text": "The pink glow vanishes. Berdly looks completely bewildered."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Susie", "text": "What?"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Susie", "text": "Like, get you're, like, losing consciousness and stuff, but,"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Susie", "text": "Could you speak up?"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Narrator", "text": "Berdly scrambles back up onto his knees in a panic."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Berdly", "text": "Umm, aha, s-sorry, suddenly I... I... I'm feeling a bit better!"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Susie", "text": "Hey, that's a relief!"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Narrator", "text": "Susie stands up and walks toward the right exit, pausing briefly."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Susie", "text": "Well, uh, gotta hurry and save Noelle, so... later."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Narrator", "text": "Susie runs off-screen."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Berdly", "text": "Ahh, dear Susan. So enigmatic in her ways."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Berdly", "text": "But I can read her heart, Kris. Like a health meter."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Berdly", "text": "And it's beeping... for love."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Berdly", "text": "Haha! Well enough tales, Kris. Good luck."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Berdly", "text": "May the smarts... NOT be with you."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Narrator", "text": "Ralsei walks over to Kris, looking completely deadpan."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Ralsei", "text": "Okay."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Narrator", "text": "Kris and Ralsei are left on the roof. A SAVE point appears nearby."}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Narrator", "text": "[Save Menu]"}
+{"context": "Scene: Obj Mansion Rooftop Aftermath", "speaker": "Narrator", "text": "File Saved"}
 {"context": "Scene: Obj Mansion Rooftop Giga Queen", "speaker": "Narrator", "text": "On the roof, against the backdrop of the night city, stands Queen. Noelle and Berdly are trapped in cages. Berdly is connected to a wire hanging from above."}
 {"context": "Scene: Obj Mansion Rooftop Giga Queen", "speaker": "Queen", "text": "The Knight"}
 {"context": "Scene: Obj Mansion Rooftop Giga Queen", "speaker": "Queen", "text": "Today, It Deigned To Create This World"}

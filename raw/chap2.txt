@@ -1076,7 +1076,7 @@ Back
 *   **DaintyScarf:** Delicate scarf that increases healing power but has no attack.
 
 *(The party leaves the shop.)*
-**Some Darnkner:** * Crash! Boom! Bang! There's a terrific noise coming from the building nearby..
+**Some Darkner:** * Crash! Boom! Bang! There's a terrific noise coming from the building nearby..
 *(You are filled with the power of noise)*
 
 *(Player saves the game.)*
@@ -3902,129 +3902,330 @@ Back
 
 ###**obj_mansion_rooftop_confrontation**
 
-*(On the roof, against the backdrop of the night city, stands Queen. Noelle and Berdly are trapped in cages. Berdly is connected to a wire hanging from above.)*
+*(On the roof, against the backdrop of the night city, stands Queen in her flying chair. Kris, Susie, and Ralsei run in.)*
+
+**Susie:** * There she is!
+
+*(The party advances toward Queen.)*
+
+**Susie:** * Queen!!!! Stop right there!!!
+
+*(Queen notices them and turns around.)*
 
 **Queen:** * Ah My Sweet Idiot Children
 **Queen:** * You Are Just In Time To Witness My World Domination
 **Queen:** * With Noelle In My Possession
-**Queen:** * It Is Only A Matter of Time Before Her Will Turns
+**Queen:** * It Is Only A Matter Of Time Before Her Will Turns
 **Queen:** * And She Unleashes Her Power
-**Queen:** * Blanketing The Land In Eternal Darkness
+**Queen:** * Blanketing The World In --
+
+*(Susie points dramatically at Queen.)*
+
 **Susie:** * Too late, dumbass!
 **Susie:** * Noelle's with Berdly!
+
 **Queen:** * Oh
 **Queen:** * Then Who This
 
-*(Queen points to Berdly in the cage. He is hanging upside down, connected to the wire.)*
+*(Queen laughs. A large wire drops down from above, slamming into the ground and knocking Kris, Susie, and Ralsei back. Berdly is dangling from the wire, a control plug attached to his face.)*
 
 **Ralsei:** * B... Berdly!? But he's been...
+
+*(Queen raises her glass of battery acid.)*
+
 **Queen:** * Intercepted
 **Queen:** * My Control Plugs Are Now Suitable For Teenagers
 **Queen:** * Now The Whole Family Can Enjoy Eternal Servitude
 **Queen:** * (Sort Of Regal Mostly Cruel Laughter)
+
 **Susie:** * Wait, then... where's Noelle!??
+
 **Queen:** * (Laughter Becomes More Cruel)
 **Queen:** * Oh I Wonder (I Actually Know The Answer)
-**Susie:** * Enough already!!
 
-*(Susie rushes at Queen, but she easily throws her back.)*
+*(Kris, Susie, and Ralsei draw their weapons and take battle stances.)*
 
+**Susie:** * Enough already!
+
+**Queen:** * Oh Dear
 **Queen:** * I Do Sincerely Quite Like You Two
 **Queen:** * It Will Be A Shame To Force You To Serve Me
-**Queen:** * An Enjoy
+**Queen:** * An Enjoyable Shame
 
-*(A battle with Queen on her flying throne begins.)*
+*(Queen laughs as the battle begins.)*
+
+---
 
 ###**obj_queen_battle_1**
 
-*(The battle begins. Queen is sitting on her throne, and Berdly is hanging from a wire, connected to her throne.)*
+*(The battle begins against Queen and the controlled Berdly.)*
 
-**[Battle Text]**
-*   Queen blocks the way!
-*   **[ACT Menu]** Loosen / Throw / GroupLoosen / DualHeal / RedBuster
-*   Everyone loosens Berdly!
-**Ralsei:** * Queen, think of the Lightners! Aren't we supposed to make them happy?
+**[Check Description]**
+* QUEEN - Her drinking glass generates a powerful barrier. Break or lower it!
+
+**[Flavor Text (Random)]**
+* The skyline echoes with regal laughter.
+* The fountain flows ominously.
+* The battlefield feels electric.
+* Smells like overclocked high heels.
+* Queen's acid shield is formed!
+* Queen's acid shield is down!
+
+**[ACT Menu & Interactions]**
+* **Kris's Toast:**
+  * *(First time)*
+    * You made a memorable and charming toast to Queen!
+    **Susie:** *(Small face)* (Why did they make it so emotional?)
+    **Queen:** * Wow Spoken Like A Real Trucie
+  * *(Subsequent)*
+    * You made a memorable and charming toast to Queen! / You toasted Queen!
+* **Susie's Toast:**
+  * *(First time)*
+    * Susie made a toast to Queen...?
+    **Susie:** * Pretty cool how we're... uh, gonna kick your ass.
+    **Queen:** * It's A Good Thing I Have No Standards For This
+  * *(Subsequent)*
+    * Susie made an offensive toast to Queen! / Susie toasted Queen!
+* **Ralsei's Toast:**
+  * *(First time)*
+    * Ralsei made a toast to Queen!
+    **Ralsei:** * A toast to you, er, making me wear a butler outfit!
+    **Queen:** * Bro That's Weird But OK
+  * *(Subsequent)*
+    * Ralsei made a slightly cringeworthy toast to Queen! / Ralsei toasted Queen!
+* **Group Toast:**
+  * *(First time)*
+    **Ralsei:** * (That glass of acid is generating her shield!)
+    **Susie:** * So, uh... you gonna drink all that?
+    **Queen:** * No This Is All Mine You Can't Have It
+  * *(Subsequent)*
+    * Everyone toasted to Queen!
+* *(After any Toast while Shield is up)*
+  * Queen sips from her acid!
+  * *(If shield breaks)* She is out of acid, her shield powers down!
+* **Loosen (when Shield is down):**
+  * You shook Berdly's wire! *(Kris)*
+  * Susie loosens one of Berdly's wires! *(Susie)*
+  * Ralsei loosens one of Berdly's wires! *(Ralsei)*
+  * Everyone loosens Berdly! *(Group)*
+* **Throw / RedBuster (Aiming):**
+  * Aiming with Throw is easier next turn! *(Ralsei's Act)*
+  * Press [Z] to throw, aim for the weakpoint! / Use UP and DOWN to Aim for the wires!
+
+**[Mid-Battle Dialogue]**
+**Ralsei:** * Queen, think of the Lightners!
+**Ralsei:** * Aren't we supposed to make them happy?
 **Queen:** * Is That Not What I Am Doing?
-*   *(Queen attacks by shooting wings and creating obstacles. The team dodges.)*
-*   Everyone loosens Berdly!
-**Queen:** * Think Lightners Have Already Been Enslaved By Me And My Kin
-*   *(Queen attacks by filling a glass with acid. An acid shield appears.)*
-*   Queen's acid shield is formed!
-*   **Ralsei:** * That glass of acid is generating her shield!
-*   **Susie:** * So, uh... you gonna drink all that?
-*   **Queen:** * No This Is All Mine You Can't Have It
-*   Queen sips from her acid!
-*   *(Queen attacks with her legs.)*
-*   The fountain flows ominously.
-*   Everyone toasted to Queen!
-*   **Susie:** * Wow Spoken Like A Real Trucie
-*   **Ralsei:** * A toast to you, er, making me wear a butler outfit!
-*   **Queen:** * Bro That's Weird But OK
-*   Queen sips from her acid!
-*   *(Queen attacks with pop-up windows.)*
-*   The battlefield feels electric.
-*   Queen's acid shield is down!
-*   Susie loosens one of Berdly's wires!
-*   Ralsei cast DUAL HEAL!
-*   *(Queen attacks again.)*
-*   The fountain flows ominously.
-*   Press [C] to throw, aim for the weakpoint!
-*   The wire was cut!
-**Susie:** * Uhh, you're literally just a birdbrain.
-*   *(Berdly falls to the ground, freed from the wire.)*
-*   *(Queen is furious.)*
-**Queen:** * What Are You Doing
-**Queen:** * Why Isn't My Control Plug Working
-**Berdly:** * Thanks to... my comrades' kindness... their mercy!
-**Berdly:** * It's time.
-**Berdly:** * To unplug... your life support!
 
-*(Berdly flies up and transforms into a giant robot.)*
+**Queen:** * Think! Lightners Have Already Been Enslaved By Me And My Kin
+**Queen:** * Each Day They Spend Hours Worshipping In Glowing Rapture
+**Queen:** * Our Screens Of Funny Animals And Candied Games
+**Queen:** * Staring, Tapping, To Receive Joy
+**Queen:** * Staring, Tapping, To Avoid Pain
+**Queen:** * ... Until Recently, When The Town's Internet Disappeared
+**Queen:** * Now The Refuge They Take In The Screens Will Slowly Fade
+**Queen:** * Noelle... Then Who Will Help Her?
+**Queen:** * Her Strange And Sad Searches
+**Queen:** * Who Will Answer Them?
+**Queen:** * Is What I Wondered, Until The KNIGHT appeared...
+**Queen:** * And Created This Wonderful World Of Darkness
+**Queen:** * Now, The Path Is Clear
+**Queen:** * All I Have To Do Is Expand This Dark World
+**Queen:** * Then With The World Covered In Darkness
+**Queen:** * No One Will Have To Suffer Anymore
+**Queen:** * Instead, Everyone Can Live In My Perfect Mansion
+**Queen:** * Everyday Blissfully Worshipping Me Like We Both Deserve
+**Queen:** * Now, Stop Resisting And Welcome The New Age Of Darkness
 
-**Berdly:** * Queen...! You may have mastered the number three... But can you stand up against FOUR of us!?
-**Queen:** * Running Simulation For: The Number Four
-**Queen:** * ...
-**Queen:** * You Are Definitely Going To Kick My Ass
-**Queen:** * Unless
-**Queen:** * Oh No What That
+**Ralsei:** * We won't let you control everyone with your wires!
+**Queen:** * Woah When Did I Say I Would Do That
 
-*(Queen points to something behind Berdly. He turns around, and she knocks him down.)*
+**Susie:** * Uhh, you're literally controlling Berdly now.
+**Queen:** * Oh Yeah That's Just For Him Only
 
-**Berdly:** * W-wait! Wait one nanosecond! You... you cowardette!
-**Berdly:** * You... you...
+**Queen:** * Why Did You Want One
+**Susie:** * No!!!!
 
-*(Ralsei and Susie run to Berdly.)*
+*(If Queen sipped too much acid)*
+**Queen:** * Guys I Think I Drank Too Much Of This Battery Acid (Ages 3 And Up)
 
-**Berdly:** * Alas...
-**Susie:** * B-Berdly!?
-**Berdly:** * Haha, just now, was nothing more than simple bravado...
-**Berdly:** * The truth is, that wire...
-**Berdly:** * Already absorbed all of my succulent energy juices.
+*(If Shield breaks on Phase 4 — Final Attack)*
+**Queen:** * Enough You Foolish Children!
+**Queen:** * You May Have Survived My Attacks (Regular)
+**Queen:** * But I've Been: Secretly Been Downloading My Ultimate Move The Whole Time
+**Queen:** * Now, Perish In The Bosom Of: My Hellish Reign
+**Queen:** * So That Final Move Was Supposed To Be Cooler But The Internet Is Down
+**Queen:** * Yeah My Final Attack Like
+**Queen:** * I Was Going To Put Like Memes In It And Stuff
+**Queen:** * It Would Have Been A Really Sick Final Attack Kris You Would Have Loved It
+**Queen:** * Yeah Still Thinking About That Move HashtagFinalAttack
 
-*(Berdly falls unconscious.)*
+*(Random Battle Banter)*
+* (Regal Laughter) / Enjoy Your: Destruction / I'm Computer / Perish Under My Bosom Or Whatever
 
-**Susie:** * Berdly! Hey! Hey, Berdly!! Are you OK!?
+---
+
+###**obj_mansion_rooftop_aftermath**
+
+*(The battle ends, leading into two possible outcomes depending on whether Berdly was spared/recruited in his previous encounters and freed from the wire here.)*
+
+> **♥ Route A: Violent / Incomplete Mercy Defeat (Berdly fries his wing)**
+> [Note: In this playthrough, Berdly was beaten up in the alley.]
+>
+> *(Triggers if Berdly was defeated violently in Cyber Field or the Alley, or if Queen's chair was defeated without loosening his wire to 100%.)*
+>
+> **Queen:** * Not Bad You Foolish Children
+> **Queen:** * But Even If You Deplete The Health Points (Of My: Chair) *(or if loosened to 100% after beating him earlier: But No Matter How Long This Battle Drags On)*
+> **Queen:** * I Can Simply Make Another Barrier Using My: Drink
+> **Queen:** * Bottoms Up
+>
+> *(Queen tips her wineglass, only for an error sound to play — it's completely empty.)*
+>
+> **Queen:** * Wait A Second
+> **Queen:** * Hey Chat Does Anyone Know What Happened To That Stuff
+>
+> *(Back on the roof, Queen looks shocked at her empty glass.)*
+>
+> **Queen:** * Oh Dear It Seems
+> **Queen:** * Someone Sipped Up All Of My Shield Power
+> **Susie:** * In other words...
+>
+> *(The party steps forward. Susie points at Queen.)*
+>
+> **Susie:** * Nothing's stopping us from beating you up now, huh?
+> **Queen:** * Well
+> **Queen:** * Not Nothing
+>
+> *(Queen raises her glass. The control wire drops back down, knocking the party backward, and surrounds Berdly with a tornado.)*
+>
+> **Queen:** * Mr. Birdy Here Still Has Maximum HP
+> **Queen:** * So Unless You Want Your Dear Friend To Get Hurt
+> **Queen:** * I Recommend
+> **Queen:** * Letting Him Hurt You Instead
+>
+> *(Queen laughs maniacally. Suddenly, Berdly begins struggling against the wire.)*
+>
+> **Berdly:** * You... won't... control... me...
+> **Queen:** * What
+> **Queen:** * What Are You Doing
+>
+> *(Berdly grabs the plug on his face with his wing.)*
+>
+> **Berdly:** * Taking... off... this... plug!
+> **Queen:** * Stop--
+> **Queen:** * Stop That At Once Your Arm Will--
+> **Queen:** * STOP!!!
+>
+> *(Berdly rips the plug off in a massive explosion of sparks and electricity, sending Queen flying away in a flash of white light.)*
+>
+> *(The light fades. Berdly stands on the roof, trembling, before falling to one knee. His right wing is visibly burnt and smoking.)*
+>
+> **Susie:** * Berdly... what the hell, man!?
+> **Susie:** * Your arm is... That was stupid...!
+> **Berdly:** * Yes... It was, wasn't it...?
+> **Susie:** *(Small face)* IT'S NOT PRAISE!!
+> **Berdly:** * Kris. Susie. I can't do much with a fried wing...
+> **Berdly:** * Please... promise. You'll save Noelle.
+> **Ralsei:** * We... we promise!
+
+> **Route B: Full Mercy / Pacifist Defeat (All encounters spared & Berdly loosened to 100%)**
+>
+> *(Triggers only if Berdly was spared in all previous fights—Cyber Field and the Alley—and his wire is loosened to 100% here.)*
+>
+> **Queen:** * ...?
+>
+> *(Berdly shakes violently on the wire.)*
+>
+> **Queen:** * What The
+> **Queen:** * What Are You Doing
+> **Queen:** * Why Isn't My Control Wire Working
+>
+> *(Berdly floats up, breaking free of the wire's grip.)*
+>
+> **Berdly:** * Thanks to... my comrades' kindness... their mercy!
+>
+> *(Berdly grabs the plug and pulls it off cleanly.)*
+>
+> **Berdly:** * Now...
+> **Berdly:** * It's time... for me to take my freedom!!
+>
+> *(A flash of light frees Berdly completely. He lands safely on the roof beside the party.)*
+>
+> **Berdly:** * Queen...!
+> **Berdly:** * You may have mastered the number three...
+> **Berdly:** * But can you stand up against FOUR of us!?
+> **Queen:** * Running Simulation For: The Number Four
+> **Queen:** * ...
+> **Queen:** * Hmm
+> **Queen:** * You Are Definitely Going To Kick: My Ass
+> **Queen:** * Unless
+>
+> *(Queen points dramatically behind the party.)*
+>
+> **Queen:** * Oh No What That
+>
+> *(Kris, Susie, Ralsei, and Berdly all turn around to look. Queen immediately bolts off-screen to the right.)*
+>
+> *(They turn back around. Berdly is shocked.)*
+>
+> **Berdly:** * W-wait! Wait one nanosecond! You... you cowardette!
+> **Berdly:** * You... you...
+>
+> *(Berdly suddenly collapses to his knees.)*
+>
+> **Berdly:** * Alas...
+> **Susie:** * B-Berdly!?
+> **Berdly:** * Haha, just now, was nothing more than simple bravado...
+> **Berdly:** * The truth is, that wire...
+> **Berdly:** * Already absorbed all of my succulent energy juices.
+
+---
+
+*(Continuing from both routes: Berdly collapses face-first onto the roof.)*
+
+**Susie:** * Berdly!! Hey!! Hey, Berdly!! Are you OK!?
 **Berdly:** * Everything... getting dark...
-**Berdly:** * Only...
-**Berdly:** * Only a kiss from a beautiful gamer girl can save me now...
-**Susie:** * B...
+**Berdly:** * (Only...)
+
+*(Berdly strikes a dramatic pose on the floor, looking up at Susie.)*
+
+**Berdly:** * (Only a kiss from a beautiful gamer girl can save me now...)
+
+*(Susie walks over and kneels beside him, leaning in close as a pink, sparkly aura fills the screen.)*
+
+**Susie:** * Berdly...
+
+*(The pink glow vanishes. Berdly looks completely bewildered.)*
+
+**Susie:** * What?
 **Susie:** * Like, get you're, like, losing consciousness and stuff, but,
 **Susie:** * Could you speak up?
+
+*(Berdly scrambles back up onto his knees in a panic.)*
+
 **Berdly:** * Umm, aha, s-sorry, suddenly I... I... I'm feeling a bit better!
 **Susie:** * Hey, that's a relief!
+
+*(Susie stands up and walks toward the right exit, pausing briefly.)*
+
 **Susie:** * Well, uh, gotta hurry and save Noelle, so... later.
+
+*(Susie runs off-screen.)*
+
 **Berdly:** * Ahh, dear Susan. So enigmatic in her ways.
 **Berdly:** * But I can read her heart, Kris. Like a health meter.
 **Berdly:** * And it's beeping... for love.
 **Berdly:** * Haha! Well enough tales, Kris. Good luck.
 **Berdly:** * May the smarts... NOT be with you.
+
+*(Ralsei walks over to Kris, looking completely deadpan.)*
+
 **Ralsei:** * Okay.
 
-*(Kris and Ralsei are left alone. They approach a save point.)*
+*(Kris and Ralsei are left on the roof. A SAVE point appears nearby.)*
 
 **[Save Menu]**
-*   File Saved
-
+* File Saved
 ###**obj_mansion_rooftop_giga_queen**
 
 *(On the roof, against the backdrop of the night city, stands Queen. Noelle and Berdly are trapped in cages. Berdly is connected to a wire hanging from above.)*
