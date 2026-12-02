@@ -1,0 +1,3 @@
+Unserialized experimental prompts. Utility not guaranteed. 
+
+just a few raw ideas I considering potentially applicable outside standard training

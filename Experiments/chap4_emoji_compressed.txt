@@ -1,0 +1,56 @@
+[Arc: DELTARUNE_CHAPTER_4_FULL]
+[🧠 PSYCHO-TAGS]
+S: Seeks authority/purpose (🐢). Softening. Oblivious to N's crush (thinks it's just bro-hangout). Hates C's elitism. Disappointed by Toriel 🥴🍷. Sees "Love" prophecy ➡️ seed of hope planted, but hasn't acted on it yet. Desperate for shelter clues.
+N: Deeply 'messed up' attraction to S 💫 (projects a rebellious savior/Dess-figure). Terrified of C(Carol). Nostalgic/confused/passive-aggressive towards K.
+K: Trauma-driven. Third-wheeling S/N.  Hates ❤️.
+R: Zero self-worth, lives only to serve. S protects R's happiness.
+C(Carol): Absolute control ❄️. Hates S. Favors K (secret ally).
+🐢Gerson: Dead mentor figure for S.
+
+[Loc: Home_Morning] 📺Roaring intro (🐟 kidnapped to Shelter). Toriel wakes K. S eats 🥞. Toriel forces Church 👔 (S wears Asriel's suit).
+[Loc: K_Room] S cleans 🩸 stain on bed w/ vinegar. S takes $5. Fridge 📸: S compares Asriel to Ralsei.
+[Loc: Church_Service] Toriel ➡️ choir. S+K in back. Alvin sermon (Gerson lore). Catty reads badly. K 💤. S wakes K ➡️ "Find Shelter code!".
+[Loc: Church_Lobby] 🧃 Minigame. K mixes 🔴+🟡 juice for Alphys. Alphys: "Shelter closed. Only 🐟 & 🦌Mayor go there. 🐟 missing." N: "Mom keeps secrets at 🏠, not City Hall."
+[Loc: Church_Deduction] S connects 🧩: 3 symbols on Shelter = ⛪, 👮, 🌲(Mayor). S tricks N ➡️ "Let's study at ur 🏠!". N 😍 "Yes!".
+[Loc: Church_Out] Asgore 💐 Toriel. Toriel 🗑️💐. Asgore 💐 K. S+K change to normal 👕.
+[Loc: Town_Explore] 🪦Snowy sad. 🛡️Shelter panel (🌲, 👮, 🔺). 🏛️TownHall (Mayor's stuff is at home). 🚓Police (Blooky: 🐟 missing w/ code). 🏥Hospital (Rudy talks 🎡. S shocked N is going alone). 📚Library (Berdly runs). ☕Diner (S draws K on 🪟, remembers Toriel's smile). 💀Sans ("CLOPEN" sign troll).
+[Loc: Holiday_Gates_1] N waiting ⛩️. K holds 💐. S eats 💐 in one bite 🦖. N 🤯❓. S+K awkward 🚶‍♂️🚶‍♀️ away (leave N waiting for 30 mins).
+
+[Loc: CastleTown] 👑King in jail (talks 🕳️Knight & Seam). Seam 🗣️ Addisons poker & 🔮ShadowCrystals.
+[Loc: Castle_Rooms] R combined K+S rooms. 🍵Tea party. R eats 🍰 (first time). S: "U changed". R: "U too".
+[Loc: Ralsei_Room] 🚪 Empty! R: "I don't need things, only serve". S 😡: "Stupid! We'll fill it!". S brings 🗿. R 😭❤️.
+[Loc: TV_Building] K inputs 🔓6453 ➡️ [Mike_Zone].
+[Loc: Mike_Zone] 🤫/🐈 statues. K saves 🐁 ➡️ 🐁 becomes 🖱️cursor. K uses 🖱️ to pet S (S 🤬) & R (R 🥰), equip 🎩.
+[Loc: Vs_Mike] 🎤Mike(Tuxedo) ⚔️ (Flappy 👏). 🐈Cat-Mike ⚔️ (pet cats). 🤠Cowboy-Mike ⚔️. 3 Mikes fail ultimate attack.
+[Loc: Mike_Truth] Mikes = 🟢Pippin;Zapper;Shahowguy! "We pretend to be Mike so 📺Tenna doesn't rage. Who is real Mike?!". Pippin and co 🏃‍♂️💨.
+[Loc: The_Real_Mike] K walks into ⬛ void. Finds giant, unplugged 🎙️ & red string board. K leaves.
+
+[Loc: Mansion_1F] K,S,N 🚶‍♂️🏠🎄. 🎅🤖 (K glued batteries to starve it). Kitchen: C's 🗡️Katana, 🎹.
+[Loc: N_Bed] S hacks 💻 (Skateboard game). N's 👼🪽 & 🌵"Krismas".
+[Loc: Sofa_1] 📱Berdly asks N to 🎡. S 😡 grabs 📱: "NO! I'll take her!". N 🤯😍. S distracts N so K can snoop.
+[Loc: Sofa_2_Gossip] N tells S about 💤dream (K weird, S has tail 🦖). S: "K flirts w/ enemies". N 🤯😡 (N jealous: K flirts w/ who?!). S 😔: "Wish boy from other school could come to 🎡" (S means Ralsei 🐐). N 💔 (Messy jealousy: S likes a boy?) but N smiles: "That's sweet". S sees N+K 🎡 photo. S 😒 (S envious of N+K deep childhood bond). S probes: "Did 🎡 mean something? Were u a couple?". N (passive-aggressive cuz K abandoned her for years) 🤥: "No! It was forced. I made K do everything we ever did." (N believes her own anxiety-lie). S 😌 (S relieved she isn't third-wheeling a couple).
+[Loc: D_Bed_Closet] K hears N's lie through door. K 😳💔 (Blushes/hurts) while 🏒💥 ❤️.
+[Loc: D_Bed] K enters Dess's room. 🎸 = "SHELTER" code. K 🩸🤲💔 (rips ❤️). K puts ❤️ in 🎁. K(no❤️) stays. ❤️ 🏃‍♂️💨 vent.
+[Loc: Basement] ❤️ cuts ⚡. S+N in dark 🔦. N traps ❤️ in 🎒 (thinks = 🐁). ⚡ back.
+[Loc: D_Bed_Battle] K(no❤️) 🏒💥 ❤️. 🔊! S+N hear noise. S finds K & 🎸. S takes 🎸.
+[Loc: LivingRm_Climax] Asgore 🥨. Carol 🚶‍♀️❄️. C 👀 S holding Dess's 🎸 ➡️ 🤬! C: "Leave! 🚫🗣️ N!". S: "I'm taking N to 🎡, jerk!". C 🥾 S. C ➡️ K: "K always welcome 🤝".
+[Loc: Out] S 😡 forgot 🎸🔑. A 🎁🍘. 🌧️. S+K 🚶‍♂️🚶‍♀️ to ⛪.
+
+[Loc: Sanc1_KnightFountain] 🕳️Knight ⚔️. K hit by 🪟glass. S fails heal 🟢. R heals K 💖, but R makes S feel useless 📉.
+[Loc: Sanc1_Explore] 📜Prophecy: "The Cage" (K), "The Girl" (S). S: "I'm important?". S annoyed by 🐢Old Man, but 🐢's lessons make S feel LESS stupid 🧠📈. 👁️Jackenstein Boss. R's surface-heal fails (Jack hurts INSIDE). S uses 💥UltimateHeal (Green Heal-blast). Jack cured! S feels useful 📈.
+[Loc: Sanc1_Gerson] 🐢Old Man. ⚔️Hammer of Justice for 🪓Axe. Phases = Ch1-5 history/future. 🐢 teaches S magic/perseverance. 🐢: "U are the Dragon". S gets 🪓 + 🔮ShadowCrystal.
+[Loc: Church_Intermission] 🚪Main hall locked. S searches for 🐢. Finds ⚱️dust & 🔨 in Alvin's office. S realizes 🐢 is DEAD 💀😭. S writes ✉️ letter for him. S: "I need answers." S uses 🔪 ➡️ ⛲ S opens Dark Fountain!
+[Loc: Sanc2_SusieFountain] 📜Prophecy: "Love finds its way to the Girl". S 🤯💓 (Hope/Love unlocked ➡️ seed planted). Darkners here = rebellious 🤘.
+[Loc: Sanc2_Climb] 🧗‍♀️. 🐢Statue attacks S (Sound of Justice = S fighting past authority). R 💥 shatters statue. R: "Dead can't revive here." S 💔. Find 🔢 code from 🧯Darkner. S seals ⛲.
+[Loc: Sanc3_KnightFountain2] ⬛ floods S1+S2. Darkners awake. 🕳️Knight attacks in pitch black. K's ❤️ glows 💡. S & R take hits 🩸 to protect K.
+[Loc: Sanc3_Chase] 🕳️ breaks 🌉. Recruited Darkners form chain 🤝 to help K,S,R climb.
+[Loc: Sanc3_Cornered] 🕳️ trapped. 🕳️ laughs (Dess's voice). 🕳️ stabs ground 🔪🌍 ➡️ ⛲ ➡️ 👹 TITAN hatches! 🕳️ escapes.
+[Loc: Sanc3_Titan] 🧗‍♂️ Climb Titan pillar. ⚔️ Titan Fetuses (Banish). ⚔️ Titan. Titan heals 🟢. 👻🐢Gerson ghost appears ➡️ 🔨💥 shatters Titan visor! S grabs K ➡️ jumps INSIDE Titan 🕳️. K seals it from inside (S sees ❤️ again).
+[Loc: Sanc3_ProphecyEnd] K tries to back away, 👻✋(Dess) blocks K. S runs to read 📜Final Prophecy. R: "Don't look!". S 👊💥 shatters glass (🩸 hand). S: "I won't let tragedy happen." S denies fate.
+[Loc: Hometown_Night] K touches (doesn't turn) 🚪 handle (🕳️ hiding?). 🌧️. S+K walk to Lake. S still depressed 📉.
+[Loc: Dreemurr_Home] S+K return. Toriel 🥴🍷 partying w/ 💀Sans. S shocked/disappointed 📉 (Realizes Light World adults = neglectful/useless). S leaves 🚶‍♀️ to sleep in school closet.
+[Loc: K_Room] K alone. K 🩸🤲💔 (rips ❤️). K climbs out 🪟 into 🌧️. 📞 "Don't forget, Kris".
+[Arc: Ch4.5_Night_In_Closet (Bridge to Ch5)]
+[Loc: CastleTown_Night] S sleeps in closet ➡️ enters Dark World.
+[Event: The Brainwashing] 👑💻Queen & Darkners 🗣️ S: "Taking N to 🎡 = ROMANTIC DATE 👩‍❤️‍💋‍👩! Not just bro-defense!". S 🤯 (S's mind blown, starts believing the hype).
+[Event: Bookish Love] R 😔 (Guilty he can't go to 🎡 w/ S). R teaches S what R think Love is. Aka ~~"Bookish Love" 📖❤️ (Wholesome, fairytale romance tropes).~~

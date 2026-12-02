@@ -1,0 +1,1494 @@
+<DELTARUNE_Chapter_2_Cyber_City_Complete_Detailed>
+### Segment 1 [obj_city_kris_alone]: Cyber City Entrance & First Alleyway (Solo Kris)
+*(Kris runs right along the blue walkway of Cyber City Entrance past the large pastel "WELCOME TO THE CITY" billboard and animated yellow and pink cat-monitor billboards above moving traffic below, reaching a Save Point).*
+* **Narrator:** "* You have neither fluffy boys nor mean girls with you now."
+* **Narrator:** "* Reluctantly, you are filled with the power from the cat sign."
+
+*(Kris enters the first crosswalk zone. A non-hostile Werewire stands hooked up to a wire next to an "INFO" sign and a pedestrian switch numbered "5 STOP". Kris speaks to the Werewire).*
+* **Werewire:** "* I heard the rollercoasters are undergoing maintenance."
+* **Werewire:** "* That's a pain because it's our only form of public transit."
+
+*(Kris inspects the "INFO" sign).*
+* **Sign:** "* Welcome to Cyber City! Pedestrians need to press the switch to cross traffic!"
+
+*(Kris presses the "5" switch, runs across the first crosswalk past stopped red cars, hits switches "5" and "8" on the median, and dashes across the second crosswalk of pink cars running on orange legs to the far side).*
+*(In the next section, two red-suited Swatchlings sweep the crosswalk between pink cones beneath three yellow warning signs. Kris talks to the Swatchling on the left).*
+* **Swatchling:** "* A large event is going to happen in the streets later."
+* **Swatchling:** "* We were told to make room for something BIG..."
+* **Swatchling:** "* What are we cleaning up for, you ask?"
+* **Swatchling:** "* We don't know. A parade, perhaps?"
+
+*(Kris walks right into the dark alleyway and checks a glowing blue trash can).*
+* **Narrator:** "* (You dug through the trash...)"
+* **Narrator:** "* (And found $20!)"
+* **Narrator:** "* (20 Dark Dollars was added to your MONEY HOLE.)"
+
+*(Kris walks south down the street—briefly spotting Noelle standing at the bottom-right corner—before two Poppups ambush Kris into battle).*
+* **Narrator:** "* Poppups popped up!"
+*(Kris selects [ACT] -> [Click] on the top Poppup).*
+* **Narrator:** "* You unconsciously clicked on a popup about \"monsters 4 humans\" \"in your area,\""
+* **Narrator:** "* Huh...!"
+* **Narrator:** "* Huh...!? That made another one!?"
+*(A third Poppup spawns. Speech bubbles appear from all three).*
+* **Poppup 1:** "This application is only supported by OS 2000."
+* **Poppup 2:** "Click Here! Click Here! Click Here! Click Here!"
+* **Poppup 3:** "Click Here! Click Here! Click Here! Click Here!"
+*(Inside the green bullet box, popup ad windows with Lancer, mice, and cursor-bird bullets fly past; Kris dodges cleanly. On Turn 2, Kris selects [ACT] -> [Click] again).*
+* **Narrator:** "* You just kept clicking and clicking on ads!!"
+*(Poppups multiply rapidly across the screen before glitching out and crashing; all three Poppups are recruited at 100%).*
+* **Narrator:** "* The Poppups crashed!"
+* **Narrator:** "* You won! Got 0 EXP and 231 D$."
+
+*(Back in the alleyway, Kris approaches the Save Point corner and digs in the trash can).*
+* **Narrator:** "* (You dug through the trash...)"
+* **Narrator:** "* (And found a CD Bagel!)"
+* **Narrator:** "* (CD Bagel was added to your STORAGE.)"
+*(Kris walks right into the next alleyway).*
+
+---
+
+### Segment 2 [obj_city_kris_meets_noelle]: The Alleyway Truce — Noelle, Queen & Berdly
+*(Noelle stands alone in the middle of the dark alleyway in her white robe, facing right. As Kris approaches from the left, a [!] pops over Noelle's head. She spins around toward Kris. Her portrait appears with wide, startled eyes, raised eyebrows, open mouth, and beads of sweat).*
+* **Noelle (shocked, sweatdropping):** "* K-Kris!! What are you---"
+
+*(Suddenly, Queen calls out from off-screen to the right. Queen's portrait shows her standard calm, half-lidded smiling visor).*
+* **Queen:** "* Oh Noelle Sweetie"
+
+*(Startled with a [!], Noelle bolts backward into a narrow dark alcove in the upper alley wall, clutching her hands over her mouth. Her portrait switches to wide-eyed panic, sweating heavily).*
+* **Noelle (panicked):** "* (Don't let her find me...)"
+
+*(Queen struts in from the right. Her visor displays red "????").*
+* **Queen:** "* Noelle Sweetie Darling Honey Where Are You"
+*(Queen crosses her arms; her visor shifts to a cheerful smile).*
+* **Queen:** "* We're A Team Now Remember"
+* **Queen:** "* You Still Have To Be My Willing Minion"
+
+*(A [!] pops above Queen's head as she notices Kris standing alone across the alley. Her portrait shifts to her standard visor).*
+* **Queen:** "* ... Kris"
+* **Queen:** "* It Appears"
+* **Queen:** "* Our Comrades Have Pressed The Escape Key On Us"
+*(Queen's visor dims dark with shadows).*
+* **Queen:** "* .... So It Has Come To This..."
+* **Queen:** "* In Order To Find Our Teams..."
+*(Queen's visor blanks).*
+* **Queen:** "* ..."
+*(Queen's visor flashes a broad grin).*
+* **Queen:** "* We Must Form An Uneasy Truce..."
+
+*(A [!] pops over Queen's head as Berdly yells from off-screen. Berdly's portrait shows a loud, dramatic grin).*
+* **Berdly:** "* Queen!! My splendid Queen!! Where are you!!"
+
+*(Queen clutches the sides of her head in panic; her visor flashes red "X" eyes).*
+* **Queen (panicked):** "* Oh No Don't Let Him Find Me"
+
+*(In one sudden leap, Queen vaults straight up onto the wall directly above Noelle's alcove, bracing herself horizontally in full splits right over Noelle's head. Both Queen and Noelle squeeze their eyes shut silently as Berdly walks in from the right).*
+*(Berdly stops, noticing Kris. His portrait wears a smug, squinting glare behind his glasses).*
+* **Berdly:** "* Ah, Kris... NOT the lifeform I was looking for."
+* **Berdly:** "* ... Hmm? Where's the rest of the C+ Squad?"
+* **Berdly:** "* Don't tell me you got abandoned?? HA!!"
+*(Berdly's portrait switches to his exaggerated, side-profile smug laugh).*
+* **Berdly:** "* HAHA!! That's what you get for trusting Susie!! HA!!"
+*(Berdly lowers his arms and looks around confusedly).*
+* **Berdly:** "* H... Huh? Noelle? Queen?"
+* **Berdly:** "* They're just... busy retro gaming somewhere!!"
+*(Berdly points a finger straight upward with fierce confidence).*
+* **Berdly:** "* I bet they're waiting for me on the player select screen!!"
+*(Berdly bursts into his exaggerated side-profile laugh again).*
+* **Berdly:** "* Listening to strangely groovy music!! HAHA! HA!! HA!!"
+*(Berdly drops his arms, turns facing down/away with a deflated, gloomy portrait).*
+* **Berdly:** "* ..."
+* **Berdly:** "* ... Sigh."
+*(Berdly turns back slightly toward Kris, regaining his composed smirk).*
+* **Berdly:** "* So it's come to this."
+* **Berdly:** "* In order to find our respective teams..."
+* **Berdly:** "* It APPEARS..."
+* **Berdly:** "* We must form an uneasy truce..."
+
+*(Still wedged in splits on the wall above Noelle, Queen yells in alarm with red "X" eyes on her visor).*
+* **Queen:** "* What The"
+* **Queen:** "* Who The Beep Said You Could Double Trucies"
+
+*(Berdly blinks in confusion, looking around).*
+* **Berdly:** "* Huh? Did you hear something?"
+*(Queen casually plays it off with a smiling visor).*
+* **Queen:** "* Honk Honk No It's Just The Sounds Of The City"
+*(Berdly looks deadpan).*
+* **Berdly:** "* Oh okay."
+*(Berdly puffs up haughtily).*
+* **Berdly:** "* Hmph. Well I'll be ahead. Don't be LATE!!!"
+*(Berdly walks off-screen to the right).*
+
+*(Queen drops smoothly from the splits back down to the ground).*
+* **Queen:** "* Kris As Part Of Our Truce (The Better One)"
+* **Queen:** "* Keep Distracting Berdly And Find Noelle"
+* **Queen:** "* For You See..."
+*(Queen's visor goes blank).*
+* **Queen:** "* Berdly... He's..."
+*(Queen smiles broadly).*
+* **Queen:** "* OK There's Nothing Wrong With Him He's Just Annoying"
+* **Queen:** "* Toodles"
+*(Queen struts off-screen to the right).*
+
+*(Noelle cautiously steps out of the alcove and walks down to face Kris. Her portrait shifts to a gentle, bashful smile, eyes glancing slightly aside).*
+* **Noelle (shyly smiling):** "* Kris, I... um... if it's okay..."
+* **Noelle (shyly smiling):** "* ... G-got any room for another truce?"
+
+>**(Choose an option)**
+>
+> >**Of course:**
+> >
+> >**Noelle:** *(Relieved, gentle smile)* * Thanks, Kris...
+>
+> >**No Triple Trucies:**
+> >
+> >**Noelle:** *(Playfully laughing, eyes closed)* * Har har, very funny! *(Warm, earnest smile)* * Well, I'd rather take my chances with you than her!
+
+* **Narrator:** "* (Noelle joined the party!)"
+
+*(Noelle now follows closely behind Kris. Kris walks right to the alleyway Save Point and interacts with it).*
+* **Narrator:** "* Noelle has joined your party."
+* **Narrator:** "* You are filled with the power of not knowing what a sugarplum is."
+*(File Saved)*
+
+*(Kris steps back left toward Noelle, triggering a conversation. Noelle's portrait shows a sheepish, shy smile, glancing sideways).*
+* **Noelle (sheepish smile):** "* So, um, any idea where Susie is?"
+*(Kris stands silently. Noelle instantly flushes/panics—her portrait snaps to wide, startled eyes, raised eyebrows, and flustered defensiveness).*
+* **Noelle (flustered/defensive):** "* What!? WHAT?? I'm just asking!! It's a normal question!!"
+
+---
+
+### Segment 3 [obj_city_secret_detours]: Backtracking & Secret Side Detours (Poppups, Nubert & Locked Door)
+*(Kris turns back west, walking past the Swatchlings and crossing both traffic streets in reverse—Noelle repeatedly leaps into the air flailing in comic shock whenever grazed by the pink legged cars. Kris leads Noelle all the way back past the "WELCOME TO THE CITY" sign to the first intersection and turns north up the cone-lined road, ambushing two Poppups).*
+
+*(In battle with Kris and Noelle, Kris selects [ACT] -> [Avoid]).*
+* **Narrator:** "* Noelle got nervous and looked at the ground!"
+* **Narrator:** "* The enemies got shrivelled and TIRED from lack of attention!"
+* **Poppup 1:** "NEED... LOOK... ME..."
+* **Poppup 2:** "NEED... LOOK... ME..."
+*(After dodging popup windows, Kris Defends and Noelle casts [Sleep Mist]).*
+* **Narrator:** "* Noelle cast SLEEPMIST!"
+* **Narrator:** "* You won! Got 0 EXP and 164 D$."
+
+*(Kris and Noelle walk north past the cat-faced cones into the Trash Zone alleyway. Kris interacts with Nubert).*
+* **Nubert:** "* Nuelle, eh? Not a bad name, says Nubert."
+
+*(Kris opens the menu and switches to KEY items, highlighting Lancer—whose sprite bounces underneath).*
+* **Lancer (Description):** "* Ho-ho! A soft cream is following you! Can we make them a bad guy?"
+
+*(Closing the menu, Kris leads Noelle west past a giant pile of junk and floating green neon triangles to a lone, locked gray door. Kris interacts with the door).*
+* **Narrator:** "* (The door is locked.)"
+*(Noelle's portrait switches to wide-eyed, sweatdropping unease, then forces a tense closed-eyed nervous smile, open-mouthed dread, and finally soft, eyes-closed melancholy).*
+* **Noelle (nervous, wide-eyed):** "* Kris...? Wh-why did you bring me here...?"
+* **Noelle (strained smile):** "* No one's home... no, no one's around at all."
+* **Noelle (worried):** "* It's... it's so creepy..."
+* **Noelle (eyes closed, pensive):** "* ..."
+* **Noelle (eyes closed, wistful):** "* (At the same time, it's kind of nostalgic...)"
+
+*(Kris walks back east, digs into a blue trash can).*
+* **Narrator:** "* (You dug through the trash...)"
+* **Narrator:** "* (And found a Dark Candy!)"
+* **Narrator:** "* (Dark Candy was added to your STORAGE.)"
+*(Walking further right, Kris examines a purple trash bag).*
+* **Narrator:** "* (It's an eggplant that looks like a trashbag.)"
+
+*(Returning east to the First Alleyway, Kris talks to Hacker standing near the alley).*
+* **Hacker:** "* I went to the store, and they needed a signature, to use a credit card,"
+* **Hacker:** "* But, when I tried to encrypt my signature,"
+* **Hacker:** "* By drawing random squiggles,"
+* **Hacker:** "* They didn't like that."
+
+---
+
+### Segment 4 [obj_city_alleys_with_noelle]: First Lesson (Virovirokun Battle)
+*(Battle starts with a single Virovirokun. Noelle's portrait appears in wide-eyed, sweatdropping alarm).*
+* **Noelle (panicked):** "* H-huh!? What's going on!?"
+* **Noelle (panicked):** "* What are we doing!?"
+
+*(Kris selects [ACT] -> [TakeCareX]).*
+* **Noelle (confused, wide-eyed):** "* H... huh? What are you telling me to do? ACT...?"
+* **Noelle (panicked):** "* Can someone please explain what's going on?!"
+* **Virovirokun:** "Oh boy, is this your first time in a battle?"
+*(Noelle's portrait shifts to a timid, sheepish look, glancing aside).*
+* **Noelle (sheepish):** "* Uh... well... um... yes."
+* **Virovirokun:** "Oh boy..."
+
+*(The battle screen fades to black).*
+* **Narrator:** "* You and Virovirokun explained how battles work to Noelle."
+
+*(The screen returns. Noelle's portrait lights up with a huge, excited, sparkling grin, shifting to an eager, hopeful smile, then adopting a deadpan, matter-of-fact stare).*
+* **Noelle (excited grin):** "* I get it! It's kind of like Dragon Blazers!"
+* **Noelle (hopeful smile):** "* And if we're nice to you, we can win through mercy?"
+* **Virovirokun:** "Yeah"
+* **Noelle (earnest/deadpan):** "* And the way I have to do that is..."
+* **Noelle:** "* Dressing up in a weird costume."
+* **Virovirokun:** "Yeah"
+* **Noelle (unimpressed deadpan):** "* ..."
+
+*(Kris appears in a doctor coat and Noelle in a nurse costume, tossing medicine—Noelle trips and lands flat on her face).*
+* **Narrator:** "* You and Noelle showed the enemy tender loving care!"
+* **Virovirokun:** "Nice"
+* **Narrator:** "* Virovirokun looks healthy."
+
+>**(Choose an option)**
+>
+> >**Normal Route (Spare Virovirokun):**
+> >
+> >*(Kris spares Virovirokun! You won! Got 0 EXP and 94 D$.)*
+>
+> >**Alternative / Weird Trigger (Cast IceShock):**
+> >
+> >*(Kris Defends to build TP, then commands Noelle to cast [IceShock] under [MAGIC]. A burst of ice crystalizes Virovirokun for 154 damage, freezing it solid).*
+> >* **Narrator:** "* Noelle cast ICESHOCK!"
+> >* **Narrator:** "* You won! Got 110 D$."
+> >* **Narrator:** "* Noelle became stronger." *(Noelle Max HP 90 -> 94; Kris Max HP 122 -> 124. A frozen Virovirokun statue remains standing on the street).*
+
+---
+
+### Segment 5 [obj_mouse_puzzle_normal]: Annoying Mouse Room 1 (All Trolling Branches)
+*(Kris and Noelle turn south into the first Annoying Mouse Room. Kris reads the INFO sign (`Mice will rotate 90 degrees when they collide with the block. Push blocks to get mice in the holes. Use the bell to reset.`) and checks the "out" mouse hole: `(It's a hole for mice to come from.)`.)*
+
+*(Kris steps on the blue release button. A mouse pops out of the "out" hole. Noelle's portrait snaps to sheer horror, hair bristling and eyes wide).*
+* **Noelle (terrified):** "* A M-m-m-m..."
+* **Noelle (terrified):** "* Mouse!?"
+*(Mice scurry across the floor toward Noelle, who leaps high into the air shrieking. Her portrait shifts to a strained, apologetic nervous smile).*
+* **Noelle (nervous smile):** "* S... sorry, Kris, could you... d-deal with them somehow?"
+* **Noelle (hopeful/nervous):** "* Maybe if you can get them in the other mouse hole?"
+
+*(Troll 1: Kris hits the blue switch without blocking the path; a mouse hits the wall and rockets toward Noelle, making her jump in panic).*
+* **Noelle (panicked):** "* K-Kris! If the mice hit a wall, they'll come over here..."
+* **Noelle (nervous smile):** "* (Try using those blocks to get them into the hole?)"
+*(Kris walks right up next to Noelle, making her fluster nervously).*
+* **Noelle (flustered):** "* D-don't let the mice hit the walls, Kris!"
+* **Noelle (panicked):** "* They'll bounce over here and crawl on me...!"
+
+*(Troll 2: Kris walks upward toward the top entrance. Noelle's portrait shifts to an amused, laughing grin).*
+* **Noelle (playful):** "* Oh, merry Krismaaaas--"
+* **Noelle (playful):** "* That's where we came from!"
+* **Noelle (laughing brightly):** "* Kris, are you afraid of mice, too? Fahahaha!"
+
+*(Troll 3: Kris deliberately rotates the green directional tiles to aim the mouse directly at Noelle, releasing it so it charges straight into her and sends her leaping in alarm. Noelle's portrait drops to an exasperated, squinting glare, then a dry, mildly traumatized look).*
+* **Noelle (exasperated glare):** "* Gosh, you did that on purpose, didn't you!?"
+* **Noelle (dry/deadpan):** "* (It's like when they swapped my eggnog with mayo...)"
+
+*(Troll 4: Kris walks toward the bottom exit three times).*
+* **Noelle (nervous, forced smile):** "* H-hey, Kris? You can't leave yet, y'know!"
+* **Noelle:** "* You need to deal with the mice, first."
+* **Noelle (smiling encouragingly):** "* You can do it, Kris! I believe in you!"
+*(Second attempt: Noelle's portrait turns anxious and pleading with sweatdrops).*
+* **Noelle (anxious):** "* Kris, you, um... aren't gonna leave me here, are you?"
+* **Noelle (sweatdropping/pleading):** "* Th-think about all the p-pencils I gave you!"
+* **Noelle (pleading):** "* The... the peppermint cookies I shared with you!"
+* **Noelle (desperate smile):** "* I'll do your homework for you."
+*(Third attempt: Noelle looks genuinely hurt and wide-eyed).*
+* **Noelle (worried/hurt):** "* Kris? Are... you really going to leave me...?"
+
+>**(Choose an option)**
+>
+> >**Sorry, I'll do the puzzle:**
+> >
+> >**Noelle:** *(Relieved, shy smile)* * Th-thanks, Kris...
+>
+> >**Proceed:**
+> >
+> >*(Weird Route abandonment / threat trigger — skipped in Normal Route).*
+
+*(Finally, Kris flips the left directional arrow and releases the mouse cleanly into the "in" hole. The door opens; Noelle walks over smiling sheepishly).*
+* **Noelle (relieved smile):** "* L-looks like that took care of it..."
+*(Both exit south).*
+
+---
+
+### Segment 6 [obj_city_susie_ralsei_fun]: Addisons & Spotting Susie and Ralsei
+*(Kris and Noelle walk south past a smiling Yellow Addison standing in a doorway booth).*
+* **Yellow Addison:** "* We are Addisons! All we do is advertise!!"
+* **Yellow Addison:** "* This is an advertisement too!" *(Small text: "Advertisements now only $9.99!")*
+
+*(Walking right and north up the street, Kris speaks to a Blue Addison).*
+* **Blue Addison:** "* Don't like advertisements? Block ads for only $9.99!"
+* **Blue Addison:** "* Change your mind? Bring them back for only $9.99!"
+
+*(Kris and Noelle step north into the plaza overlooking a pink Addison's cotton candy stand, where Susie and Ralsei are standing together eating cotton candy. Noelle stops at the row of cones, staring in awe; her portrait switches to wide, sparkling, blushing eyes, then lowers into a bashful frown, squints in confusion/partial recognition, and ends in wide-eyed panic).*
+* **Noelle (starstruck, blushing):** "* (S... Susie...!! She's right there...!!)"
+* **Noelle (bashful/discouraged):** "* (But I... I can't get the courage to say anything...)"
+* **Noelle (confused):** "* (...?)"
+* **Noelle (worried/thinking):** "* (Who's that person she's with, anyway...?)"
+* **Noelle (squinting):** "* (It looks kind of like...)"
+* **Noelle (panicked wide-eyed):** "* (Ahhh, they're looking over here! Let's go!!)"
+*(If interacted with again: `*(Noelle panicked)* * (Let's get out of here!)`)*
+
+---
+
+### Segment 7 [obj_city_after_mouse_puzzle]: Slide & Ambyu-Lance Encounter
+*(Kris slides down a vertical blue strip between digital city rooftops adorned with glowing "LOOK", "AD", dolphin, and green figure signs, landing near a yellow Addison. Noelle drops down right behind Kris. Kris walks down and immediately collides with a patrolling Ambyu-Lance in front of a row of pink traffic cones, triggering a battle against two Ambyu-Lances).*
+* **Battle Narration:** "* Ambyu-Lances beeped"
+
+*(Kris selects [ACT] -> [Hospitality] on the top Ambyu-Lance, while Noelle acts alongside Kris. Both Kris and Noelle point forward simultaneously, raising both enemies' Mercy gauges).*
+* **Battle Narration:** "* Noelle acted warmly towards Ambyu-Lance!"
+*(Noelle's portrait appears with a gentle, reassuring smile).*
+* **Noelle:** "* Needles aren't scary... medicine's important, you know?"
+* **Ambyu-Lance (Top):** "This girl is so sweet... Let's give her free bullets!"
+* **Ambyu-Lance (Bottom):** "All in a day's work, wee-woo."
+
+*(During the enemy attack, ambulances and spinning plus-sign needles move through a green road-shaped bullet box. On Turn 2, Kris selects [Check] on the top Ambyu-Lance while Noelle's overworld battle sprite repeatedly puts on and takes off a tiny white nurse cap with a red cross at high speed, raising Mercy by +50%).*
+* **Battle Narration:** "* AMBYU-LANCE - If it doesn't find an accident, it'll make one!"
+* **Battle Narration:** "* Noelle takes on and off her nurse hat really fast!"
+* **Ambyu-Lance (Top & Bottom):** "All in a day's work, wee-woo."
+*(Both Ambyu-Lances reach 100% Mercy and are spared simultaneously).*
+* **Battle Narration:** "* Kris spared Ambyu-Lance!" *(Recruit 1/4).*
+* **Battle Narration:** "* Noelle spared Ambyu-Lance!" *(Recruit 2/4).*
+* **Battle Narration:** "* You won! * Got 0 EXP and 180 D$."
+
+---
+
+### Segment 8 [obj_city_queen_poster]: Yellow Addison, Queen Poster & Pink Ribbon
+*(Back in the overworld, Kris and Noelle walk past a yellow Addison standing in a doorway marked "Buy!": `"We are Addisons! All we do is advertise!! / This is an advertisement too! (Advertisements now only $9.99†)"`.)*
+
+*(Continuing left into a darker alley next to a red treasure chest and a poster showing Queen smiling next to a "#1" trophy, Kris inspects the poster. Noelle turns toward it, her portrait shifting to a troubled downcast look, baffled with a sweatdrop, solemn shut eyes, furrowed vulnerable brow, and finally a weak, wistful half-smile).*
+* **Noelle (troubled):** "* (Queen... She says she wants me to be happy, but...)"
+* **Noelle (baffled, sweatdropping):** "* (Why would I want to eat a casserole made of wires?)"
+* **Noelle (solemn, distressed):** "* (And why can't I... Just... Refuse?)"
+* **Noelle (downcast, vulnerable):** "* (Sometimes I feel like...)"
+* **Noelle (weak, wistful half-smile):** "* (Kris and Dad are the only ones I can say no to...)"
+
+*(Kris opens the red treasure chest next to them, obtaining `Pink Ribbon`, and equips it onto Noelle in place of RoyalPin).*
+* **Narrator:** "* (You opened the treasure chest.) * (Inside was Pink Ribbon.) * (Pink Ribbon was added to your ARMORs.)"
+* **Noelle (under menu):** "... feels familiar."
+
+---
+
+### Segment 9 [obj_city_traffic_citizens]: Upper Walkway, Traffic & Plugged Citizens
+*(Kris and Noelle backtrack out to the upper sidewalk lined with yellow exclamation warning signs and cross the multi-lane traffic puzzle controlled by numbered "5" and "8" STOP switches. On the right sidewalk stand a tall neon-wired NPC and a smaller white-faced NPC in a black suit).*
+* **Wired NPC:** "* Can't even cross the street without getting my ass kicked."
+* **Wired NPC:** "* I love the city."
+* **Suited NPC:** "* Since everyone else got plugged they're a lot more agreeable."
+* **Suited NPC:** "* It's nice."
+
+---
+
+### Segment 10 [obj_ferris_wheel_ad]: The Giant Ferris Wheel Billboard (All Branches)
+*(Kris and Noelle stop before a large illuminated billboard displaying a bright yellow Ferris wheel against a purple city skyline. Kris inspects the sign).*
+* **Narrator:** "* (It's an advertisement for a giant ferris wheel.)"
+*(Noelle's portrait beams with an ecstatic, wide-eyed open-mouthed grin, shifts to a soft, warm open-eyed smile, glances aside in shy, hopeful wistfulness, and ends in an embarrassed grimace with squeezed eyes and a sweatdrop).*
+* **Noelle (excited grin):** "* Gosh, that's amazing!"
+* **Noelle (warm, open-eyed smile):** "* Makes the one at the festival look like a toy, haha!"
+* **Noelle (shy, wistful smile):** "* I... I wonder if Susie would want to..."
+* **Noelle (awkwardly laughing):** "* ... Gosh, who am I kidding?"
+
+>**(Choose an option)**
+>
+> >**I will ride with you:**
+> >
+> >**Noelle:** *(Skeptical squint)* * Oh, so you can shake it when we reach the top? *(Cringing memory, eyes squeezed shut)* * Just like at the festival when we were kids? *(Playful, suspicious glare)* * I KNOW there's a catch with you, Kris! NO thanks!
+> > *(Weird Route Sub-Branch if active: [Noelle will ride with me] -> Startled/uneasy "... h... huh?" -> flustered nervous smile "S-sure, if you, um... really want to! / You can, um, make up for when we were kids!" -> frozen unsettled "(... Since when did Kris get so...)" -> forced nervous laugh "(N... no way, it's gotta be some kind of prank!)"; OR [Sorry] -> warm laugh "Um, it's ok, I know you can't help being a goof. / We ALL know you can't help it! Fahaha!!")*
+>
+> >**Susie would:**
+> >
+> >**Noelle:** *(Hopeful, blushing)* * R-really? Y-you really think so? *(Cheerful closed-eyes laugh)* * Faha, and coming from Susie Expert Kris! Thanks! *(Blank silence)* * ... *(Squinting, suspiciously baffled)* * (Hey, Kris, how'd YOU become the Susie Expert!?)
+>
+> >**Susie wouldn't:**
+> >
+> >**Noelle:** *(Flustered, startled)* * Y-you're right! Even if I asked her, she'd... *(Grimacing)* * Probably just laugh at me. *(Wide-eyed, blushing fluster)* * And, gosh, push me to the ground, and... *(Starry-eyed, blushing daydream)* * L-laugh at me some more, and then... *(Panicked, sweating)* * (... What were we talking about again?)
+
+---
+
+### Segment 11 [obj_shoe_shop]: Pink Addison & "Dating Shoes"
+*(Kris and Noelle step down into an alley where a pink Addison stands inside a shoe-store storefront).*
+* **Pink Addison:** "* Ohhon!! Two young beings together on a school night..."
+* **Pink Addison:** "* Could I interest you in some brand new Dating Shoes...?"
+
+*(Noelle's eyes widen in flustered panic, shifting to a strained, sweating smile, before dropping into quiet inner reflection: gentle closed-eyed smile, calm earnest eyes, and finally uncertain confusion).*
+* **Noelle (flustered panic):** "* H-huh...? No, no, you've got it totally wrong!"
+* **Noelle (strained, sweating smile):** "* Kris and I are just... umm... fr... friends?"
+* **Noelle (gentle, closed-eyed smile):** "* (Kris's been my neighbor forever...)"
+* **Noelle (gentle smile):** "* (We've been through so much, sometimes it feels like...)"
+* **Noelle (calm, earnest):** "* (We know each other better than anyone.)"
+* **Noelle (uncertain confusion):** "* (... yet, somehow, it's hard to say we're exactly friends...?)"
+
+>**(Choose an option)**
+>
+> >**We're friends:**
+> >
+> >**Noelle:** *(Cheerful, closed-eyes smile)* * Yep! That's right! We're friends! *(Shy, softly touched glance aside)* * (It's... surprisingly nice just hearing Kris say that...)
+>
+> >**We're something else:**
+> >
+> >**Noelle:** *(Wide-eyed, horrified bewilderment)* * (Wh-what does that mean???) *(Panicked, sweating grimace)* * (There's no good interpretation, that's for sure!)
+
+* **Pink Addison:** "* Ah, you two don't look together!"
+* **Pink Addison:** "* Can I interest you in some brand new Divorcing Shoes...?"
+
+---
+
+### Segment 12 [obj_lightning_puzzle_normal]: The Forcefield Switch Puzzle & Cardboard Boxes
+*(Kris and Noelle head down and reach a cyan electric forcefield blocked by two floor switches and two traffic cones).*
+* **Noelle:** "* Hmm, looks like you need to hold it down."
+* **Noelle:** "* Kris, you keep standing on this one!"
+*(Noelle walks right toward the second switch, but Kris immediately steps off the left switch, snapping the electric barrier back on. Noelle spins around in wide-eyed panic, then shifts into a deadpan, half-lidded, sardonic squint).*
+* **Noelle (panicked):** "* Kris!! Stay on the switch! Stay! Stay!"
+* **Noelle (sardonic squint):** "* ... gosh, do you need a dog treat or something?"
+
+>**(Choose an option)**
+>
+> >**Yes:**
+> >
+> >**Noelle:** *(Stunned, huge sweating eyes)* * (... why did they sound so genuine?)
+
+*(Kris steps back onto the left switch. Noelle walks through and stands on the right switch).*
+* **Noelle:** "* OK, now you come over here!"
+*(Instead of walking to her, Kris runs back to the left edge of the room. Noelle shouts in panic, before Kris turns back and joins her past the barrier).*
+* **Noelle (panicked):** "* Kris! Get back here!!"
+* **Noelle (smiling warmly):** "* Nice teamwork!"
+
+*(They walk south down a dark corridor and pass three stacked cardboard boxes. Kris inspects the boxes).*
+* **Narrator:** "* (You became lost in the craftsmanship.)"
+* **Narrator:** "* (Of the boxes.)"
+
+### Segment 13 [obj_city_queen_truce]: Queen's Trucy Monologue & Berdly's Golden Statue
+*(Approaching a brightly lit blue plaza ahead, Noelle spots Queen and gasps with a [!] icon, freezing behind the corner in terrified panic).*
+* **Noelle (panicked):** "* Kris, it's Queen... She's right over there!"
+* **Noelle (terrified):** "* C-Can you distract her somehow!!?"
+
+*(Kris steps into the plaza alone. Queen stands holding a goblet of glowing green liquid, notices Kris with a [!], and laughs).*
+* **Queen (Visor: "LMAO"):** "* Lmao"
+* **Queen:** "* You're here"
+*(Queen raises her goblet enthusiastically).*
+* **Queen:** "* Sorry Kris While I've Been Looking For You"
+* **Queen:** "* I've Had Like 4 Of These All-Ages Appropriate"
+* **Queen:** "* Glasses of Pure Battery Acid"
+*(Queen hurls the goblet to the ground; it shatters and erupts in a small burst of sparks. She crosses her arm calmly).*
+* **Queen:** "* Don't Worry That Was My Throwing Glass It's Safe"
+*(Queen walks casually closer).*
+* **Queen:** "* Look"
+* **Queen:** "* Kris Cross Applesauce"
+* **Queen:** "* Now That We Are Trucies I Feel Like We Are On The Same"
+* **Queen:** "* Mathematical Wavelength"
+*(Queen leans down and wraps an arm affectionately over Kris's shoulder, striking a pose).*
+* **Queen:** "* You Get Me Kris"
+* **Queen:** "* You Do Not Do Crazy Things Like \"Have Opinions\""
+* **Queen:** "* Or Scream When I Capture You"
+* **Queen:** "* Or Tell Me Horrible Plans For Smartboy Theme Park"
+* **Queen:** "* I Just Cannot Compute It"
+* **Queen:** "* Why Everyone Else Is So... Ungrateful"
+*(Queen pulls out another goblet and hurls it down; it triggers a massive violent explosion).*
+* **Queen:** "* Whoops That Was My Extra Dangerous Glass"
+*(Queen's visor switches to "HA HA" as she laughs).*
+* **Queen:** "* Kris"
+* **Queen:** "* I Just Want To Make Everyone Smile"
+* **Queen:** "* And If I Become An Evil Villain To Accomplish That"
+* **Queen:** "* Is That Bad?"
+* **Queen:** "* It's Okay"
+* **Queen:** "* You Do Not Have To Answer"
+* **Queen (Visor: "LMAO"):** "* You Would Be Wrong"
+* **Queen:** "* But Kris... While We're Still Trucies"
+* **Queen:** "* Maybe We Could... Make The Most Of It"
+
+*(An arcade cabinet drops into the center of the plaza with a thud).*
+* **Queen:** "* We Could Play That Game Again"
+* **Queen:** "* Wasn't That... Fun, Kris"
+*(Queen steps close and bends down to eye level with Kris).*
+* **Queen:** "* Just You And Me"
+* **Queen (Visor: "NICE"):** "* Having A Good Time"
+* **Queen:** "* No One Else To Get In The Way"
+
+*(Suddenly, a colossal golden statue of a muscular Berdly in "IQ" briefs flexing with a smaller Berdly clinging to his bicep crashes down onto the plaza, crushing the arcade cabinet. Berdly drops down from the statue's arm).*
+* **Berdly:** "* Queen!! I've been looking everywhere to show you this!!"
+* **Berdly:** "* A monument to our greatness... Together."
+* **Queen (Visor: "????"):** "* Oh"
+* **Queen (Visor: "????"):** "* Um"
+* **Queen:** "* How Do I Put This"
+* **Queen:** "* Very..."
+* **Queen:** "* ..."
+* **Queen (Visor: "LYING"):** "* Smart"
+* **Queen (Visor: "LYING"):** "* So Smart You Are"
+* **Queen (Visor: "LYING"):** "* I Love Tolerating You"
+* **Berdly:** "* Haha!! I KNEW you'd be enamored. Such perfect taste."
+* **Queen (Visor: "LYING"):** "* Very Cool Statues"
+* **Queen:** "* I Did Not Know You Had... Nipples"
+* **Berdly:** "* Haha... I will SOON... in our IDEAL WORLD."
+* **Berdly:** "* Kris, feel free to admire our artisanship."
+* **Berdly:** "* Queen and I have PLANS to consider."
+* **Queen:** "* Haha Yes Oooh So Good Looking Forward To That"
+* **Queen:** "* MMmmm Yum Yum Yum Yum Yum"
+* **Queen:** "* Let's Go Burghley"
+
+*(Berdly runs off to the right; Queen walks slowly after him while talking, then backs up and sprints off to the left).*
+* **Queen (Visor: "LYING"):** "* Keep Going I Am Right Behind You"
+* **Queen:** "* Procedurally Lowering The Volume Of My Voice"
+* **Queen:** "* Sorry Kris I Must Alt Tab Out Of Here"
+
+*(Outside the plaza, Queen runs straight past Noelle, who is wearing a cardboard box over her head with a goofy face drawn on it).*
+* **Queen:** "* Wow Cool Face"
+
+*(Noelle runs back into the plaza to Kris, wearing the box).*
+* **Noelle:** "* Phew..."
+* **Noelle:** "* Looks like my disguise worked."
+*(Noelle lifts off the box with a relieved, awkward smile).*
+* **Noelle (relieved smile):** "* It's silly looking, but it beats hiding..."
+*(She puts the box back over her head, beaming).*
+* **Noelle:** "* Let's get going, Kris!"
+
+*(As they walk right, Noelle bumps directly into the base of the giant golden Berdly statue).*
+* **Noelle:** "* Just realized... I can't see anything... haha..."
+*(She removes the box, laughing nervously).*
+* **Noelle (nervous laugh):** "* Guess I'll try not to wear it unless I have to."
+* **Noelle:** "* OK, let's go for real this time!!"
+
+*(Kris loops around and inspects Berdly's statue four times in a row while Noelle watches).*
+*(1st inspection: Noelle bursts into huge open-mouthed laughter, sighs in relief, looks silently awkward, and grimaces with a sweatdrop).*
+* **Noelle (laughing wildly):** "* What is this!? Fahahahaha..."
+* **Noelle:** "* ... phew!"
+* **Noelle:** "* ..."
+* **Noelle (grimacing, sweatdropping):** "* (Kris, can you stop looking at this?)"
+*(2nd inspection: Noelle's portrait turns wide-eyed and exasperated).*
+* **Narrator:** "* (You became lost in the craftsmanship.)"
+* **Noelle (wide-eyed exasperation):** "* (Why do we have to look at it twice?)"
+* **Narrator:** "* (There's so much to look at here.)"
+* **Noelle (exasperated):** "* (Kris!?)"
+*(3rd inspection: Noelle's eyes widen nervously with a forced, tense smile).*
+* **Narrator:** "* (It's a work of art.)"
+* **Noelle (nervous wide eyes):** "* (What part are you looking at?!)"
+* **Noelle (forced smile):** "* If I say I like it, will you stop looking at it?"
+*(4th inspection: Noelle stares awkwardly, then snaps into a fierce, shouting scowl).*
+* **Noelle (awkward stare):** "* Hey, isn't this thing just the best...?"
+* **Narrator:** "* (This statue seems to suck bad.)"
+* **Noelle (furious shout):** "* KRIS!!!!!!!"
+
+---
+
+### Segment 14 [obj_city_after_shop]: Sweet Cap'n Cakes, Cyber Shoes, Tea Shop & Mannequin
+*(Kris and Noelle head right into a small shop alcove where Sweet, Cap'n, and K_K stand behind three cardboard-box counters in front of colorful equalizer bars).*
+* **Sweet:** "* Yo! How's it hangin'?"
+* **Sweet:** "* We're making some extra money by selling in the city!"
+* **Cap'n:** "* We gotta make those bucks somehow!! Heheh!!"
+* **Sweet:** "* Gotta buy new gear!!"
+* **Cap'n:** "* Gotta get new kicks!!"
+* **K_K:** "* I wanna buy a car!"
+* **Sweet:** "* Good thinkin', K_K! Gotta have a way to get around!"
+* **K_K:** "* Honk! Honk!"
+
+*(Kris steps up to the counter. Cap'n opens the shop menu).*
+* **Cap'n:** "* What'll it be, chief? I got CD Bagels, $80 a pop!"
+*(Kris selects [Talk]).*
+* **Cap'n:** "* And who is that, ahem, madimoyzel?"
+* **Sweet:** "* Leave her alone, Cap!"
+* **Cap'n:** "* Nice radio antenna you got there..."
+* **Sweet:** "* Those are antlers, Cap!"
+* **Cap'n:** "* H-huh!? I, uhh... hmm."
+* **Cap'n:** "* ..."
+* **Cap'n:** "* Let's play her a song!"
+*(Upbeat music starts and K_K begins dancing happily with musical notes).*
+* **Cap'n:** "* This music, it's nice music."
+* **Cap'n:** "* That's my favorite genre."
+*(Kris buys a CD Bagel for $80).*
+* **Shop Narration:** "* (CD Bagel was added to your STORAGE.)"
+
+*(As Kris leaves the counter, the trio talks about Berdly's statue).*
+* **Cap'n:** "* Did you like the big statue?"
+* **Sweet:** "* Building it sucked!"
+* **K_K:** "* Took a lot of scrap."
+* **Sweet:** "* The other job we did was way better!"
+* **K_K:** "* It was big."
+* **Cap'n:** "* It's gonna blow your mind!"
+* **K_K:** "* It was big."
+
+*(Kris interacts with the Save Point in front of the shop).*
+* **Save Narration:** "* Energetic music wafts from the boxes."
+* **Save Narration:** "* You are filled with the power of musical bagels."
+*(File Saved)*
+
+*(Backtracking left to the shoe-and-tea street, Kris walks up to a blue Addison outside "Cyber Shoes II").*
+* **Blue Addison:** "* Welcome to Cyber Shoes"
+* **Blue Addison:** "* Free samples!! Would you like one??"
+*(Choosing [Don't] twice before [Take]):*
+* **Noelle (sheepish smile):** "* Umm, I don't really do... shoes."
+* **Noelle (shy sidelong glance):** "* (At least not unless they're custom-made...)"
+* **Blue Addison:** "* You'll never get stronger without a daily dose of shoes!!"
+*(Choosing [Take]):*
+* **Narrator:** "* (You got a small shoe with a toothpick through it...)"
+*(Using [Lancer] in KEY ITEMS: Lancer pops out dancing at the bottom of the menu and eats the sample with a crunch).*
+* **Lancer:** "* Wow! Thanks for the free sample! I couldn't eat another bite!!"
+
+*(Kris walks right to the pink Addison running the "Tea shop" booth).*
+* **Pink Addison:** "* This is the HOTTEST tea shop! HOT HOT!! 50% off!"
+* **Pink Addison:** "* For $100, Choose your OWN flavor!!"
+*(Kris buys `Kris Tea` and `Noelle Tea` for $100 each, sending them to Storage).*
+
+*(Continuing down and left past a spinning Virovirokun to a red chest, Kris obtains `BounceBlade` and tests equipping Kris's weapons onto Noelle in the EQUIP menu, triggering Noelle's text reactions below her stats).*
+* **Noelle (Attempting to equip BounceBlade):** * S-stop thwacking me!
+* **Noelle (Attempting to equip MechaSaber):** * \*chk\* A-AHH! Scared myself...
+* **Noelle (Attempting to equip Spookysword):** * (It's kinda cool...)
+* **Noelle (Attempting to equip Wood Blade):** * (It has bite marks...)
+
+*(Interacting with the nearby Save Point (`Dark World?`) to move teas into Pocket, Kris tests consumables on the party).*
+* **Noelle (Using Kris Tea on Kris, +10 HP):** * (... no reaction?)
+* **Noelle (Using Noelle Tea on Noelle, +10 HP):** * ... this is just water! You're pranking me, right?!
+* **Noelle (Using Kris Tea on Noelle, +70 HP):** * Tastes like cinnamon! (What is this aftertaste...?)
+* **Noelle (Using Noelle Tea on Kris, +70 HP):** * (Umm, do they like it or not...?)
+
+*(Returning up to the avenue past the Tasque area, Kris stops in front of a yellow Addison's clothing storefront displaying a white mannequin in a blue dress).*
+* **Narrator:** "* (It's a mannequin with a dress on it.)"
+*(Kris purchases the Mannequin for $300).*
+* **Yellow Addison:** "* Clothing Store SALE! SALE!"
+* **Yellow Addison:** "* Great!"
+* **Narrator:** "* (It was added to your ARMORs.)"
+*(Attempting to equip the Mannequin onto Noelle:)*
+* **Noelle (under menu):** * (Why did they spend $300 on this!?)
+*(Kris equips the Mannequin onto Armor Slot II instead of Dice Brace; Kris's overworld sprite now wears the blue dress).*
+* **Yellow Addison:** "* Buy! Buy! Buy! We're sold out! Buy!"
+
+---
+
+### Segment 15 [obj_city_battles_after_lightning]: City Street Encounters & Annoying Dog Crash
+*(Along the avenue and traffic lanes, Kris and Noelle encounter roaming enemies).*
+* **Tasques:** **Noelle:** * (Oh, it's a cat... I wonder if it likes being pet...) *(Noelle pet Tasque! Tasque is purring. You won! Got 0 EXP and 168 D$.)*
+* **Werewires (Battle 1):** *(Noelle pet Werewire! Werewire is emitting a low purr. You won! Got 0 EXP and 107 D$.)*
+* **Virovirokuns:** *(Noelle offered a cold compress! Kris spared Virovirokun! You won! Got 0 EXP and 114 D$.)*
+* **Ambyu-Lances:** *(Noelle acted warmly towards Ambyu-Lance! Kris spared Ambyu-Lance! You won! Got 0 EXP and 172 D$.)*
+* **Werewires (Battle 2):** *(Werewires swung in! You jiggled your body! Noelle pulled on the plug! "Zzz!" / "ZIG! ZET!" / "Werewire crackles incomprehensibly." Kris used the ROUXLS ROUX! Kris spared Werewire! Noelle cast HEAL PRAYER! Smells like ozone. You won! Got 0 EXP and 178 D$.)*
+
+*(Crossing the next multi-lane traffic puzzle with warning signs featuring yellow cars and Annoying Dogs, Kris walks down an isolated blue alley to the right. Suddenly, the Annoying Dog drives a tiny red toy car straight through the corridor, slamming into Kris in rapid bursts of 24 damage and flattening them onto the floor).*
+* **GAME OVER** *(As the Game Over theme plays, the Annoying Dog casually drives across the Game Over screen, fading to black).*
+
+---
+
+### Segment 16 [obj_city_moss_and_egg]: Dumpster Alley, Moss, Knockable Door & The Egg
+*(The scene resumes in a dark alley beside a whistling green cloud and a green dumpster; Noelle is back in formation behind Kris. Kris walks behind/beside the dumpster).*
+* **Narrator:** "* (The room between... There is a room between.)"
+*(Kris inspects the dumpster).*
+* **Narrator:** "* (It's a dumpster... seems like there's a pillow inside.)"
+
+*(Kris walks to the left corner of the alley and inspects a patch of green moss).*
+* **Narrator:** "* You found the [Moss]!"
+* **Narrator:** "* Your title was upgraded to [Moss Finder]." *(Noelle's title upgrades to [Moss Neutral]).*
+*(Noelle's portrait appears with a wide-eyed, sweating, bewildered expression).*
+* **Noelle (baffled, sweating):** "* (Why do they look so pleased?)"
+
+*(Kris inspects the moss a second time. Noelle's portrait brightens into a cheerful, closed-eyes smile before immediately scrunching into a sheepish, self-conscious grimace with squeezed eyes).*
+* **Noelle (cheerful, closed-eyes smile):** "* (I guess marimos and stuff are kind of cute...?)"
+* **Noelle (cringing sheepishly):** "* (... What the heck am I saying?)"
+*(Additional inspection: `*(Moss. There's not enough to eat.)`)*
+
+*(Kris steps left onto the long road with Annoying Dog warning signs and knocks on a blue door).*
+* **Narrator:** "* (Knock, knock, knock)"
+* **Stranger:** "* You found the only knockable door in the city."
+* **Stranger:** "* This here is my pride and joy..."
+
+*(Kris repeatedly runs back and forth between the road and the dumpster alley until entering the hidden transition alone, without Noelle. Kris walks down a long blue corridor into pitch-black darkness around a bright pink-and-red pixelated tree and interacts behind it).*
+* **Narrator:** "* Well, there is a man here."
+* **Narrator:** "* He might be happy to see you."
+* **Narrator:** "* What do you think?"
+
+>**(Choose an option)**
+>
+> >**Yes:**
+> >
+> >*(You got the Egg. / Well, there was not a man here.)*
+
+*(Stepping out from behind the tree, Kris inspects and uses the `Egg` in KEY ITEMS (`(You used the Egg.)`), then walks back out through the right blue corridor onto the Cyber City road right beside Noelle).*
+
+---
+
+### Segment 17 [obj_city_mouse_puzzles]: Highways & Annoying Mouse Room 2 (The Nutcracker)
+*(Kris and Noelle hit the "8" STOP switch and weave back and forth through the pedestrian crossings between the two busy highways of yellow cyber cars, emerging onto the upper-right sidewalk and walking east into `annoying mouse room 2`—featuring rotation tiles, "out" and "in" mouse pipes, an [INFO] terminal, and an electric barrier blocking a blue switch on the right).*
+
+*(Noelle steps onto the puzzle grid and looks toward the barrier with a mildly concerned expression).*
+* **Noelle (mildly concerned):** "* Looks like another electric wall."
+*(Noelle walks over to the "in" hole beside the terminal. Her portrait shifts to curious surprise, then thoughtful skepticism, before turning back to Kris).*
+* **Noelle (curious):** "* Huh? This hole has a switch inside of it..."
+* **Noelle (thoughtful):** "* Maybe we could try to put something inside...?"
+* **Noelle (neutral):** "* What do you think, Kris?"
+
+*(A glowing pink neon sign lights up on the wall: "annoying mouse room 2". Kris inspects the [INFO] terminal).*
+* **Narrator:** "* (It's a citizen's duty to properly rotate and release mice using the traffic signs.)"
+* **Narrator:** "* [Z] - Engage and Disengage. [Left] [Right] - Rotate. [Down] - Release."
+
+*(Kris operates the traffic-sign controls. When Kris releases mice from the "out" hole, a stray purple mouse bounds off the tiles and slams into Noelle, knocking her into the air in startled panic).*
+* **Noelle (startled, sweating):** "* I... I wish they wouldn't jump out like that!"
+*(A second stray mouse bounces off and hits Noelle again; her face twists into a tense, sweating, dismayed grimace).*
+* **Noelle (dismayed, sweating):** "* (How many more times am I gonna get hit by mice...?)"
+
+*(Noelle steps up beside Kris near the top-left traffic sign. After taking another stray hit, her portrait shifts into panicked disbelief, then exasperated worry).*
+* **Noelle (panicked):** "* Wh-why do those mice keep attacking me?!"
+* **Noelle (worried):** "* What do I look like, the girl from the Nutcracker?"
+
+>**(Choose an option)**
+>
+> >**Yes:**
+> >
+> >**Noelle:** *(Shy, hopeful smile looking aside)* * Then, Kris... m-maybe you can take your sword... *(Bright, closed-eyes blushing smile)* * And be the hero that protects me from the mice? *(Smile fading into blank waiting)* * (...) *(Uncomfortable, sweatdropping squint as Kris stands silent)* * (Don't just stand there in silence...)
+>
+> >**They like you:**
+> >
+> >**Noelle:** *(Flustered stammer)* * H-huh? No way! If that's the case... Get them to just give me a lunchbox instead!
+>
+> >**Unknown:**
+> >
+> >**Noelle:** *(Dry, knowing squint)* * (Only Kris would say "unknown", not "I don't know.") (... then keep standing there like that.) (...) (Are they waiting for me to stop mumbling?)
+
+*(After checking the "out" pipe (`(It's a hole for mice to come from.)`) and routing a mouse cleanly into the "in" hole, Noelle walks onto the grid with a beaming smile—only to freeze in blank confusion, then anxious puzzled worry as the barrier stays up).*
+* **Noelle (beaming):** "* Kris! You did it! We should be able to..."
+* **Noelle (blank):** "* ... huh?"
+* **Noelle (puzzled):** "* The forcefield's still up."
+* **Noelle (anxious):** "* D-did we miss something? H-hello?"
+* **Noelle (worried):** "* I wonder what we did wrong... The forcefield is still up."
+
+*(Re-routing the tiles cleanly into the "in" pipe, Kris launches a full stream of mice from the "out" pipe. The mice dive through the "in" pipe and erupt directly beneath Noelle, blasting her clear over the electric wall onto the floor switch on the right. Noelle lands glaring angrily before blinking down in sheepish surprise as the barrier shuts off).*
+* **Noelle (angry):** "* Kris, I can't believe you made those mice--"
+* **Noelle (surprised):** "* Huh?"
+* **Noelle (sheepish blink):** "* I... I guess landing on the switch turned off the forcefield..."
+* **Noelle (cheerful smile):** "* Let's go, Kris."
+
+---
+
+### Segment 18 [obj_city_cheese_and_mice]: Cheese Corridor, Cheese Sea & Maice Battles
+*(Kris and Noelle exit right into a hallway displaying a yellow cheese warning sign above a wedge of yellow cheese sitting on the floor. Kris steps up to the cheese while Noelle watches with an anxious, pleading smile).*
+* **Noelle (anxious, pleading):** "* Kris..."
+* **Noelle:** "* You aren't going to touch that cheese, are you?"
+
+>**(Choose an option)**
+>
+> >**I am going to touch the cheese:**
+> >
+> >*(You rubbed the cheese down like a beloved pet.)*
+> >*(Suddenly...!)*
+>
+> >**I do not touch the cheese:**
+> >
+> >**Noelle:** *(Repeats her nervous warning until Kris chooses to touch it.)*
+
+*(Noelle jumps back in horror as a purple Maus leaps out from the right, starting a battle).*
+* **Battle Narration:** "* Maus blocked the way!"
+*(Kris selects [ACT] -> [Fear] alongside Noelle. Both point forward at the Maus while Noelle's portrait shows terrified, sweating panic, then grimacing disgust).*
+* **Noelle (terrified):** "* Th-the way it moves is just so... so scary!"
+* **Noelle (disgusted):** "* It's disgusting!!"
+* **Battle Narration:** "* Maus was rejected... everyone felt TIRED."
+* **Maus:** "(I can't help it, I'm a scary guy.)"
+* **Battle Narration:** "* Maus's clicking sounds more like splat noises."
+*(Kris catches Maus cleanly with [ACT] -> [TrapAll] (`Caught the enemy!` / `"(Tired of being pushed around.)"`), heals Noelle with a `LightCandy`, and Noelle spares Maus — RECRUIT 1/3. `You won! Got 0 EXP and 126 D$.`)*
+
+*(Back in the hallway beside the scattered cheese, Noelle grimaces in exhausted disgust).*
+* **Noelle (exhausted disgust):** "* I... I never want to see cheese ever again..."
+
+*(Walking east into a massive chamber whose floor is completely carpeted with dozens of wedges of yellow cheese, Noelle freezes in sheer horror, eyes bulging wide as she screams).*
+* **Noelle (horrified shout):** "* KRIS!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
+
+*(Kris nonchalantly weaves across the sea of cheese, opens a hidden chest in the upper-left alcove (`CD Bagel` added to ITEMs), and engages a patrolling pair of Maice).*
+* **Battle Narration:** "* Maice blocked the way!"
+*(Kris tries [ACT] -> [TrapAll] and misses on the first attempt (`Didn't catch anything...`), then catches and spares the first Maus (`RECRUIT 2/3`). Kris then traps while having Noelle repeatedly [Spare] the remaining Maus—casting [Heal Prayer] (+55 HP) and using `ClubsSandwhich` along the way).*
+* **Battle Narration:** "* Maus is thinking about overly elaborate machines."
+* **Battle Narration:** "* Noelle spared Maus!"
+* **Battle Narration:** "* But its name wasn't YELLOW..."
+* **Maus:** "(Catch me, catch me!) (Hee hee hee...)"
+* **Battle Narration:** "* Maus keeps running between your feet."
+*(Once Mercy reaches 100%, Noelle spares the final Maus — RECRUIT 3/3. `You won! Got 0 EXP and 248 D$.`)*
+
+*(Inspecting the flattened cheese spot after the battle:)*
+* **Narrator:** "* (The cheese was destroyed in the heat of battle.)"
+* **Narrator:** "* (Feels like you lost sight of what was important.)"
+
+*(Kris and Noelle turn south from the cheese hall into the next large puzzle chamber).*
+
+### Segment 19 [obj_berdly_puzzle_encounter]: Annoying Mouse Room 3, Dess Threat & "ILOVEMOUSE"
+*(Kris and Noelle enter a large puzzle chamber featuring an upper catwalk, a red wall lever, two grid towers beneath a digital red signboard reading "??????????", and a dark pit below. Kris walks to the broken bridge edge; Noelle stops beside them, looking slightly tense).*
+* **Noelle (worried):** "* It's a dead end...?"
+
+*(They walk left and down the stairs past the red lever. Noelle steps onto the first tile of the left tower, lighting up the first letter "I" (`I?????????`) with a short robotic vocal tone. She looks up at the board in neutral confusion).*
+* **Noelle (confused):** "* Hmm... the switch didn't seem to work?"
+
+*(Suddenly, the platform rattles violently and drops out from under her. Noelle's portrait twists into wide-eyed, screaming terror).*
+* **Noelle (screaming panic):** "* Kris!! The platform's falling!! H-help me!!"
+
+*(A glowing pink neon sign lights up on the upper-right wall: "annoying mouse room 3". On the first attempt, Noelle drops all the way down into the mousepile below. The music fades as she pops back up with a furious, wide-eyed shout, before narrowing her eyes in a fierce scowl, trailing off into a guilty apology, and resetting with a calm smile).*
+* **Noelle (furious shout):** "* KRIS!!!!!!!"
+* **Noelle (squinting scowl):** "* Gosh, you're lucky Dess isn't here!"
+* **Noelle (squinting scowl):** "* Otherwise YOU'D be facedown in a mousepile!"
+* **Noelle (frowning silence):** "* ..."
+* **Noelle (shy, apologetic):** "* S... sorry, I didn't mean to get so mad."
+* **Noelle (calm smile):** "* Sure... okay, we can try again."
+
+*(Resetting the tower, Kris aligns the rotation tiles and launches two mice from the "out" pipe. They zip into the "in" pipe and erupt beneath Noelle, launching her cleanly over to the right tower grid (`IL????????`). Noelle lands wide-eyed in panic, then blinks in blank surprise before shifting into a flustered, sheepish smile).*
+* **Noelle (panicked):** "* Kris!! What are you doing!! You made me --"
+* **Noelle (stunned blink):** "* H... huh?"
+* **Noelle (sheepish, flustered smile):** "* S-sorry, Kris, you just saved me, didn't you...?"
+
+*(Almost immediately, the second platform begins shaking and dropping beneath her feet. Noelle cries out in panic, eyes wide).*
+* **Noelle (panicked):** "* Th... this one's falling, too!"
+* **Noelle (desperate/pleading):** "* Kris, whatever you just did, keep doing it!!"
+
+*(Berdly glides onto the upper-left catwalk above Kris, smirking smugly as Kris adjusts the rotation tiles and launches mice to bounce Noelle rapidly between the tiles—spelling `ILO???????`, `ILOV??????`, `ILOVE?????`, `ILOVEM????`, `ILOVEMO???`, `ILOVEMOU??`, and `ILOVEMOUS?`—while Noelle's tiny corner mini-portrait repeatedly interrupts Berdly's speech).*
+* **Berdly:** "* Ahh, Kris. Stuck on this puzzle, I see?"
+* **Berdly:** "* I thought I heard Noelle calling for help, but..."
+* **Berdly:** "* I get what that sound was now. Kris."
+* **Berdly:** "* Your brain must be crying."
+* **Berdly:** "* Poor, sweet, Noelle. Where could she be now."
+* **Berdly:** "* Stuck on a puzzle just like this one, no doubt."
+* **Berdly:** "* If only I was there to do it for her."
+* **Berdly:** "* She's but a powerless doe without my help..."
+  * **Noelle (mini-portrait, indignant):** `(Powerless!?)`
+* **Berdly:** "* Though being alone might be better than being with you!"
+* **Berdly:** "* Kris, you would only get in the way!"
+* **Berdly:** "* After all, you can't understand Noelle like I can."
+* **Berdly:** "* Yes, you may have been her lifelong neighbor. But."
+* **Berdly:** "* I am a maestro of emotional intelligence."
+* **Berdly:** "* I can read her feelings like a strategy guide."
+* **Berdly:** "* Which, I have NEVER needed by the way!"
+* **Berdly:** "* You may see her as the simpleton girl next door."
+  * **Noelle (mini-portrait, exasperated):** `SIMPLETON?`
+* **Berdly:** "* But the reality. Is that she is."
+* **Berdly:** "* A lovestruck girl with her heart on her sleeve."
+  * **Noelle (mini-portrait, startled):** `... H-huh? Berdly?`
+* **Berdly:** "* And... Kris... The target of her affection..."
+* **Berdly:** "* May be surprising to you."
+  * **Noelle (mini-portrait, wide-eyed panic):** `BERDLY??? BERDLY KNOWS???`
+* **Berdly:** "* It's... Truly sad. Such love... May never fruit."
+  * **Noelle (mini-portrait, stunned silence):** `...`
+* **Berdly:** "* But still, I have to support her, Kris."
+* **Berdly:** "* She's my friend."
+  * **Noelle (mini-portrait, touched):** `Berdly...`
+* **Berdly:** "* Also, my only worthy opponent at racing games."
+  * **Noelle (mini-portrait, furious shock):** `WHY THAT!?`
+
+*(On the final bounce, Noelle lands squarely on the last tile. The digital signboard turns bright green, displaying **`ILOVEMOUSE`**! All barriers drop, and Noelle steps down onto the solid floor below the board).*
+
+*(Berdly freezes on the upper catwalk in stunned disbelief, pushes his glasses up in flustered denial, and sprints off to the right).*
+* **Berdly:** "* What."
+* **Berdly:** "* How did you..."
+* **Berdly:** "* HOW DID YOU SOLVE THAT??"
+* **Berdly:** "* Even a broken clock is right once."
+* **Berdly:** "* And Kris, if anyone asks..."
+* **Berdly:** "* I solved the puzzle!!"
+* **Berdly:** "* It's not fair for YOU to get extra credit for a fluke!!"
+* **Berdly:** "* Get it!? Let NO ONE think otherwise! ESPECIALLY Susie!"
+* **Berdly:** "* You KNOW she'd just... lord it over me!"
+
+*(Noelle walks over to Kris on the left floor, beaming warmly with a relieved, closed-eyes smile before tilting her head happily).*
+* **Noelle (relieved):** "* Gosh."
+* **Noelle (thoughtful smile):** "* ... Y'know, I don't think I'm afraid of mice anymore."
+* **Noelle (bright, cheerful smile):** "* Actually, I think they might be kind of... cute?"
+* **Noelle (smiling):** "* Anyways, let's keep going."
+* **Narrator:** "* (Noelle is now immune to mice.)"
+
+*(A Save Point shimmers onto the upper catwalk behind them, though Kris and Noelle climb the stairs and walk straight past it to the right).*
+
+---
+
+### Segment 20 [obj_city_trash_and_poppup]: Trash Cans & Poppup / Maus Ambush
+*(In the next dark blue street lined with glowing trash cans and pink cones, Kris searches three trash cans along the main walkway and a recessed lower alcove, finding `$20`, `$80`, and a `CD Bagel` added to ITEMs).*
+
+*(Walking east past a third trash can beside a dolphin billboard, Kris and Noelle are ambushed by a Poppup and a Maus).*
+*(Turn 1: Kris selects [ACT] -> [Click] on Poppup while Noelle takes [Standard] action).*
+* **Battle Narration:** "* You unconsciously clicked on a popup about \"monsters 4 humans\" in your area," *(Spawning a second Poppup).*
+* **Battle Narration:** "* Huh...!? That made another one??"
+* **Battle Narration:** "* Noelle clicked on a link for Hot Female Santas In Your Area!" *(Raising top Poppup's Mercy by +50%).*
+* **Poppups:** ".....ASO" | **Maus:** "(Catch me...)"
+*(Closing-window cursor bullets strike Kris once for 33 damage: `91/124 HP`).*
+
+*(Turn 2: Kris uses [Click] while both Kris and Noelle throw pink hearts on [Standard], spawning an overwhelming flood of Poppups until they all flee off-screen—leaving the lone Maus behind while Kris dodges its mouse swarm cleanly).*
+
+*(Turn 3: Kris selects [ACT] -> [Compliment] on Maus. Noelle points forward with a soft, shy smile, raising Maus's Mercy to 100% with a pink heart above its head).*
+* **Battle Narration:** "* Noelle complimented the enemies!"
+* **Noelle (soft, shy smile):** "* They're... kind of cute, right...?"
+* **Maus:** "(I can't help it, I'm a cutey guy.)"
+*(A stray mouse strikes Kris for 28 damage: `63/124 HP`).*
+
+*(Turn 4–5: Kris Defends while Noelle casts [Heal Prayer] (+55 HP to Kris: `118/124 HP`); Kris takes 19 damage (`99/124 HP`), then Defends as Noelle spares Maus).*
+* **Battle Narration:** "* Maus is squeaking cheerfully."
+* **Maus:** "(Left, right, right, left...)"
+* **Battle Narration:** "* You won! * Got 0 EXP and ..." *(Maus recruited).*
+
+---
+
+### Segment 21 [obj_berdly_final_battle]: Berdly's Confrontation & Boss Battle
+*(Exiting south past a traffic light into a dark blue alley, Kris and Noelle stop as Berdly drops in on the right with a [!] icon. Noelle flinches backward in alarmed panic).*
+* **Noelle (alarmed):** "* Uh-uh oh--"
+* **Berdly:** "* Noelle!? What are you doing with Kris??"
+*(Noelle's portrait shifts to a flustered, sweating, strained nervous smile).*
+* **Noelle (flustered, sweating):** "* Um, I... um... I... I..."
+* **Noelle (hesitant):** "* We... have a truce...?"
+* **Berdly:** "* A... truce!? With... Kris?"
+* **Berdly:** "* Hahaha!! That's impossible!"
+* **Berdly:** "* That would be double trucies."
+* **Noelle (confused):** "* Huh?"
+* **Berdly:** "* Worry not, my dearest Noelle."
+* **Berdly:** "* I know what you really want to say."
+* **Noelle (uncertain):** "* You... you do?"
+* **Berdly:** "* Going along with all this..."
+* **Berdly:** "* You feel... forced, don't you?"
+* **Berdly:** "* It's why you're not with Queen right now."
+*(Noelle brightens slightly with a hopeful, surprised look).*
+* **Noelle (hopeful):** "* Berdly... you get it?"
+* **Berdly:** "* Yes!! I do!!"
+* **Berdly:** "* Kris is FORCING you to be on THEIR side!!"
+* **Berdly:** "* Kidnapper!! Kris, our truce... is OVER!!!"
+*(Berdly summons his glowing green halberd overhead).*
+* **Berdly:** "* Noelle!! This may hurt, but it's to help you!!"
+*(Noelle recoils in wide-eyed, horrified panic).*
+* **Noelle (terrified):** "* W-wait, just listen to me---!!!"
+
+*(Battle begins: `* Berdly blocks the way!`)*
+* **Turn 1:** Kris slashes (`FIGHT`) for 120 DMG (`87% HP`); Noelle Defends. Berdly mocks Kris (`"Kris! I get it! Your head's gotten big from solving that puzzle by DUMB LUCK!"`) and launches swirling tornadoes; Kris dodges cleanly (`41% TP`).
+* **Turn 2:** Kris hits for 96 DMG and Noelle strikes with `FIGHT` for 18 DMG (`74% HP`). Berdly accuses Kris (`"So now you think it's your chance to usurp me at my weakest... / By taking my most precious thing... Noelle!"`) and fires `A+` test papers, hitting Kris for 33 (`66/124 HP`) and Noelle for 33 (`61/94 HP`).
+* **Turn 3:** `* Berdly thanks Noelle profusely.` Noelle casts `IceShock` (-16% TP) for 122 DMG and Kris hits for 96 DMG (`50% HP`). Berdly summons two **Werewires** (`ZZT!`, `TGT!`) on blue cables (`"But guess what, Kris! I have one or more things you will NEVER have!"`). Their combined storm hits Kris for 28 (`38/124`) and Noelle for 28 (`33/94`).
+* **Turn 4:** Kris feeds Noelle a `ChocDiamond` (`MAX 94/94 HP`) while Noelle casts `Sleep Mist` (-32% TP), instantly putting both Werewires to sleep (`RECRUIT 1/6`, `RECRUIT 2/6`). Unaware behind him, Berdly boasts (`"That's right, Kris! Unlike YOU, I have a LOVING TEAM behind me! / And you'll never beat US fighting alone!"`), then unleashes a sweeping spear-beam wave that hits Noelle twice for 33 (`28/94 HP`).
+* **Turn 5:** Kris heals with a `Darkburger` (`108/124 HP`) and Noelle uses a `CD Bagel` (`MAX 94/94 HP`). Berdly finally notices the Werewires vanished (`"My... my allies are gone? Ha! They're probably just... Helping Queen search for me!" / "Sh..."`) and sends another tornado barrage that Kris dodges cleanly (`91% TP`).
+* **Turn 6:** `* Smells like frozen chicken.` Noelle casts `IceShock` for 123 DMG and Kris hits for 96 DMG (`26% HP`). Berdly panics (`"S-summon... / Just WAIT! The original ones are gonna come back any minute now!"`) and throws `A+` papers, hitting Noelle once (`61/94 HP`).
+* **Turn 7:** Noelle casts `IceShock` for 121 DMG and Kris finishes with a heavy 120 DMG slash, knocking Berdly into defeat (`* You won! * Got 0 EXP and 300 D$.`).
+
+---
+
+### Segment 22 [obj_after_berdly_battle]: Post-Battle Berdly & Chicken Nuggets Save Point
+*(Back on the alley street, Berdly drops to one knee).*
+* **Berdly:** "* D-damn it!"
+*(Noelle looks toward Berdly with gentle, sympathetic concern).*
+* **Noelle (concerned):** "* Berdly, are you okay...?"
+* **Noelle:** "* Kris, maybe we should have gone easier on him..."
+* **Berdly:** "* Go easier!? Ha! Haha! Hahaha!"
+* **Berdly:** "* The only one going easy mode, was me!"
+* **Noelle (sympathetic):** "* You look... Exhausted."
+* **Berdly:** "* I'm only tired of HOLDING BACK MY TRUE POWER!"
+* **Berdly:** "* Ah, Noelle. It'd be too simple to save you now."
+* **Berdly:** "* Kris! Go ahead and train your strength values."
+* **Berdly:** "* Try hard, and maybe someday you'll be a worthy rival!"
+* **Berdly:** "* Heh! Sometimes I can't believe how cool I am..."
+
+*(Berdly dashes off-screen to the right. Noelle stands frozen, her portrait shifting into a flat, deadpan, exhausted frown).*
+* **Noelle (deadpan, exhausted):** "* (He hit me in the face with a tornado...)"
+
+*(Kris walks over and touches the Save Point near the pink cones).*
+* **Save Narration:** "* After defeating Berdly, a certain scent hangs in the air..."
+* **Save Narration:** "* You are filled with the power of chicken nuggets."
+
+---
+
+### Segment 23 [obj_city_reunite_after_berdly]: Queen's Battery Acid Pie & Box Disguise
+*(Kris and Noelle cross the pink-car boulevard onto an upper walkway. Queen's laugh echoes from off-screen).*
+* **Queen:** "* Noeeeeelle Honey Where Are You"
+*(Noelle panics and instantly slips her goofy cardboard box over her head).*
+* **Noelle (panicked):** "* (Oh no, here she comes...)"
+
+*(Queen enters from the right holding a steaming green pie, notices the boxed Noelle briefly with a [!], then turns to Kris).*
+* **Queen:** "* Noelle Come Home I Made You A Battery Acid Pie"
+* **Queen:** "* Oh, Kris Perfect Timing"
+*(Queen hurls the pie behind Kris; it detonates with a violent explosion).*
+* **Queen:** "* Have You Seen --"
+* **Berdly (off-screen):** "* Oh my Luxurious Quuueeeeeeenn!!"
+*(Queen's visor switches to wide panicked circles).*
+* **Queen:** "* Oh My Circuits Kris Get In The Car"
+
+*(A black sedan slams down over Queen and Kris, leaving Noelle standing alone outside in her cardboard box. Berdly sprints onto the screen holding a plate with a pie, pauses in confusion, and runs back left).*
+* **Berdly:** "* My Queen!! Where are you!!"
+* **Berdly:** "* I've baked you a Gamer's Delight!!"
+* **Berdly:** "* Hmm... she's not here..."
+
+*(Queen and Kris pop out beside Noelle).*
+* **Queen:** "* That Was Close"
+* **Queen:** "* Kris"
+* **Queen:** "* Who Is Your Friend"
+* **Queen:** "* My Face Recognition Software Does Not Compute Them"
+* **Queen:** "* .... And Yet"
+* **Queen:** "* Something About Them Seems Familiar"
+* **Queen:** "* Robotic Even"
+*(Inside her box, Noelle stares silently in blank confusion).*
+* **Noelle (deadpan silence):** "* (...)"
+* **Queen:** "* Kris We Must Drive To Find Noelle"
+* **Queen:** "* Everyone Get In The Car"
+
+*(All three jump into the sedan and speed down the blue highway).*
+
+---
+
+### Segment 24 [obj_highway_chase_2]: Queen's Car, "Potassium" & Vintage Hard Disk Noises
+* **Queen:** "* Kris Press Directions To Steer"
+* **Queen:** "* Kris Don't Hit The Cars!"
+*(As Kris collides with the first walking pink car, Queen immediately flips her instruction).*
+* **Queen:** "* Haha Okay Actually Hit All The Cars"
+* **Queen:** "* So Much Traffic Isn't It Wonderful"
+* **Queen:** "* Lightners Love Traffic They Look It Up All The Time"
+* **Queen:** "* Poor Noelle She Would Love Hitting All These Cars"
+*(Noelle's portrait shifts to a tense, sweating, awkward grimace).*
+* **Noelle (flustered, sweating):** "* Umm, actually, I... she, um, might not, um..."
+
+*(A bright yellow banana appears ahead on the road).*
+* **Queen:** "* Stop Everything"
+* **Queen:** "* Kris Get The Banana"
+*(Kris steers cleanly into the banana, collecting it).*
+* **Queen:** "* Potassium"
+* **Queen:** "* Here Comes A Crossing Get Ready To Stop"
+
+*(The sedan brakes abruptly before a massive wall of jammed pink cars blocking the entire avenue; the camera pans across the traffic to a crosswalk Walk button on the far side and back).*
+* **Queen (Visor: dizzy circles):** "* Oh My Circuits It's A Traffic Jam"
+* **Queen:** "* A Dog Must Have Wandered In The Road Again"
+* **Queen:** "* Kris Be A Dear And Go Press The Walk Button"
+* **Queen:** "* It's Just Over On The Other Side Of The Road"
+*(Noelle speaks up with a worried, nervous smile).*
+* **Noelle (worried):** "* Umm... I'll go, too..."
+* **Queen:** "* No"
+* **Queen:** "* You Must Stay"
+*(Noelle gasps in wide-eyed shock).*
+* **Noelle (shocked):** "* !?"
+* **Queen:** "* Until You Hear All Of My Mixtape"
+*(Noelle shrinks back in flustered panic, sweating as she whispers desperately to Kris).*
+* **Noelle (timid):** "* O-okay..."
+* **Noelle (desperate plea):** "* (Kris... hurry up, please...)"
+
+*(Kris steps out of the car; loud screeching noise blares from the stereo inside).*
+* **Queen:** "* Next Up Is My CD Of Vintage Hard Disk Noises"
+* **Noelle (desperate, sweating):** "* (Kris, please hurry...)"
+
+*(Kris turns south down the dark alley past two "#1 Queen" posters toward the traffic light switch).*
+
+---
+
+### Segment 25 [obj_city_spamton_alley]: Spamton G. Spamton Alleyway
+*(Buy Queen Clean! The most popular cleaning flavors! / Queen Clean! Made of 100% acid!)*
+*(A container opens with a crash, and Spamton appears from it).*
+* **Spamton:** "* HEY EVERY         !! IT'S ME!!!"
+* **Spamton:** "* EV3RY BUDDY 'S FAVORITE [[Number 1 Rated Salesman1997]]"
+* **Spamton:** "* SPAMTON G. SPAMTON!!"
+* **Spamton:** "* WOAH!! IF IT ISN'T A..."
+* **Spamton:** "* LIGHT nER! HEY-HE HEY!!!"
+* **Spamton:** "* LOOKS LIKE YOU'RE [[All Alone On A Late Night?]]"
+* **Spamton:** "* ALL YOUR FRIENDS, [[Abandoned you for the slime]] YOU ARE?"
+* **Spamton:** "* SALES, GONE DOWN THE [[Drain]] [[Drain]]??"
+* **Spamton:** "* LIVING IN A GODDAMN GARBAGE CAN???"
+* **Spamton:** "* WELL HAVE I GOT A [[Specil Deal]] FOR LONELY [[Hearts]] LIKE YOU!!"
+* **Spamton:** "* IF YOU'VE [[Lost Control Of Your Life]]"
+* **Spamton:** "* THEN YOU JUST GOTTA GRAB IT BY THE [[Silly Strings]]"
+* **Spamton:** "* WHY BE THE [[Little Sponge]] WHO HATES ITS [[$4.99]] LIFE"
+* **Spamton:** "* WHEN YOU CAN BE A"
+* **Spamton:** "* [[BIG SHOT!!!]]"
+* **Spamton:** "* [[BIG SHOT!!!!]]"
+* **Spamton:** "* THAT'S RIGHT!! NOW'S YOUR CHANCE TO BE A [[BIG SHOT]]!!"
+* **Spamton:** "* AND I HAVE JUST."
+* **Spamton:** "* THE THING."
+* **Spamton:** "* YOU NEED."
+* **Spamton:** "* THAT'S"
+* **Spamton:** "* [[Hyperlink Blocked]]."
+* **Spamton:** "* YOU WANT IT."
+* **Spamton:** "* YOU WANT [[Hyperlink Blocked]], DON'T YOU."
+* **Spamton:** "* WELL HAVE I GOT A DEAL FOR YOU!!"
+* **Spamton:** "* ALL YOU HAVE TO DO IS SHOW ME."
+* **Spamton:** "* YOUR [[HeartShapedObject]]."
+* **Spamton:** "* YOU'RE LIGHT nER AREN'T YOU?"
+* **Spamton:** "* YOU'VE GOT THE [[LIGHT.]]"
+* **Spamton:** "* WHY DON'T YOU"
+* **Spamton:** "* [[Show it off?]]"
+* **Spamton:** "* HAEAHAEAHAEAH!!"
+
+*(A battle with Spamton begins).*
+* **Spamton:** "* DON'T YOU WANNA BE A [[BIG SHOT]]?"
+* **Spamton:** "* HEY HEY HEY! I'VE NEVER SEEN A [[HeartShapedObject]] LIKE THAT BEFORE!!"
+* **Spamton:** "* MY EYES ARE [[Burning]] LIKE [[DVDs of ANY movie at Half-price!]]"
+* **Spamton:** "* I HAVE A VERY SPECIL [Deal] FOR YOU KID!"
+
+>**(Choose an option)**
+>
+> >**TELL ME MORE:**
+> >
+> >**Spamton:** * THAT'S THE ATTITUDE YOU LITTLE [[Slime]]!
+
+* **Spamton:** "* DEALS LIKE THIS ONLY COME ONCE IN YOUR [[Ant-sized]] [[Rapidly-shrinking]] LIFE!!"
+* **Spamton:** "* MEET LOCAL SINGLES STRAIGHT FROM [My] [[Hyperlink Blocked]]."
+* **Spamton:** "* THERE'S NOTHING WRONG WITH HAVING A NICE [Splurge] EVERY ONCE IN A WHILE."
+* **Spamton:** "* BELIEVE IT OR [[Not]]!! I USED TO BE A BIG SHOT. THE BIGGEST!!! BUT NOW..."
+* **Spamton:** "* I NEED A LITTLE [[Genorisity]]"
+
+>**(Choose an option)**
+>
+> >**GIVE MONEY:**
+> >
+> >**Spamton:** * YUM YUM. DELICIOUS KROMER.
+
+* **Spamton:** "* DID YOU HAVE ANYMORE?"
+* **Narrator:** "* (You felt your KROMER being absorbed...)"
+* **Narrator:** "* (Wrong choice...?)"
+* **Spamton:** "* THERE'S NOTHING WRONG WITH HAVING A NICE [Splurge] EVERY ONCE IN A WHILE."
+* **Spamton:** "* DON'T WORRY KID I WILL GIVE YOU [Deal Insurance]"
+* **Spamton:** "* ONLY FOR THE LOW, LOW PRICE OF 1000 KROMER."
+* **Spamton:** "* AN AWESOME PRICE. AN ABSOLUTELY [[Terrifying]] PRICE"
+* **Spamton:** "* PRICES SO LOW. EVERYONE I KNOW IS [[Dead]]!!!"
+
+>**(Choose an option)**
+>
+> >**DON'T BUY:**
+> >
+> >**Spamton:** * WHAT!? YOU DON'T HAVE ENOUGH [Wacky Stacks]!?
+
+* **Spamton:** "* Kid. you're [Killing] me! HAHAHA!!! HAHAHA!!!"
+* **Spamton:** "* PLEASE STOP [Killing] ME I WILL GIVE Y OU ANOTHER DEAL."
+* **Spamton:** "* I WAS ONLY EVER IN IT FOR THE [Freedom]."
+* **Spamton:** "* TO MAKE YOUR OWN [Deals]"
+* **Spamton:** "* TO CALL YOUR OWN [Shots]"
+* **Spamton:** "* AND SOMETIMES IN THE MORNING, A LITTLE [Hyperlink Blocked]."
+* **Spamton:** "* SO... SOUNDS GOOD. DOESN'T IT? KID!?"
+* **Spamton:** "* DON'T YOU WANT TO BE JUST LIKE YOUR OLD PAL SPAMTON?????"
+* **Spamton:** "* TAKE THE DEAL"
+
+>**(Choose an option)**
+>
+> >**TAKE DEAL:**
+> >
+> >**Spamton:** * DEAL OR NO DEAL. THAT'S THE TV SHOW.
+
+* **Spamton:** "* WHERE THE PEOPLE WHO DON'T TAKE THE DEAL"
+* **Spamton:** "* GET FILLED WITH BULLETS FIRED FROM THE HOST'S MOUTH!!!"
+* **Spamton:** "* DON'T WORRY KIDS I'M AN [HonestMan]"
+* **Spamton:** "* I JUST NEED YOUR [Account Details] AND THE [Number on theB4ck]!"
+* **Spamton:** "* THEN YOU CAN ENJOY 1000 Fr3e KROmer"
+
+>**(Choose an option)**
+>
+> >**REFUSE:**
+> >
+> >**Spamton:** * WHAT!? YOU DON'T NEED IT!?!?"
+
+* **Spamton:** "* THAT'S A REAL BIGSHOT MOVE KID!!! YOU'RE LIKE ME..."
+* **Spamton:** "* [Desperate]"
+* **Spamton:** "* BUT WE KNOW WHAT WE WANT, DON'T WE!?"
+* **Spamton:** "* W1LD PRIZES, HOTSINGLE, 100 CUSTOMER, AND MOST OF ALL..."
+* **Spamton:** "* [Hyperlink Blocked]."
+* **Spamton:** "* WILL Y OU TAKE THE FINAL DEAL!?"
+* **Spamton:** "* REMEMBER... THIS IS UP TO YOU! I WON'T FORCE YOU."
+
+>**(Choose an option)**
+>
+> >**YES DEAL:**
+> >
+> >**Spamton:** * THEN A DEAL 'S A DEAL!!!"
+
+* **Spamton:** "* PLEASURE DOING BUSINESS WITH YOU KID!!!"
+* **Battle Narration:** "* You Won! Got 0 EXP and -36 D$."
+
+*(The battle ends).*
+* **Spamton:** "* NOW ON TO THE NEXT STEP..."
+* **Spamton:** "* I'LL BE WAITING AT MY [[Home-made Storefront Site]]"
+* **Spamton:** "* IN THE [[Trash Area Closed For Repairs.]]"
+* **Spamton:** "* COME... ALONE."
+* **Spamton:** "* AND DON'T... FORGET!"
+* **Spamton:** "* TO [[Like and Subscribe]] FOR MORE [[Hyperlink Blocked.]]"
+* **Spamton:** "* HAEAHAEAHAEAH!!"
+*(Spamton disappears into a dumpster. `(It's a dumpster. Looks like there's a pillow inside.)` Beside it, a torn poster reveals: `BIG SHOT AUTOS! TAKE A RIDE AROUND TOWN IN OUR SPECIAL...`)*
+
+---
+
+### Segment 26 [obj_highway_end]: After the Traffic Jam
+*(Kris reaches the crosswalk button and presses it. The traffic jam disappears, and Kris returns to the sedan where Noelle is waiting inside her cardboard box beside Queen).*
+* **Queen:** "* Get In"
+*(Kris gets in the car, and they continue on their way).*
+* **Queen:** "* Kris We Have To Drive To Find Noelle"
+* **Queen:** "* Turn On The High Beams"
+*(The car projects a "Queen signal" into the sky).*
+* **Queen:** "* When She Sees The Queen Signal She Will Come Runnin"
+* **Noelle:** "* W... Why do you.. need to find Noelle so badly?"
+* **Queen:** "* What Are You Saying This City Is Dangerous"
+* **Queen:** "* Imagine Poor Noelle Clipping Into A Wall Somewhere"
+* **Queen:** "* Wasting Away From Potassium Deficiency"
+* **Noelle:** "* Y... you're actually worried about her?"
+* **Queen:** "* I Would Be If I Wasn't Going To Find Her"
+* **Noelle:** "* ..."
+* **Noelle:** "* B... but why her?"
+* **Noelle:** "* Wait, let me guess... is it because..."
+* **Noelle:** "* She's weak enough to make into your peon?"
+* **Queen:** "* Haha No"
+* **Queen:** "* Just The Opposite"
+* **Queen:** "* It's Because She's Strong"
+* **Noelle:** "* H.. huh? What do you--"
+* **Queen:** "* Kris Stop The Car"
+
+*(The car stops. Everyone gets out).*
+* **Noelle:** "* Wha..."
+* **Noelle:** "* What's... wrong with it?"
+*(The car explodes violently behind them).*
+* **Queen:** "* Phew"
+* **Queen:** "* I Was Just Concerned Because It Hadn't Exploded Yet"
+* **Queen:** "* Looks Like We'll Have To Split Up On Foot"
+* **Queen:** "* ..."
+* **Queen:** "* Kris If You See Noelle"
+* **Queen:** "* Tell Her My Knowledge Of Her Preferences Is Absolute"
+* **Queen:** "* And If She Needs Proof"
+* **Queen:** "* Use This"
+*(Queen's Mixtape was thrown into your KEY ITEMS).*
+* **Queen:** "* Toodles"
+
+*(Queen flies away. Noelle takes the cardboard box off her head).*
+* **Noelle:** "* Ph... phew..."
+* **Noelle:** "* ..."
+* **Noelle:** "* Somehow, I feel like... we're almost out of here."
+* **Noelle:** "* Let's go, Kris!"
+
+---
+
+### Segment 27 [obj_city_puzzle_noelle_dess]: The "DECEMBER" Bridge & Childhood Memories
+*(Kris walks onto a high blue walkway overlooked by a "?" digital display and a glowing cyber skyline, blocked ahead by a tall cyan double-node barrier beside a row of pink cones separating an upper and lower path. Noelle catches up from the left, smiling nervously with wide, unsettled eyes and a slight sweatdrop, before shifting to anxious, overwhelmed discomfort).*
+* **Noelle (nervous smile, sweating):** "* Gosh, that was close, wasn't it, Kris...?"
+* **Noelle (anxious):** "* This... Strange world... this big city..."
+* **Noelle (uneasy):** "* It's so wild... It kind of makes my head spin."
+*(Noelle pauses looking up at the "?" display with a soft, blank gaze, then turns toward the gap in the pink cones with a sheepish, eyes-closed, slightly flustered smile).*
+* **Noelle (blank curiosity):** "* ...?"
+* **Noelle (curious):** "* Looks like another puzzle..."
+* **Noelle (sheepish smile):** "* Maybe if I go... down... here?"
+
+*(Noelle drops down onto the lower lane and steps onto the first tile (`D`) as Kris begins walking east along the upper catwalk, followed by `E`. As both walk east behind towering black skyscraper silhouettes—their glowing cyan and yellow outlines visible through the dark buildings—Kris steps onto the upper floor switches while Noelle steps across **`C`**, **`E`**, **`M`**, **`B`**, **`E`**, and **`R`**).*
+* **Noelle:** "* ... when I said this city makes my head spin..."
+* **Noelle:** "* I didn't mean in a bad way... you know?"
+* **Noelle:** "* I always wanted to go someplace new, you know?"
+* **Noelle:** "* ... And Dess... always told me she'd take me."
+* **Noelle:** "* Somewhere like this."
+* **Noelle:** "* Somewhere with shining lights."
+* **Noelle:** "* ... don't you miss exploring, Kris?"
+* **Noelle:** "* Back when the four of us were kids?"
+* **Noelle:** "* Gosh, remember that night we explored the forest behind the graveyard?"
+* **Noelle:** "* Ha, I know we never found anything interesting back there..."
+* **Noelle:** "* I mostly remember... Crying because I was scared."
+* **Noelle:** "* But for some reason I feel... nostalgic thinking about it."
+* **Noelle:** "* Dess wiping away my tears with Azzy's jacket..."
+* **Noelle:** "* With warm sleeves that smelled like cinnamon."
+* **Noelle:** "* I guess I didn't mind being scared if it meant..."
+* **Noelle:** "* Someone would comfort me."
+
+*(Stepping onto "R", the display completes **`DECEMBER`** and clears the upper barrier. Noelle hops back up onto the upper walkway beside Kris; her portrait shifts from an eyes-closed sighing smile, to a soft, shyly downcast smile, to a wide-eyed pouting blush, and finally into a bright, cheerful closed-eyes laugh).*
+* **Noelle (sighing smile):** "* (Sigh...)"
+* **Noelle (shy, warm):** "* (Kris is the only one who knows how weird I am.)"
+* **Noelle (pouting, blushing):** "* (It's not fair, y'know??)"
+* **Noelle (cheerful laugh):** "* (Everyone knows how weird YOU are. Fahahaha.)"
+
+*(Kris turns east and walks out toward the glowing plaza, with Noelle falling closely into step behind them).*
+
+---
+
+### Segment 28 [obj_city_carnival]: Carnival Booths, Plushie Gift, Reunion & Starwalker
+*(Kris and Noelle arrive at a row of glowing carnival ball-throwing booths marked with neon signs (green figure, dolphin/mountain, "BUY", "LOOK", and a second dolphin sign), each featuring three white pin targets).*
+* **Narrator:** "* (It's a ball throwing game. Prizes are seated under the counter.)"
+
+*(As Kris approaches the rightmost dolphin booth, Queen's laugh echoes from off-screen to the right. Noelle freezes in wide-eyed, sweatdropping terror and ducks out of sight behind the "LOOK" booth counter before slipping into her cardboard box inside the dolphin booth).*
+* **Noelle (panicked):** "* Q-queen!!"
+
+*(Queen struts in from the right, winds up, and hurls a baseball directly through the rightmost dolphin booth, obliterating the pins in an explosion—revealing Noelle sitting behind that counter wearing her goofy-faced cardboard box).*
+* **Queen:** "* Hey Kris"
+* **Queen (Visor: "NICE"):** "* Sweet Right"
+* **Queen:** "* Where's My Prize"
+*(Noelle pops up in her box, her portrait showing wide-eyed, sweating fluster as she nervously hands over a yellow Noelle plushie).*
+* **Noelle (startled, sweating):** "* Oh! Um..."
+* **Noelle (flustered):** "* H-here!"
+* **Queen (Visor: "NICE"):** "* Ha Ha Nice"
+* **Queen:** "* Wait I Actually Don't Want This"
+
+*(Queen dumps the yellow Noelle plushie directly onto Kris's head and marches off-screen to the right. Moments later, Ralsei—carrying a giant pink cotton candy—and Susie sprint in from the left).*
+* **Susie:** "* Hahaha, how was THAT!"
+* **Ralsei:** "* Haha, Susie! You're not supposed to ATTACK people with it!"
+* **Susie:** "* Oh yeah!? Watch me!!!"
+*(Both spot Kris with [!] icons. Ralsei runs up excitedly).*
+* **Ralsei (excited smile):** "* Kris!!!!! There you are!!!"
+
+*(Susie steps forward, strikes a dramatic casting pose, and launches a tiny green "UltimateHeal" spark at Kris, healing +2 HP).*
+* **Susie:** "* Kris!! Check out my new attack!!"
+* **Narrator:** "* (You felt slightly healed.)"
+* **Susie (smug grin):** "* Heh, how's that!? Meet the new healing master, Kris!"
+* **Ralsei (deadpan/sarcastic):** "* Oh. Yes. She is a real... \"master\" at it, Kris."
+* **Susie (annoyed frown):** "* God, teaching you sarcasm was a mistake."
+* **Ralsei (laughing):** "* Hahahahaha!"
+*(Ralsei notices the plushie balanced on Kris's head).*
+* **Ralsei (curious smile):** "* ... Oh, Kris...? What's that you have there?"
+* **Ralsei (soft smile):** "* Is that a... gift for someone?"
+
+>**(Choose an option)**
+>
+> >**Give to Noelle:**
+> >
+> >*(Kris steps up to the dolphin booth and offers the plushie to Noelle inside her box. Noelle's portrait shifts from startled, flustered surprise, to a deeply touched, closed-eyes gentle smile, to hopeful, wide-eyed anticipation—before snapping into stunned disbelief, indignant confusion, and finally an angry shout as she pops up and knocks the cardboard box clean off her head).*
+> >* **Noelle (startled, flustered):** "* K... Kris...? Y... You have something for me...?"
+> >* **Noelle (touched, closed-eyes smile):** "* (Kris hasn't given me a gift like this...)"
+> >* **Noelle (gentle smile):** "* (Since we were little kids.)"
+> >* **Noelle (hopeful surprise):** "* (Are they saying they want things to go back to...)"
+> >* **Noelle (stunned disbelief):** "* W-wait, isn't that the plush I just gave Queen!?"
+> >* **Noelle (indignant glare):** "* What!? You want a refund!? So you can...!?"
+> >* **Noelle (furious shout):** "* Come on, say that to my face!! Gosh!!"
+>
+> >**Give to Berdly:**
+> >
+> >*(Berdly appears).*
+> >* **Berdly:** "* Kris, have you seen..."
+> >* **Berdly:** "* Kris!? We took a break from trucing for ONE second..."
+> >* **Berdly:** "* And you're ALREADY back with Susie!?"
+> >* **Susie:** "* ???????"
+> >* **Berdly:** "* Should have expected this... hmph..."
+> >* **Berdly:** "* You couldn't keep up with my puzzle-solving skills!"
+> >*(Kris gives the plush toy to Berdly).*
+> >* **Berdly:** "* H... huh...?"
+> >* **Berdly:** "* A plush...? Of... me?"
+> >* **Berdly:** "* With... nipples?"
+> >* **Berdly:** "* ... Hmph. Guess I'll forgive you for now."
+> >* **Berdly:** "* See you, Kris."
+> >*(Berdly leaves).*
+> >* **Susie:** "* Why the hell'd you give it to Berdly!?"
+> >* **Noelle:** "* Why did you give it to Berdly!?"
+> >* **Ralsei:** "* Um, what.. unexpected kindness, Kris!"
+> >* **Susie:** "* ... Let's just get the hell out of here."
+> >*(Noelle runs out from her hiding spot: "W... wait!")*
+
+*(Hearing Noelle, Susie leaps back in shock as Noelle steps out from behind the counter).*
+* **Susie:** "* N... Noelle!?"
+* **Susie (flustered/confused):** "* ... the hell were you doing in there? That's cheating."
+* **Noelle (panicked stammer, blushing):** "* I... I... um. I..."
+*(Susie softens, glancing aside slightly).*
+* **Susie:** "* ... hm. Glad you're okay though."
+* **Susie:** "* Since that stupid Queen took you, I was kinda worried..."
+* **Noelle (blushing heavily, wide-eyed):** "* (Thump, thump...)"
+
+*(Suddenly, Susie crosses her arms and points accusingly with a sharp grin).*
+* **Susie:** "* Wait."
+* **Susie:** "* Aren't you on their side!?"
+* **Noelle (panicked):** "* H-huh!?"
+* **Noelle (frantic):** "* W-wait, wait, wait, wait, wait!!"
+* **Noelle (sweating):** "* Umm, I... I..."
+* **Noelle (desperate plea toward Kris):** "* (Kris, help me...)"
+
+>**(Choose an option)**
+>
+> >**We have a truce:**
+> >
+> >* **Noelle (relieved, stammering):** "* Th... that's right! We have a truce!!"
+> >* **Noelle:** "* Kris said I could... I could be on your team!"
+
+* **Susie:** "* Oh, really?"
+* **Susie:** "* ... well, if Kris said so, I guess."
+* **Susie:** "* Didn't really wanna kill you anyway."
+  * **Noelle (mini-portrait, blushing):** `Thump, thump...`
+* **Susie:** "* So? Get in line already."
+* **Noelle (eager, flustered):** "* O... okay!!"
+*(Noelle hops behind Ralsei at the back of the line, then quickly swaps places with Ralsei so she stands directly behind Susie).*
+* **Noelle (shy, blushing smile):** "* Kris... also s-said I should be... behind you."
+* **Susie:** "* Uhh... well, if Kris said so."
+* **Susie:** "* Let's go already."
+
+*(The Original Starwalker slides in behind Ralsei at the tail of the line).*
+* **Starwalker:** "* I will also           join"
+
+*(Walking slightly right together, Susie pauses and turns back to Noelle).*
+* **Susie:** "* ... Hey, Noelle. One thing we gotta get straight."
+* **Noelle (startled, wide-eyed fluster):** "* Y-y-y-yes?"
+* **Susie:** "* Where the hell'd you put that cool box?"
+* **Noelle (flustered stammer, sweating):** "* Umm, I... I just sort of... I..."
+* **Susie:** "* Whatever. Just make us another one."
+* **Noelle (relieved, sheepish sweatdrop smile):** "* ... um... o-okay, sure!"
+
+*(Kris briefly inspects the remaining carnival booth (`It's a ball throwing game. Prizes are seated under the counter.`), and the team leaves the carnival area).*
+
+---
+
+### Segment 29 [obj_teacup_ride_2]: Second Teacup Ride & 20-Mouse Minigame
+*(The team approaches the teacup ride).*
+* **Ralsei:** "* Look Kris! Another teacup ride!"
+* **Ralsei:** "* But there's only 3 seats..."
+* **Noelle:** "* (M-maybe two of us could... sh-share one?)"
+* **Susie:** "* Damn, guess we gotta take the stairs."
+
+*(The team goes up the stairs. At the top, they find another teacup ride).*
+* **Noelle:** "* Wait, I know! Umm, to turn off that force field..."
+* **Noelle:** "* You just stay standing on this switch!"
+* **Susie:** "* Huh."
+* **Susie:** "* Well, see ya!"
+
+*(Susie and Ralsei leave, leaving Kris and Noelle. Kris and Noelle solve the mouse and cheese puzzle).*
+* **Susie:** "* Hell yea! Take that, you stupid mice!"
+* **Ralsei:** "* It's nice seeing you enjoy a puzzle, Susie."
+* **Susie:** "* Well. Maybe they aren't awful if you do 'em like that."
+* **Susie:** "* ... not bad, Noelle. That was kinda smart."
+* **Noelle:** "* H-Huh? Th... thanks..."
+* **Susie:** "* Heh, maybe next time I'll let you do my homework."
+* **Noelle:** "* (Can I?)"
+
+*(The team collects all the mice. You put the mice in the hole. The mouse counter fills up to 20).*
+* **Susie:** "* 20 more!? Damn, we're gonna be here forever!"
+* **Noelle:** "* M... maybe if we.. um, split up the work?"
+* **Susie:** "* Huh?"
+
+*(A mouse-catching minigame begins).*
+* **Noelle:** "* I'll release the mice..."
+* **Noelle:** "* Susie will break the balloons when they reach the top..."
+* **Noelle:** "* And Kris, you catch them! Umm, if that's ok."
+* **Noelle:** "* Ready...?"
+* **Noelle:** "* Go!"
+
+*(After successfully completing the minigame).*
+* **Noelle:** "* I think we're done with this puzzle, Kris!"
+
+*(The team moves on).*
+
+---
+
+### Segment 30 [obj_mansion_approach]: Approaching Queen's Mansion & Capture
+*(The team approaches Queen's mansion).*
+* **Ralsei:** "* Look!! We're finally close to the Fountain!"
+* **Ralsei:** "* It's Queen's mansion!!"
+* **Noelle:** "* H-huh!? W-wait, why did we come here!?"
+
+*(Queen appears).*
+* **Queen:** "* Kris You Brought Noelle Right To Me"
+* **Queen:** "* (I Knew Our Truce Was The Best)"
+* **Queen:** "* But Unfortunately"
+* **Queen:** "* That Means Trucies Are Over"
+* **Queen:** "* Noelle Get Over Here"
+* **Noelle:** "* But I... I..."
+* **Queen:** "* Noelle"
+* **Queen:** "* I Will Only Say It One Time"
+* **Queen:** "* Infinitely"
+* **Queen:** "* Get Over Here Get Over Here Get Over Here Get Ove"
+* **Noelle:** "* I... I..."
+* **Queen:** "* Noelle Are You Listening"
+* **Queen:** "* Let Me If-Then This For You"
+* **Queen:** "* How About: IF You Don't Listen THEN"
+* **Queen:** "* A Certain Bird Might Take A Ride In The Acid River"
+* **Noelle:** "* B... Berdly!?"
+* **Noelle:** "* (That's right, he was just with us...)"
+* **Noelle:** "* (Queen must have captured him when we weren't looking...!?)"
+* **Noelle:** "* (...)"
+* **Noelle:** "* (I... I'm sorry... Kris, Susie... I...)"
+* **Noelle:** "* (I wish I could have stayed with you longer, but...)"
+* **Noelle:** "* (I... I can't let Berdly get hurt, y'know?)"
+* **Susie:** "* ..."
+
+*(Noelle goes over to Queen's side).*
+* **Queen:** "* Don't Be Sad Noelle Honey"
+* **Queen:** "* All That Remains Is The Final Step"
+
+*(Berdly appears).*
+* **Berdly:** "* My splendorious Queen! There you are!"
+* **Berdly:** "* Sorry, I thought I saw you in a used game store,"
+* **Berdly:** "* Oh, Noelle. Are you okay? You look a little funny."
+* **Queen:** "* Okay Plan B"
+
+*(Queen captures Noelle in a cage).*
+* **Berdly:** "* H-huh!? What are you doing!?"
+* **Queen:** "* I See Now Her Will Must Be Unleashed By Force"
+* **Queen:** "* Perhaps If I Make Her Face Into A Robot One...?"
+* **Berdly:** "* B-but.. you said you wouldn't do that if I..."
+* **Queen:** "* Variable Lying Set To True"
+* **Berdly:** "* We were going to be smart together!!! That's not fair!!!"
+* **Queen:** "* Understood"
+* **Queen:** "* Fairness Activated"
+
+*(Queen captures everyone except Kris in cages).*
+* **Susie:** "* H-HEY!!!!"
+* **Queen:** "* Good Thing I Calibrated Those Cages"
+* **Berdly:** "* You... you said I could trust you!!"
+* **Berdly:** "* You said you were a GAMER!!!"
+* **Queen:** "* Berdly"
+* **Queen:** "* I Only Play Mobile Games"
+* **Berdly:** "* NOOOOOOOO!!!!!!"
+* **Queen:** "* One Of You Is Going To Help Me With My Plan"
+* **Queen:** "* And It's Going To Be Noelle"
+* **Queen:** "* The Rest Of You"
+* **Queen:** "* Go To Your Rooms"
+
+*(Queen flies away with the cages).*
+* **Ralsei:** "* Wh... What are you going to do with me?"
+
+*(Queen drops a glass).*
+* **Queen:** "* Oh Damn"
+* **Queen:** "* You're Still Here"
+* **Queen:** "* I Only Made Four Cages Ha Ha Ha"
+* **Queen:** "* I Literally Don't Know Ha Ha Ha"
+
+*(Queen flies away with Ralsei).*
+</DELTARUNE_Chapter_2_Cyber_City_Complete_Detailed>
