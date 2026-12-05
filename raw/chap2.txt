@@ -170,14 +170,21 @@ Back
 **Susie:** * Uhhhhhhhhhh... I mean...
 **Susie:** * We're like, uhhh...
 **Susie:** * busy, with, uh.
-**Susie:** * (Kris! Help me out here! What do- we say!?)
-
-> Crime
-
-**Susie:** * Y'know, just... committin'... crimes.
-**Susie:** * Just gonna do some crimes and g- to..
-**Susie:** * F-
-**Susie:** * It suc-
+**Susie:** * (Kris! Help me out here! What do we say!?)
+>**(Choose an option)**
+>
+> >**Hanging out alone in the closet:**
+> >
+> >**Susie:** * Y'know, just... chillin' out alone in the closet.
+> >**Susie:** * Just two friends, chillin' out in the closet, like normal.
+> >**Susie:** * Touchin'... brooms and stuff.
+>
+> >♥ **Crime:**
+> >
+> >**Susie:** * Y'know, just... committin'... crimes.
+> >**Susie:** * Just gonna do some crimes and go to... jail.
+> >**Susie:** * Forever.
+> >**Susie:** * It sucks.
 
 **Noelle:** * U-oh...? Umm, well... er... that s-sounds, um,
 **Noelle:** * Have fun, you two! I'll, um, be at the Library!
@@ -189,7 +196,7 @@ Back
 **Susie:** * To do HOMEWORK?
 **Susie:** * Deathwish much? Does she WANNA get pulverized?
 **Susie:** * ...
-**Susie:** * ... wait a second. WAIT a s--on-
+**Susie:** * ... wait a second. WAIT a second-
 **Susie:** * Kris, did you notice how nervous she was.
 **Susie:** * And like... blushing and stuff?
 **Susie:** * Kris, you don't think... she... uh...
@@ -339,21 +346,39 @@ Back
 **Seam:** * But if you have some time, I'll offer you a biscuit and a hint!
 
 **Block:** * Bow bow.
-**Block:** * (I'm bjust a block.)
+**Block:** * (I'm just a block.)
 
 <----->
 
+*(Kris talks to King inside his cage in Castle Town.)*
+
 **King:** * Ah... the Lightners.
 **King:** * ... have you come to humiliate me...?
-> Hell yeah!
-**Ralsei:** * Mr. King, the Lightners returned everyone here safely.
-**Ralsei:** * If you're willing to reconsider, then...
-**King:** * What? Live in a kingdom ruled by...
-**King:** * The Lightners' little patsy...?
-**King:** * Staying in this cell is far less humiliating.
-**King:** * Now, if you will excuse me...
-**King:** * My giant hamster wheel is getting c--l.
+>**(Choose an option)**
+>
+> >**Hell yeah!:**
+> >
+> >**Susie:** * Hell yeah!
+> >**Susie:** * EAT IT, old man!
+> >**Susie:** * ... hey, why the hell does HE get a giant water thing?
+> >**King:** * ... jealous, are you?
+> >**King:** * Then gaze in envy, whelps!!
+> >**King:** * As I SUCKLE from this giant hamster bottle!
+> >**King:** * Ha ha ha! (Glub glub) Feel despair!!
+> >**Susie:** * Uhhh, nevermind.
+>
+> > ♥ **No...:**
+> >
+> >**Ralsei:** * Mr. King, the Lightners returned everyone here safely.
+> >**Ralsei:** * If you're willing to reconsider, then...
+> >**King:** * What? Live in a kingdom ruled by YOU?
+> >**King:** * The Lightners' little patsy...?
+> >**King:** * Staying in this cell is far less humiliating.
+> >**King:** * Now, if you will excuse me.
+> >**King:** * My giant hamster wheel is getting cold.
+
 **King:** * We have NOTHING to discuss.
+
 **King:** * ...
 **King:** * By the way...
 **King:** * Is my son... happy...?
@@ -560,16 +585,27 @@ Back
 **Susie:** * You can just seal it...
 **Susie:** * And it'll turn back into the computer lab, right?
 **Susie:** * ... So what's it gonna be, Kris?
-
-> ♥ Let's go!
-> We can use the computer at my house
-
-**Susie:** * Yeah, let's just get this over with.
-**Susie:** * Our last adventure was great, right?
-**Susie:** * I couldn't stop thinking about having another!
-**Susie:** * I don't know what's in there, but...
-**Susie:** * We can't live if we don't find out, right!?
-**Susie:** * C'mon, Kris!
+>**(Choose an option)**
+>
+> >♥ **Let's go! Let's go!:**
+> >
+> >**Susie:** * Yeah, let's just drop the act!
+> >**Susie:** * Our last adventure was great, right?!
+> >**Susie:** * I couldn't stop thinking about having another!
+> >**Susie:** * I don't know what's in there, but...
+> >**Susie:** * We can't live if we don't find out, right!?
+>
+> >**We can use the computer at my house:**
+> >
+> >**Susie:** * ...
+> >**Susie:** * Kris, you're right.
+> >**Susie:** * Like, you said a correct fact.
+> >**Susie:** * But you made a mistake.
+> >**Susie:** * The mistake of knowing me.
+> >**Susie:** * 'Cause when I see a big pit,
+> >**Susie:** * All I wanna do is jump in.
+> >**Susie:** * And as long as you're with me...
+> >**Susie:** * I'm dragging you in too!
 
 ###**obj_cyberworld_intro**
 
@@ -755,7 +791,8 @@ Back
 *(It's a lone doorframe.)*
 *(But for some reason, you can't see through it.)*
 
-###**obj_queencapture_noelle**
+###**obj_queencapture_noelle/obj_ch2_scene10**
+*(Kris, Susie, and Ralsei run into the Cyber Field plaza, where Queen is holding Noelle trapped inside a suspended capsule.)*
 
 **Queen:** * Noelle Honey Become My Willing Peon And I Will Free You
 **Queen:** * All You Have To Do Is Hit Yes On The Peon Release Form
@@ -765,57 +802,93 @@ Back
 **Queen:** * Please Abort Your Sadness Protocol
 **Queen:** * I Told You Being A Peon Will Be Cool
 
+*(Kris, Susie, and Ralsei rush forward to confront Queen.)*
+
 **Susie:** * Noelle!
-**Noelle:** * S... Susie? Kris...!?
-**Susie:** * Don't worry, we won't let your face get all... robotted up.
-**Noelle:** * That's... SOMETHING they're going to do!?
+**Noelle:** * S... Susie!? Kris...!?
+**Susie:** * Don't worry, we won't let your face get roboticized!
+
+*(Noelle shakes in pure horror inside the capsule.)*
+
+**Noelle:** * THAT'S... SOMETHING THEY'RE GOING TO DO!?
 **Susie:** * Whoops, thought, uh, you knew that.
+
+*(Queen turns toward them, looking mildy surprised.)*
 
 **Queen:** * Oh Dear That Was Supposed To Be A Surprise
 **Queen:** * Oh Well
-**Susie:** * W-wait-
+
+*(Queen raises her arm with a snap. The capsule carrying Noelle flies straight up into the sky.)*
+
+**Susie:** * W-wait--!!
+
+*(Susie tries to give chase, but Queen casually turns back to face the party.)*
+
 **Queen:** * It Is Quite Troubling
 **Queen:** * A Peon Must Be "Willing" To Assist Me In World Domination
 **Queen:** * If Only She Had Fellow Peons To Encourage Her
+**Susie:** * ... So?
+
+*(Queen walks closer to the trio.)*
+
 **Queen:** * So Like
 **Queen:** * You "Guys"
-**Queen:** * Doing Anything
+**Queen:** * Hey
+**Queen:** * Are You Like
+**Queen:** * ...
+**Queen:** * Doing Anything Right Now
 **Ralsei:** * We aren't going to help you!!
 **Queen:** * Understood. Mind-Changing Protocol Necessitated
 
-*(A large arcade machine appears, piloted by a mysterious figure.)*
+*(A Swatchling suddenly drops out of the sky in a cannonball dive, slamming into the ground and knocking the party back. Swatchling sets up a massive silver platter. A giant arcade cabinet drops onto the platter, expanding and growing to colossal size before powering on.)*
 
 **Susie:** * A giant arcade game!?
-**Queen:** * I Shall Humiliate You At: A Simple Children's Dogfighting Game
+**Queen:** * I Shall Humiliate You At: A Simple Children's Diversion
 **Queen:** * With Your Self-Esteem Eradicated
 **Queen:** * There Will Be No Choice But To Serve Me
-**Susie:** * The hell!? I've never played this one before!
+**Susie:** * The hell!? I've never played this one before...!
 **Ralsei:** * But Kris is quite good at games, aren't they?
 **Susie:** * Oh yeah. Kris, forgot you were a nerd. Show her!!
 
-*(Kris is unable to reach the controls.)*
+*(Susie and Ralsei step back to let Kris take the controls. Electric forcefields snap on, sealing the arena.)*
+
+<----->
+
+*(Kris steps up to the controls of the massive arcade machine.)*
 
 *(You tried to use the arcade machine.)*
-*(You weren't tall or strong enough to use it.)*
+*(You weren't tall or strong enough to use the controls...)*
+
+*(Kris is unable to reach the controls.)*
+
+*(Kris hangs their head in defeat.)*
 
 **Queen:** * Self-Esteem Eradication Complete
 **Queen:** * Running Laughing Protocol
 **Queen:** * Ha Ha Ha Ha Ha Ha Ha Ha Ha Ha
-**Ralsei:** * Uh... umm... it's ok, Kris... err... I'm short, too...
+**Ralsei:** * Uh... ummm... it's ok, Kris... err... I'm short, too...
 **Ralsei:** * K... Kris...!! Wait, I have an idea!!
 **Ralsei:** * Kris, if we can combine our powers, then...
 **Ralsei:** * Look!! I'll show you what I've been practicing!!
+
+*(A bright flash of light envelopes Ralsei as he transforms into a stool.)*
+
 **Ralsei:** * Magical Stool Forme R!!
-**Susie:** * Now we're talking!! Arright Kris, leave it to me!
+**Susie:** * Now we're talking!! Arright Kris, leave it to me!!
 **Susie:** * Put your arms out!!
+
+*(Kris strikes an impassive T-pose. Susie leaps from above, landing in a matching T-pose right behind Kris and grabbing onto their waist.)*
+
 **Susie:** * Power Beast Forme S!!
 **Susie:** * Move your arms and I'll move 'em with ya!
-**Susie:** * Let's go!
+**Susie:** * Let's go!!
+
+*(Susie and Kris leap onto the Ralsei-stool, completely flattening Ralsei into a puddle on the floor.)*
 
 **Queen:** * Incredible
 **Queen:** * Your Transformation Is Combining All Your Weak Points
 **Queen:** * Self-Esteem Crushing Efficiency 300% And Rising
-**Queen:** * Commence Virtual Beatdown
+**Queen:** * Commence Virtual Combat
 
 *(The arcade battle begins.)*
 
@@ -828,26 +901,47 @@ Back
 **I said shut up!!**
 **K.O.**
 
-*(The arcade machine explodes.)*
+<----->
 
-**Susie:** * Heh, thought you could beat us?
-**Queen:** * Regal Laughter
+*(After the virtual combat minigame, the giant arcade machine explodes violently, sending both sides stumbling backward.)*
+
+**Susie:** * Heh, thought you could beat US!?
+
+*(Queen strikes an arrogant standing pose, laughing haughtily.)*
+
+**Queen:** * [Regal Laughter]
 **Queen:** * Oh My That Was Actually Quite... Amusing
 **Queen:** * You Lifeform(s) Have Exceeded My Expectations
-**Queen:** * I Will Offer You A New, Exceedingly Benevolent Deal
+**Queen:** * I Will Offer You A New, Exceedingly Benevolent Compromise
 **Queen:** * Assimilate Into My Cyber-Army
-**Queen:** * And There Is Only A Fifty Percent Chance I Will Reprogram Your Brains
+**Queen:** * And There Is Only A Fifty Percent Chance I Will Reprogram Your Face
 **Queen:** * Please Select Your Choice
 **Queen:** * Perish In The Chill Of Absolute Destruction
-**Queen:** * Flourish Under The Warm Bosom of My Hellish Reign
-> Perish
-**Susie:** * (... the hell did you say that so enthusiastically!?)
-**Ralsei:** * Err, Queen... aren't there any other options?
-**Queen:** * Yes... You Can Also: Mega-Perish
-**Susie:** * Yeah, uh, no.
-**Queen:** * You Could Say It: Mega-Bytes
-**Susie:** * Would you get out of here already!?
-**Queen:** * Understood. Preference Settings Set To "Perish"
+**Queen:** * Or
+**Queen:** * Flourish Under The Warm Bosom Of My Hellish Reign
+>**(Choose an option)**
+>
+> >**Bosom:**
+> >
+> >*(Ralsei blushes furiously.)*
+> >
+> >**Ralsei:** * B... Bosom...?
+> >**Queen:** * It Means Tity
+> >**Susie:** * WE KNOW WHAT IT MEANS!!!
+> >**Susie:** * We aren't helping you!!!
+> >**Queen:** * Understood, Preference Settings Set To Perish
+>
+> >♥ **Perish:**
+> >
+> >**Susie:** * (... the hell did you say that so enthusiastically!?)
+> >**Ralsei:** * Err, Queen... aren't there any other options?
+> >**Queen:** * Yes... You Can Also: Mega-Perish
+> >**Susie:** * Yeah, uh, no. Perishing... bites.
+> >**Queen:** * You Could Say It: Mega-Bytes
+> >**Susie:** * Would you get out of here already!?!?
+> >**Queen:** * Understood. Preference Settings Set To "Perish"
+
+*(Queen floats upward and flies off to the right.)*
 
 **Susie:** * C'mon, let's go after her!
 
@@ -1155,11 +1249,11 @@ Back
 **Berdly:** * This valiant warrior of brave intelligence
 **Berdly:** * Will be your knight in glow in the dark armor!
 **Susie:** * Berdly!? You asked BERDLY to be on your team!?
-**Queen:** * (I Did Not Ask Him I Did Not Ask Him I Did Not Ask
+**Queen:** * (I Did Not Ask Him I Did Not Ask Him I Did Not Ask)
 **Berdly:** * That's LORD Berdly to you simpletons!!
 **Berdly:** * And soon... SUPER Lord Berdly!
 **Susie:** * ... the hell does that mean?
-**Queen:** * (I Have No Damn Clue Just Go With It
+**Queen:** * (I Have No Damn Clue Just Go With It)
 **Berdly:** * You see, thanks to our WONDROUS Queen.
 **Berdly:** * WE... will soon RULE the WORLD!
 **Berdly:** * And turn this Land of Fools... into a Smartopia.
@@ -4529,69 +4623,179 @@ Back
 *(Kris approaches the fountain. His SOUL begins to glow. He enters the fountain, and the screen is flooded with white light.)*
 
 ###**obj_library_wakeup**
+*(The blinding white light fades back into the darkened computer lab of the Hometown Library. Kris and Susie stand facing the table where Noelle and Berdly lie asleep over their open books.)*
 
-*(The scene returns to the library's computer lab. All the characters are lying on the floor unconscious. Berdly is the first to wake up.)*
+>**(Choose an option)**
+>
+> >♥ **Normal Route / Aborted before Snowgrave:**
+> >
+> >*(Berdly stirs awake, looking right.)*
+> >
+> >**Berdly:** * H... huh...?
+> >**Berdly:** * What... what happened?
+> >
+> >*(Noelle wakes up, glancing left.)*
+> >
+> >**Noelle:** * Oh... it WAS a dream, wasn't it...
+> >**Berdly:** * Huh... A dream? That was all... A DREAM?
+> >**Berdly:** * ...
+> >**Berdly:** * ... Of... of course!! That MUST have been a dream!!
+> >**Berdly:** * Such feelings... such thoughts... Oh, sweet lady of justice!!
+> >**Berdly:** * To think, I would ever think Susie would be...
+> >
+> >*(Both Noelle and Berdly freeze, then jump in shock as they spot Susie standing beside Kris.)*
+> >
+> >**Berdly:** * SUSIE!?
+> >**Noelle:** * S... Susie!? Wh... What are you doing here!?
+> >**Susie:** * Uhhhh,
+> >**Susie:** * ... you invited us to study. Remember?
+> >**Noelle:** * O-oh, right, I, err-- I--
+> >**Berdly:** * What!? Studying with THEM??
+> >**Berdly:** * Noelle!! Heavens to yikes!! They're... they're...
+> >**Berdly:** * ...
+> >**Berdly:** * ... Well, I guess we could... TRY it.
+> >
+> >*(A phone alarm rings out. Berdly jumps in panic.)*
+> >
+> >**Berdly:** * H... Huh?? My... my alarm??
+> >**Berdly:** * Ahh, I'm going to be late for my shift with Ms. Boom!!
+> >**Noelle:** * Oh no, how is it that late already!?
+> >**Berdly:** * Well, adieu, everyone. I must gather my booklongings.
+> >
+> > >♥ **Berdly's Arm Damaged (Fried / Violent — flag 457 == 0):**
+> > >
+> > >*(Berdly tries to lift his books, pauses in confusion, and clutches his right arm.)*
+> > >
+> > >**Berdly:** * H... huh? That's funny, my right arm... won't move.
+> > >**Noelle:** * O-oh...? It must have fallen asleep.
+> > >
+> > >*(Noelle gets up and gathers both her own books and Berdly's stack.)*
+> > >
+> > >**Noelle:** * Here. I'll carry your books for you, Berdly.
+> > >**Berdly:** * Ah, Noelle... You're... always helping me. Thank you.
+> >
+> > >**Berdly Spared Cleanly (Healthy Arm — flag 457 == 1):**
+> > >
+> > >*(Berdly scoops his stack of books off the table cleanly.)*
+> > >
+> > >**Berdly:** * Ahh, how I love the texture of freshly-picked-up books!
+> > >
+> > >*(Noelle picks up her books as well.)*
+> > >
+> > >**Berdly:** * Now, let us hasten, my dear Noelle!
+> >
+> >*(Berdly and Noelle walk around the table toward the doorway.)*
+> >
+> >**Berdly:** * ... Good day, Kris. ... Susie.
+> >
+> >*(Berdly walks out of the computer lab. Noelle lingers for a moment at the door.)*
+> >
+> >**Noelle:** * Bye Kris!
+> >**Noelle:** * And... umm... bye, Susie!
+> >**Susie:** * Umm... see ya.
+> >
+> >*(Noelle steps down slightly, then stops, turns back, and tilts her head thoughtfully, staring toward Susie's back. Suddenly, Susie whips around in alarm.)*
+> >
+> >**Susie:** * WHAT!? WHAT!? Are you looking for something!?
+> >
+> >*(Noelle bolts out of the doorway and slams the door shut behind her.)*
+> >
+> >**Noelle:** * N-nothing!! B-bye!!
+> >
+> >*(Susie turns back toward Kris, bewildered.)*
+> >
+> >**Susie:** * The heck is her problem, anyway?
+> >**Susie:** * Way to treat someone who just saved the WORLD.
+>
+> >**Weird Route (Snowgrave Cast — Berdly Does Not Wake Up):**
+> >
+> >*(After a long silence, a phone alarm rings from the table. Noelle wakes up alone while Berdly remains slumped motionless over his books. The alarm rings a second time.)*
+> >
+> >**Noelle:** * H-huh... Berdly's... alarm?
+> >**Noelle:** * A dream...? It was really just a...
+> >
+> >*(Noelle jumps in shock as she notices Susie.)*
+> >
+> >**Noelle:** * Susie!?
+> >**Noelle:** * Susie! What are you doing here?
+> >**Susie:** * Uhh...
+> >**Susie:** * You invited us to study. Remember?
+> >**Noelle:** * Oh, right! I did, didn't I! Haha!
+> >**Susie:** * ... uhh, you're in a good mood.
+> >**Susie:** * Did you, uh, have a good dream?
+> >**Noelle:** * It was a nightmare.
+> >**Susie:** * Oh.
+> >**Noelle:** * I'm... just happy I woke up.
+> >**Susie:** * ...
+> >**Noelle:** * The... end was nice, though.
+> >**Susie:** * What happened?
+> >**Noelle:** * HAHA, w-well, umm ---
+> >
+> >*(Noelle turns left toward the motionless Berdly.)*
+> >
+> >**Noelle:** * HAHA HEY, Berdly time to get up and go!
+> >
+> >*(A long, heavy silence stretches across the room. Berdly does not stir. Noelle's smile fades.)*
+> >
+> >**Noelle:** * ... Berdly?
+> >
+> >*(Another long silence passes. Noelle stands up and gathers both her books and Berdly's books into her arms.)*
+> >
+> >**Noelle:** * Gosh, you've been studying too much, Berdly.
+> >**Noelle:** * Honestly, you deserve a little rest, y'know?
+> >**Noelle:** * Sweet dreams!
+> >
+> >*(Noelle walks around the table toward the doorway, leaving Berdly slumped at the desk. At the exit, she stops and tilts her head thoughtfully at Susie.)*
+> >
+> >**Susie:** * Wh... what are you doing?
+> >**Noelle:** * You don't have a tail, do you, Susie?
+> >**Susie:** * H-huh!? N-no way, of course not!
+> >**Noelle:** * Really? That's great!
+> >
+> >*(Noelle turns and walks calmly out of the computer lab. Susie watches her go.)*
+> >
+> >**Susie:** * ...That was weird, Kris.
+> >**Susie:** * Somehow, it doesn't feel like we just saved the world...
 
-**Berdly:** * H... huh...?
-**Berdly:** * What... what happened?
-**Noelle:** * Oh... it WAS a dream, wasn't it...
-**Berdly:** * Huh... A dream? That was all... a DREAM?
-**Berdly:** * ...
-**Berdly:** * ... Of... of course!! That MUST have been a dream!!
-**Berdly:** * Such feelings... such thoughts... Oh, sweet lady of justice!!
-**Berdly:** * To think, I would ever think Susie would be...
-**Berdly:** * Susie
-**Noelle:** * S... Susie!? Wh.. What are you doing here!?
-**Susie:** * Uhhh,
-**Susie:** * ...
-**Susie:** * ... you invited us to study. Remember?
-**Noelle:** * O-oh, right...
-**Berdly:** * What!? Studying with THEM??
-**Berdly:** * Noelle!! Heavens to yikes!! They're... they're...
-**Berdly:** * ...
-**Berdly:** * H... Huh? My... my alarm??
-**Berdly:** * Ahh, I'm going to be late for my shift with Ms. Boom!!
-**Noelle:** * Oh no, how is it that late already!?
-**Berdly:** * Well, adieu, everyone. I must gather my books.
-**Berdly:** * Ahh, how I love the texture of freshly-picked-up books!
-**Berdly:** * Noelle!
-**Berdly:** * Now, let us hasten, my dear Noelle!
+*(Both routes converge as Susie steps back in realization, then rushes over and shakes Kris excitedly by the shoulders.)*
 
-*(Berdly and Noelle leave.)*
-
-**Berdly:** * ... Good day, Kris.
-**Noelle:** * Bye Kris!
-**Noelle:** * And... umm... bye, Susie!
-**Susie:** * Umm... see ya.
-
-*(Kris and Susie are left alone in the computer lab.)*
-
-**Susie:** * WHAT!? WHAT!? Are you looking for something!?
-**Noelle (from behind the door):** * N-nothing!!
-**Susie:** * The heck is her problem, anyway?
-**Susie:** * Way to treat someone who just saved the world.
 **Susie:** * KRIS!! Hey, wait a sec, Kris!!
 **Susie:** * We... we just actually saved the world, didn't we!?
 **Susie:** * Damn, we really are heroes!
-**Susie:** * And no one even knows it.
+**Susie:** * And no one even knows!
+
+*(Susie lets go of Kris and looks down thoughtfully.)*
+
 **Susie:** * ... guess it's better that way though, right?
 **Susie:** * People'd freak out if they knew the world's in danger.
+
+*(Susie scratches the back of her head.)*
+
 **Susie:** * ... though, kinda sucks Noelle has to forget, too...
 **Susie:** * ...
 **Susie:** * Whatever. Let's get out of here.
 
-*(Susie leaves. Kris is left alone. He looks around the room.)*
+*(Susie leaves the computer lab, shutting the door behind her. Kris is left alone to inspect the room.)*
 
-* *(It's a recycling bin.)*
-* *(Looks like someone threw away a perfectly good laptop.)*
-* *(Looks like the library's state-of-the-art public laptop.)*
-* *(It's been thrown away.)*
-* *(The closet is spacious and full of old electronics.)*
-* *(A large personal computer is inside.)*
+*(It's a recycling bin.)*
+*(Looks like someone threw away a perfectly good laptop.)*
+*(Looks like the library's state-of-the-art public laptop.)*
+*(It's been thrown away.)*
+*(The closet is spacious and full of old electronics.)*
+*(A large personal computer is inside.)*
 
-*(Kris leaves the computer lab.)*
+*(Kris walks out the exit. The screen fades to black.)*
 
-* *(Before you left, you gathered up everything in the room...)*
+*(Before you left, you gathered up everything in the room...)*
+
+**[Library Lobby]**
+
+*(Inside the library lobby, Kris speaks to the monster NPC near the stairs.)*
+**???-Monster:** * I love reading books. Especially the books upstairs. You should really.
+**???-Monster:** * Read them!
+*(If talked to again:)*
+**???-Monster:** * I love reading books. Especially...
+**???-Monster:** * The books.
 
 ###**Hometown**
 
@@ -4613,6 +4817,8 @@ Back
 
 *(Kris and Susie go into the closet.)*
 
+###**Castle_Town**
+
 *(Kris and Susie return to Castle Town and place Lancer on the ground. He comes back to life.)*
 
 **Lancer:** * Hoho! I'm back, baby!
@@ -4627,11 +4833,73 @@ Back
 **Queen:** * I Think It Is Time To A
 **King:** * ... As you wish.
 
+*(Kris and Susie check on Lancer in his room.)*
+
+**Susie:** * Lancer!! Hey, Lancer!! How you feeling!?
+**Lancer:** * (huff, puff...) One-hundred percent, my purplish pal!
+**Susie:** * Uhh, you sure? You're breathing kinda heavy.
+**Lancer:** * Haha! Just a little winded from jumping from Kris's POCKET!
+**Lancer:** * Feel free to clown around town. I'll be in your ITEMs!
+**Susie:** * No idea what you mean, but, sure.
+
+*(If talked to again:)*
+*(Normal Route:)*
+**Lancer:** * Susie, Susie! Can you carry me on your back again?
+*(Weird Route:)*
+**Lancer:** * Susie, Susie! Can you carry me on your back?
+**Susie:** * Heh, sure! If you can stay on when I'm at full speed!
+**Lancer:** * Wow!! The Susie-train!! Castle Town's most exciting attraction!!!
+**Ralsei:** * ...
+**Susie:** * YOU AND KRIS STOP FORMING A LINE!!
+
 <----->
+
+###**Hometown_Evening**
 
 *(Kris and Susie leave the school. It is now evening.)*
 
 **Susie:** * Alright, let's go.
+
+*(Kris and Susie walk through the town streets.)*
+
+**[Hometown Streets — North & Church, Mid, South.]**
+
+*(South Town — Traffic Jam)*
+**Snail Car:** * Traffic's moving at a snail's pace.
+**Snail Car:** * I love snails. Could today get any better!?
+*(If talked to again:)*
+**Snail Car:** * Wow, my first traffic jam!!
+**Snail Car:** * I can't help but feel a sense of pride...
+
+**Man (Donut Car):** * I heard a dog was doing "donuts" so I sped over here.
+**Man (Donut Car):** * But I just learned "Donuts" is actually the name of a special attack for cars.
+**Man (Donut Car):** * Why is my life stuck in a loop of doughy disappointment...?
+*(If talked to again:)*
+**Man (Donut Car):** * My life, like a donut, is stuck in a loop of doughy disappointment...
+
+*(Kris inspects a parked gray car.)*
+*(Looks like a car.)*
+*(If after obtaining the Egg in Chapter 2 — flag 910 == 2:)*
+*(Looks like a car.)*
+*(There is even a man inside this one.)*
+*(He waves at you happily.)*
+
+*(Mid Town)*
+**Snail Car:** * This is a great parking place!
+**Snail Car:** * I can see myself settling down here...
+*(If talked to again:)*
+**Snail Car:** * Home is where the car is!
+
+**Donut Car:** * I just wanna go home, but I'm still stuck in a traffic jam...
+**Donut Car:** * ... even though it's only one other person...
+*(If talked to again:)*
+**Donut Car:** * That's the trouble with cars.
+**Donut Car:** * If you wanna do donuts, you have to be prepared for jam!
+
+**Scarf Lady:** * You kids came out of the library, didn't you? Studying... How wonderful.
+**Scarf Lady:** * Personally, I hate libraries, but...
+*(If talked to again:)*
+**Scarf Lady:** * Libraries are outdated. We have things like newspapers now.
 
 *(Kris and Susie walk through the town. They approach the Town Hall.)*
 
@@ -4639,12 +4907,70 @@ Back
 
 *(Inside the Town Hall are several characters.)*
 
-**Receptionist:** * Oh, I'm sorry. You're looking for the mayor. She's very busy.
-**Bear:** * That bald guy keeps trying to show me something from his briefcase. Is it a bribe?
+**Receptionist:** * Oh, I'm sorry. You're looking for the mayor.
+**Receptionist:** * She's very, very busy preparing for the festival.
+
+**Politics Bear:** * That bald guy keeps trying to show me something from his briefcase.
+**Politics Bear:** * Is it a bribe...? I'm really deep into politics now...
+
 **Athlete:** * PUT ME IN, COACH!!!
-**Business Baby:** * Well well. If it isn't the teens. Our beloved "rats of the city." You wanna get a job? You better graduate from Diaper School first. That's what I did. And look at me now. I don't have a job.
+
+**Business Guy:** * Well well. If it isn't the teens. Our beloved "rats of the city."
+**Business Guy:** * You wanna get into Politics? Heh.
+**Business Guy:** * You better graduate from Diaper School first.
+**Business Guy:** * That's what I did. And look at me now.
+**Business Guy:** * I don't even work here.
+*(If talked to again:)*
+**Business Guy:** * This Briefscase, is full of Diapers. Or, to the Pro's, "Diaps."
+**Business Guy:** * You're gonna have to level up to understand a Man's World.
 
 <----->
+
+###**obj_Hometown_Church_Graveyard**
+
+*(Outside the Church)*
+**Terry:** * I'm not Jerry. I'm Terry.
+**Terry:** * I'm super cool.
+**Terry:** * I totally DON'T have to go to the bathroom.
+
+**Icecap Teens:** * Oh!!! Terry!! Say it again!!
+**Icecap Teens:** * Say you don't have to go to the bathroom again!!
+
+**Royal Guard Bunny:** * Nothing like admiring the great paint job, me and my bro did on our church.
+**Royal Guard Dragon:** * .... missed a spot.
+
+**Rabbit Kid:** * We tried to play baseball, but that kid kept dancing in the middle of the lot.
+**Rabbit Kid:** * I... don't feel like there's any way to stop him...
+*(If talked to again:)*
+**Rabbit Kid:** * If I can't stop him... Should I join him? No... no.
+
+*(Kris and Susie approach the graveyard.)*
+
+**[Graveyard]**
+
+**Susie:** * ... So, uh, this is your idea of hanging out, Kris? Going to the graveyard? ... works for me I guess.
+
+*(They approach Gerson's grave. His son, Alvin, is standing there.)*
+**Alvin:** * Kris. Welcome. Did you seek something from me?
+>**(Choose an option)**
+>
+> >**Gerson:**
+> >
+> >**Alvin:** * It's been a few years since my father passed on... Fans of his famous book series, Lord of the Hammer... We still received condolences from them until just recently. A brave warrior... Kris, it is a shame you were not able to have him as a teacher. And, difficult for Ms. Alphys, as his replacement. Let us pray that the Angel will smile upon her.
+>
+> >**Hammer:**
+> >
+> >**Alvin:** * As per the ritual, a hammer is buried in the earth here. To symbolize his existence. To connect his spirit to the divine. Originally a smith by trade, he began writing history... And making his own. As a means to entertain his children. That such a story, created for such a simple purpose, Could blossom into such a large, wonderful, world-changing thing... That is the true miracle of creation, is it not? ... My father was blessed to have such a talent for writing.
+>
+> >**Nothing:**
+> >
+> >**Alvin:** * ...
+*(You heard Alvin mumbling to himself as you walked away.)*
+**Alvin:** * ... were you proud of me, father...? And... is it right for this hammer to...
+
+<----->
+
+###**obj_Hometown_Bunker_Hospital**
 
 *(Kris and Susie approach the bunker in the south of the town. Monster Kid and Snowy are standing there.)*
 
@@ -4675,6 +5001,13 @@ Back
 
 **[Hospital]**
 
+*(In the lobby.)*
+**Receptionist:** * Here to make an appointment...?
+**Susie:** * Nah, just here to hang out.
+**Receptionist:** * ... I see.
+*(If talked to again:)*
+**Receptionist:** * Should I pencil you in for hanging out?
+
 *(In Rudy's room.)*
 **Noelle:** * SUSIE!? WHY ARE YOU HERE!?
 **Rudy:** * Susie! Nice! Heard a lot about you!
@@ -4690,92 +5023,27 @@ Back
 **Rudy:** * What is it, Krismas?
 >**(Choose an option)**
 >
-> >**Current situation**
+> >**Current situation:**
 > >
 > >**Rudy:** * Heheh... seems like, I need some more tests. So just... gotta wait it out. They can't keep me down for too long, baby! Sooner or later, I'll be back on my feet! 'Sides, your dad ain't much without his main man!
 >
-> >**Noelle**
+> >**Noelle:**
 > >
 > >**Rudy:** * (Look, Kris. Can't say much, but...) (Noelle... might look like she has it all.) (But her mother. Her mother, you know?) (Love her, but... she's... tough on her.) (Normally, I balance it all out.) (But...) (I can't... do much. When I'm not there.) (But I'm gonna get better.) (I have to.)
 >
-> >**Susie**
+> >**Susie:**
 > >
 > >**Rudy:** * Hey, Kris, she's a nice girl, huh? The hell you taking her HERE for? Why don't you take her to the movies?
 > >**Susie:** * Hey, yeah, the hell didn't we go to the movies, Kris?
 > >**Rudy:** * Yeah! And take me too while you're at it! Kettle corn, Kris! Big! Don't skimp out!
 >
-> >**Nothing**
+> >**Nothing:**
 > >
 > >**Rudy:** * Heh, not much of a talker, huh? That's fine.
 
 <----->
 
-*(Kris and Susie go to Sans's store.)*
-
-**[Sans's Store]**
-
-**Sans:** * hey. hey. welcome to the convenience store. you wanna buy something, put it in a basket and bring it here. in case you didn't know what a store was.
->**(Choose an option)**
->
-> >**Buy things**
-> >
-> >**Sans:** * hey, what's up
->
-> >**Occupation**
-> >
-> >**Susie:** * Hey, you the boss around here?
-> >**Sans:** * me? i'm just the janitor.
-> >**Susie:** * Then who's the cashier?
-> >**Sans:** * cashier? we don't have one.
-> >**Susie:** * Then that makes you the cashier.
-> >**Sans:** * nope. i'm the janitor.
-> >**Susie:** * Are there any other employees?
-> >**Sans:** * nope.
-> >**Susie:** * Then why don't you hire someone else!?
-> >**Sans:** * woah, you think i can afford that on a janitor's salary?
->
-> >**See brother**
-> >
-> >**Sans:** * sorry, kid. the brother thing's gonna have to wait. how long? maybe a day... maybe another 2 years.
->
-> >**Nothing**
-> >
-> >**Sans:** * alright.
-
-<----->
-
-*(Kris and Susie approach an alley where Bratty is sitting.)*
-
-**[Bratty's Alley]**
-
-**Bratty:** * (snicker, snicker) Like, Lil Krissy, you hear? That, uh, guy at the pizza place? God, what was his name? Pizzapants? Heard he got, like, a SUPER hot girlfriend. What was her name? Like, uh... Hahahah... haha... Pizza... rina? Hahahah. Anyway, what, did you like, wanna talk?
->**(Choose an option)**
->
-> >**Talk**
-> >
-> >**Bratty:** * Krissy, like, GUESS what? Today I like, went to the beach to play my uke, and... Like, guess who's ALREADY there? That COPYCAT, playing the same song I wanted to play. Oh my god. Cat on the beach. Grody. Did she, like, get lost looking for the litter box? So like, I try to like, play the same song, too... To, you know, assert my ukelele dominance. And we end up, ugh - get this - Playing the whole song. TOGETHER. Like, oh my god, who does this girl think she IS? She thinks she can just, like, HARMONIZE with me!? Ugh.
->
-> >**Don't**
-> >
-> >**Bratty:** * (snicker, snicker)
->
-> >**Susie**
-> >
-> >**Bratty:** * OMG, it's, like, SO sweet you have a nasty dirty little friend. But like... this is MY polluted alleyway? So like... I think I might have to go to the mayor and get a traffic sign? That says like, no plus-ones. Because, like... okay?
-
-<----->
-
-*(Kris and Susie approach the pizzeria.)*
-
-**[ICE-E'S P'ZZA]**
-
-**Pizzapants:** * Little buddy! You aren't gonna BELIEVE this!! I'VE!!! Got a GIRLFRIEND!!! Asriel!! You've GOT to tell Asriel RIGHT NOW!! He's gonna be so proud of me!!! ... Huh? What's she look like? Ah, Little BUDDY. How do I put it... I... I... don't actually know!! I haven't met her in real life!! But from her online profile... God, Little Buddy. She must be STACKED.
-> Lie and say you want to hear more
-**Pizzapants:** * So far, she's the perfect girl, little buddy. She loves pizza, AND bikes. And to top it off... she sent me a picture. Of herself. Wearing a pizza bikini. Look!!! LOOK AT THIS!!! GOD DAMN!!!!
-*(It's several pixels that vaguely resemble a zoomed-in JPEG of a pepperoni pizza.)*
-**Pizzapants:** * Yes, I know what you're thinking, Little Buddy. Her camera. Is not. Of the highest caliber. But to a scholarly man of the world like myself, This is what love looks like, Little Buddy.
-
-<----->
+###**obj_Hometown_Police_Station**
 
 *(Kris and Susie approach the police station, where Alphys is talking to Undyne.)*
 
@@ -4784,70 +5052,611 @@ Back
 **Susie:** * Uh oh. Alphys. Hell if I'm going any further. Already close enough to getting banned from school. Don't wanna be banned from outside of school too. (... that's a thing, right?)
 
 *(Kris goes inside.)*
+*(If Kris talks to Napstablook before the jailbreak:)*
+**Napstablook:** * (oh no.... i accidentally ended up as a police officer...)
+**Napstablook:** * (oh no.... i can't quit because my cousins are relying on me...)
+**Napstablook:** * oh... hey...
+**Napstablook:** * don't do anything illegal... please...
+*(If talked to again:)*
+**Napstablook:** * oh... sorry... did i intimidate you too much...
+**Napstablook:** * oh....
+**Napstablook:** * it's ok to do a little crime sometimes.
+**Napstablook:** * like if you eat candy off the floor...
+**Napstablook:** * even after 5 seconds...
+**Napstablook:** * i won't arrest you.
+
 **Undyne:** * HEY!!! Uhh, punk! Anything to report!?
-> Dark World
-**Undyne:** * Huh? A super-dangerous alternate world in the Library? More are appearing? People might fall inside...? Hahahaha... listen, punk! You seriously think I'm gonna believe that? Haha... DARK WORLD?? Hahahaha... seriously!? Hahahaha!! NGAAAHhahahahahahah!!!
-*(Undyne laughs so hard she accidentally presses a button, opening the prison cells. The criminals run out.)*
-**Undyne:** * NGAAAHHH!!! NOT AGAIN!!! Looks like I gotta go recapture those criminals... Hey, by the way, I was just about to go see Alphys. She kinda had an accident earlier with her, uh, bike. Just wanted to make sure she was feeling better. So, uh, could you give this to her for me?
-*(You got a heart-shaped box of candies that says "Get Well Soon.")*
-*(It has "to your bike" hastily scrawled underneath the Get Well Soon.)*
-**Undyne:** * Look, "GET WELL SOON"'S ALL THE STORE HAD!! OPEN IT AND I'LL ARREST YOU!! LOOK!! I'LL EVEN PUT A NOTE ON IT!!! NOW STOP INTERRUPTING ME!! I GOTTA GO!!
-*(You got the previously described box of candy with a note on it.)*
+>**(Choose an option)**
+>
+> >**Dark World:**
+> >
+> >**Undyne:** * Huh? A super-dangerous alternate world in the Library? More are appearing? People might fall inside...? Hahahaha... listen, punk! You seriously think I'm gonna believe that? Haha... DARK WORLD?? Hahahaha... seriously!? Hahahaha!! NGAAAHhahahahahahah!!!
+> >*(Undyne laughs so hard she accidentally presses a button, opening the prison cells. The criminals run out.)*
+> >**Undyne:** * NGAAAHHH!!! NOT AGAIN!!! Looks like I gotta go recapture those criminals... Hey, by the way, I was just about to go see Alphys. She kinda had an accident earlier with her, uh, bike. Just wanted to make sure she was feeling better. So, uh, could you give this to her for me?
+> >*(You got a heart-shaped box of candies that says "Get Well Soon.")*
+> >*(It has "to your bike" hastily scrawled underneath the Get Well Soon.)*
+> >**Undyne:** * Look, "GET WELL SOON"'S ALL THE STORE HAD!! OPEN IT AND I'LL ARREST YOU!! LOOK!! I'LL EVEN PUT A NOTE ON IT!!! NOW STOP INTERRUPTING ME!! I GOTTA GO!!
+> >*(You got the previously described box of candy with a note on it.)*
+
+*(If Kris talks to Napstablook after the jailbreak:)*
+**Napstablook:** * oh..... jailbreak....
+**Napstablook:** * i'll sound the alarm....
+*(After the alarm triggers — flag 317 == 2:)*
+**Napstablook:** * i made the jailbreak alarm my mixtape...
+**Napstablook:** * it's a nice beat to study or relax to while you escape from prison
+
+<----->
+
+###**obj_Hometown_QCs_Diner**
+
+*(Kris and Susie visit QC's Diner.)*
+
+**[QC's Diner]**
+
+*(Catti is working as a waitress)*
+
+*(Talking to Catti behind the counter for the first time:)*
+**Catti:** * ...
+**Catti:** * Just... ignore them.
+**Catti:** * ... I know.
+**Catti:** * They're embarrassing.
+**Catti:** * ...
+**Catti:** * Why are they even here?
+>**(Choose an option)**
+>
+> >**Cause they care:**
+> >
+> >**Catti:** * ...
+> >**Catti:** * ... then they can care.
+> >**Catti:** * Somewhere else.
+> >**Catti:** * ...
+>
+> >**Your family is weird:**
+> >
+> >**Catti:** * I know.
+> >**Catti:** * ...
+> >**Catti:** * Wish they'd be... normal.
+> >**Catti:** * ... or at least.
+> >**Catti:** * More goth.
+
+*(If talked to Catti again:)*
+
+**Catti:** * ...
+**Catti:** * What?
+>**(Choose an option)**
+>
+> >**Noelle:**
+> >
+> >**Catti:** * Golden hair. Starry eyes.
+> >**Catti:** * She is the light.
+> >**Catti:** * Laughing in the night.
+> >**Catti:** * Taught her...
+> >**Catti:** * Protection spells.
+> >**Catti:** * Showed her... occult findings.
+> >**Catti:** * ...
+> >**Catti:** * But lately. She slips...
+> >**Catti:** * ... Into the darkness.
+> >**Catti:** * ...
+> >**Catti:** * Kris.
+> >**Catti:** * You walk among the dark.
+> >**Catti:** * Protect her.
+> >**Catti:** * ... From Susie.
+> >**Catti:** * ... I'm talking about Susie.
+>
+> >**Family:**
+> >
+> >**Catti:** * ...
+> >**Catti:** * Dad. Mom. Sister.
+> >**Catti:** * Ukelele. Football games. Soap operas.
+> >**Catti:** * Yelling. Standing on tables. Afraid of vacuums.
+> >**Catti:** * Stupid. Loud. Very loud.
+> >**Catti:** * Kris. ... you and I...
+> >**Catti:** * Studied occult. Together.
+> >**Catti:** * ... Incantation for silence.
+> >**Catti:** * ... Find it. Tell me.
+>
+> >**Jockington:**
+> >
+> >**Catti:** * Pure boy. Heart of gold.
+> >**Catti:** * Curiosity high.
+> >**Catti:** * Intelligence low.
+> >**Catti:** * ... fetches frisbees.
+> >**Catti:** * Dress him up.
+> >**Catti:** * Carry in a bag.
+> >**Catti:** * Precious boy.
+> >**Catti:** * ... don't know why.
+>
+> >**Nothing:**
+> >
+> >*(Conversation ends.)*
+
+*(Talking to QC behind the counter:)*
+*(If did not receive Hot Chocolate in Ch1 — flag 261 != 1:)*
+**QC:** * Catti's family is always asking when her next shift is...
+**QC:** * So they can come in and cheer her on.
+**QC:** * Never seen anything like it, but it's kind of nice, isn't it?
+*(If talked to again:)*
+**QC:** * How you doin', hon?
+**QC:** * ... what? Sorry, couldn't hear you over the noise.
+
+*(If received Hot Chocolate in Ch1 — flag 261 == 1:)*
+**QC:** * Hey hon, how did you like the hot chocolate?
+**QC:** * ... well, I'm gonna take it that means you enjoyed it.
+**QC:** * Take it easy, okay? I'm sure your brother will be back in no time.
+
+**Jockington:** * Catti's, My friend. And.
+**Jockington:** * I support my friends, through thick, and thin.
+**Jockington:** * Long, and short. Cold, and hot.
+**Jockington:** * Whatever shape, the world takes, I'll be there.
+*(If talked to again:)*
+**Jockington:** * Life is a big, ballgame,
+**Jockington:** * And when the man is on the field.
+**Jockington:** * He does a big dunk.
+**Jockington:** * Try, to be that dunk.
+
+**Catti's Dad:** * Our little Catti, she's doin' us proud.
+**Catti's Dad:** * Workin' hard. Supportin' us.
+**Catti's Dad:** * Servin' us pickles, terrifyin' us with their shape,
+**Catti's Dad:** * Tryin' to get us to leave.
+**Catti's Dad:** * Proud of her.
+*(If talked to again:)*
+**Catti's Dad:** * My favorite meal? Gotta be the catfood pancakes!
+**Catti's Dad:** * And the fish with bones that looks like it's from a cartoon.
+
+**Ficus Guy:** * To tell you the truth, I thought this was the post office...
+**Ficus Guy:** * But by the time I realized... I'd already sat down...
+**Ficus Guy:** * I'm not hungry, so I've just been telling the waitress I'm still deciding for...
+**Ficus Guy:** * ... a few hours now. How am I supposed to get out of this one!?
+
+**Bulking Monster:** * I don't know if you noticed, but I've been getting stronger.
+**Bulking Monster:** * You could say I'm bulking up for the winter.
+*(If talked to again:)*
+**Bulking Monster:** * Oh boy! I love BULKING.
+
+**Aaron:** * This guy next to me, he's really bulked up. I admire that.
+*(If talked to again:)*
+**Aaron:** * I don't know if you do that, bulking up for the winter...
+
+*(Catty is sitting outside playing her ukulele.)*
+
+*(First time talking to Catty:)*
+**Catty:** * OMG my little sis is SOOOOO CUTE in her outfit!!!
+**Catty:** * Krissy, like, listen to the song I made about her!!!
+**Catty:** * "Catti's the best! Catti's the best!
+**Catty:** * She curses me, every day. Glares 'cause I'm in her way
+**Catty:** * Catti's the best sister ever!!"
+**Catty:** * Hahaha!!! Anyway, what's up, Krissy!?
+
+*(If talked to again:)*
+**Catty:** * What's up, Kris?
+>**(Choose an option)**
+>
+> >**Talk More:**
+> >
+> >**Catty:** * OMG Krissy you're not going to believe this!!!
+> >**Catty:** * I was at the beach playing ukelele, right? And...
+> >**Catty:** * Like, that green alligator evil neighbor girl, like -
+> >**Catty:** * INVADED and started, like, playing MY song!!
+> >**Catty:** * With ME!! OMG!!!
+> >**Catty:** * Like, it was SOOOOOOO fun...!!
+> >**Catty:** * Haha... wait, isn't she like, my enemy?
+>
+> >**Don't talk more:**
+> >
+> >**Catty:** * Wow, Krissy! You're like, in a rush, huh??
+> >**Catty:** * OK!! Don't get stuck in a tree!! Mwah!! Mwah!!
+
+<----->
+
+###**obj_Hometown_Pezzaria**
+
+*(Kris and Susie approach the pizzeria.)*
+
+**[ICE-E'S P'ZZA]**
+
+*(First time talking to Pizzapants:)*
+**Pizzapants:** * Little buddy! You aren't gonna BELIEVE this!!
+**Pizzapants:** * I'VE!!! Got a GIRLFRIEND!!!
+**Pizzapants:** * Asriel!! You've GOT to tell Asriel RIGHT NOW!!
+**Pizzapants:** * He's gonna be so proud of me!!!
+**Pizzapants:** * ... Huh? What's she look like?
+**Pizzapants:** * Ah, Little BUDDY. How do I PUT it...
+**Pizzapants:** * I... don't actually know!! I haven't met her in real life!!
+**Pizzapants:** * But from the way she TEXTS?
+**Pizzapants:** * God, Little Buddy. She must be STACKED.
+
+*(If talked to again:)*
+**Pizzapants:** * Little buddy!! Here to hear about my, heh, GIRLFRIEND!?
+>**(Choose an option)**
+>
+> >**Lie and say you want to hear more:**
+> >
+> >**Pizzapants:** * So far, she's the perfect girl, little buddy.
+> >**Pizzapants:** * She loves pizza.
+> >**Pizzapants:** * AND bikinis!
+> >**Pizzapants:** * And to top it off... she sent me a picture.
+> >**Pizzapants:** * Of herself. Wearing a pizza bikini.
+> >**Pizzapants:** * Little buddy, perhaps it is uncouth, but...
+> >**Pizzapants:** * Look!!! LOOK AT THIS!!!! GOD DAMN!!!!
+> >*(It's several pixels that vaguely resemble a zoomed-in JPEG of a pepperoni pizza.)*
+> >**Pizzapants:** * Yes, I know what you're thinking, Little Buddy.
+> >**Pizzapants:** * Her camera. Is not. Of the highest caliber.
+> >**Pizzapants:** * But to a scholarly man of the world like myself,
+> >**Pizzapants:** * This is what love looks like, Little Buddy.
+>
+> >**Stop Conversation:**
+> >
+> >**Pizzapants:** * That's right!! We don't need to say any more!!
+> >**Pizzapants:** * Go ahead and tell Asriel right now!!!
+
+*(Kris checks the soda machine inside the pizzeria.)*
+
+*(It's a soda-dispensing machine.)*
+>**(Choose an option)**
+>
+> >**Inspect:**
+> >
+> >*(You took a look at the flavors.)*
+> >*(WATER)*
+> >*(ICE)*
+> >*(DOUBLE-ICE)*
+> >*(BREAD)*
+> >*(FLAMIN HOT CHEESE SODA)*
+> >*(GAMER BLOOD ENERGY DRINK)*
+> >*(Juice (Red Flavor))*
+>
+> >**Do not:**
+> >
+> >**Susie:** * Heh, good idea. People put their mouth on those y'know.
+> >**Susie:** * What? What!? They do, right!?
+
+**Nice Cream Guy:** * Wow, my co-worker seems so energetic lately!!
+**Nice Cream Guy:** * I don't know what's happened, but....
+**Nice Cream Guy:** * Seeing him happy makes me happy too!!
+**Nice Cream Guy:** * Oh!!! A customer!! Would you like a blue soft-serve!?
+
+**Ice Wolf:** * Double-Ice pizza... great!
+**Ice Wolf:** * Ice Wolf, big customer!
+**Ice Wolf:** * ... Ice Wolf, maybe only customer.
+*(If talked to again:)*
+**Ice Wolf:** * Ice Wolf, thinks ICE-E is cute.
+**Ice Wolf:** * Ice Wolf, big fan...
+
+<----->
+
+###**obj_Hometown_Sans_Store**
+
+*(Kris and Susie go to Sans's store.)*
+
+**[Sans's Store]**
+
+*(Upon entering the store, the camera pans right to the counter where Toriel is standing with Sans.)*
+
+**Sans:** * hey hey. forget something?
+**Toriel:** * Why, er, yes. I think I left my eggs on the counter.
+**Sans:** * guess your memory's not what it's "cracked" up to be.
+**Toriel:** * Hee hee hee...
+**Toriel:** * There is really egg on my face now, is there not?
+**Sans:** * eh. you're egg-scused.
+**Toriel:** * Now it sounds as if you are egging me on.
+**Sans:** * egg on or egg off, i eggspect a lot from you.
+**Toriel:** * Well, I am eggceptional. Hee hee...
+
+*(Toriel looks left and Sans turns right as Asgore hurriedly walks up to the counter.)*
+
+**Asgore:** * And don't forget me, your eggs-husband.
+
+*(A long, awkward pause follows. Sans turns up; Toriel turns to face Asgore.)*
+
+**Toriel:** * Err, hello, Asgore.
+**Asgore:** * Tori, I didn't expect to see you here, but, I...
+**Asgore:** * I have some extra flowers, and I was wondering if...
+**Toriel:** * Oh, I was just about to go, actually.
+**Asgore:** * Ah, haha, oh! Sure! Home is where the heart is! Haha!
+
+*(Toriel walks down toward the exit as Asgore steps aside to let her pass, then faces down.)*
+
+**Asgore:** * Umm, so, when Asriel comes home...
+*(Toriel stops and turns back.)*
+**Toriel:** * Yes, we should all discuss that together soon.
+**Asgore:** * Onkey donkey! Say hi to Kris for me!
+**Toriel:** * Of course. Have a nice day.
+
+*(Toriel leaves the store. Sans turns back to face Asgore as Asgore steps up to the counter.)*
+
+**Asgore:** * ...
+**Asgore:** * You know what I want, bone man.
+**Sans:** * ... yep.
+**Sans:** * free pickles.
+**Asgore:** * Why, thank you!
+**Asgore:** * ...
+**Asgore:** * Can I ask?
+**Asgore:** * What kind of flowers, do you think,
+**Asgore:** * Would make her remember how she felt before?
+**Sans:** * uhh...
+**Sans:** * maybe you should talk to your plants about that.
+**Asgore:** * Haha! Don't worry. They're the first ones I asked!
+**Asgore:** * They're such good listeners, you know. Flowers.
+**Sans:** * well, yeah. nothin' like a captive audience.
+**Asgore:** * Yes, haha. I even keep them in glass.
+**Sans:** * uh... like that movie.
+**Asgore:** * Yes. It's... It's very similar to that movie.
+**Sans:** * ... well, have a good one.
+**Asgore:** * Haha! I'm trying!
+
+*(Asgore walks out of the store. The camera pans back to Kris and Susie.)*
+
+**Susie:** * ...
+**Susie:** * Hey, Kris, uhh...
+**Susie:** * Uhhh... nevermind.
+
+*(Inside the store, Kris can talk to the other shoppers.)*
+
+**Milklooker:** * Yea i'm tha sicko that looks at all the milks to find the best expiration date
+**Milklooker:** * You got something about it?
+*(If talked to again after watching the cutscene — flag 308 != 0:)*
+**Milklooker:** * Can your family not come in here when I'm looking at milk
+*(If flag 308 == 0:)*
+**Milklooker:** * Don't talk to me unless you want to look at milk
+
+*(Standing by the freezer:)*
+**Tall Diamond NPC:** * Sometimes the hoofed girl comes here,
+**Tall Diamond NPC:** * Opens the freezer door...
+**Tall Diamond NPC:** * Then stands in front of it, lost in thought.
+**Tall Diamond NPC:** * Guess she really likes the cold. Or waffles.
+
+*(Kris walks up to the counter and talks to Sans.)*
+
+**Sans:** * hey, what's up?
+>**(Choose an option)**
+>
+> >**Occupation:**
+> >
+> >**Susie:** * Hey, you the boss around here?
+> >**Sans:** * me? i'm just the janitor.
+> >**Susie:** * Then where's the cashier?
+> >**Sans:** * cashier? we don't have one.
+> >**Susie:** * Then who do we buy stuff from!?
+> >**Sans:** * me.
+> >**Susie:** * Then that makes you the cashier.
+> >**Sans:** * nope: i'm the janitor.
+> >**Sans:** * i'm just filling in.
+> >**Susie:** * Are there any other employees?
+> >**Sans:** * nope.
+> >**Susie:** * Then why don't you hire someone else!?
+> >**Sans:** * woah, you think i can afford that on a janitor's salary?
+>
+> >**See brother:**
+> >
+> > >**First time (agreed in Ch1):**
+> > >
+> > >**Sans:** * by the way. about my brother...
+> > >**Sans:** * looks like you won't be able to meet him today.
+> > >**Sans:** * yeah, it's a bummer when things don't work out.
+> > >**Sans:** * sorry about that.
+> > >**Sans:** * i'm sure you'll meet him someday.
+> > >**Sans:** * maybe around when your brother comes home?
+> >
+> > >**First time (did not mention in Ch1):**
+> > >
+> > >**Sans:** * brother...?
+> > >**Sans:** * what are you talking about?
+> > >**Sans:** * ...
+> > >**Sans:** * ... i don't have a brother.
+> > >**Sans:** * haha, just messin' with ya. i totally do.
+> > >**Sans:** * ... though, to be honest...
+> > >**Sans:** * i never mentioned him to you, did i?
+> > >**Sans:** * ... not gonna lie. a little weird you asked.
+> > >**Sans:** * i'd never let my brother hang out with a stranger.
+> > >**Sans:** * especially not alone, or in my house.
+> > >**Sans:** * that's way too irresponsible.
+> > >**Sans:** * try to have some self-awareness, ok?
+> > >**Sans:** * meanwhile, i'll ask what his schedule is.
+> >
+> > >**Talked to again:**
+> > >
+> > >**Sans:** * sorry, kid. the brother thing's gonna have to wait.
+> > >**Sans:** * how long?
+> > >**Sans:** * maybe a day... maybe another 2 years.
+> > >**Sans:** * who's keeping track at this point?
+>
+> >**Buy things:**
+> >
+> >**Sans:** * hey. welcome to the convenience store.
+> >**Sans:** * you wanna buy something, put it in a basket and bring it here.
+> >**Sans:** * in case you didn't know what a store was.
+>
+> >**Nothing:**
+> >
+> >**Sans:** * take it easy.
+
+<----->
+
+###**obj_Hometown_Alphys_Bratty**
 
 *(Kris goes out and gives the candy to Alphys.)*
 **Alphys:** * H... huh? Kris? Do you have something for me?
-> Give chocolate
-**Alphys:** * H.. huh...? Kris...? What is that you're giving me...? A... a box of... heart shaped ch... chocolates? W-woah, Kris... I... ... What? It's from the... police? You mean sh.. SHE's giving me this... um... Un... Um... Get well soon? Gift? To my bike? A-and um, there's a note on this that says, "Open this and I'll arrest you, you little punk." Kris, I... I... Tell her I... uh, appreciate it?
 >**(Choose an option)**
 >
-> >**Complain**
+> >**Give chocolate:**
+> >
+> >**Alphys:** * H.. huh...? Kris...? What is that you're giving me...? A... a box of... heart shaped ch... chocolates? W-woah, Kris... I... ... What? It's from the... police? You mean sh.. SHE's giving me this... um... Un... Um... Get well soon? Gift? To my bike? A-and um, there's a note on this that says, "Open this and I'll arrest you, you little punk." Kris, I... I... Tell her I... uh, appreciate it?
+>**(Choose an option)**
+>
+> >**Complain:**
 > >
 > >**Alphys:** * C... complain? About what?
 >
-> >**Talk**
+> >**Talk:**
 > >
 > >**Alphys:** * K... Kris? D-did you need something...?
 >
-> >**About Police**
+> >**About Police:**
 > >
 > >**Alphys:** * Oh, U... Undyne? She's... she's great, isn't she? S-so strong, and... passionate... and... I... I'm glad she's looking out for me.
 >
-> >**About School**
+> >**About School:**
 > >
 > >**Alphys:** * Oh, school... Yeah, it's... it's tough. But I'm trying my best. For all of you.
 >
-> >**See ya**
+> >**See ya:**
 > >
 > >**Alphys:** * Oh, how's your project going with, err... Susie? What? Y-you went to the LIBRARY!? Together!? With Noelle and Berdly!? Th-that's amazing, Kris!! And, you're not hurt or anything...? This has nothing to do with me, but the Teen Zone... Seems to have some... g-good anime reviews, you know? Not sure if you and the gang, were, Ch-checking that out as you studied? Next time you go you might want to... Casually bring that up, among your fellow teens. I... I know your dad liked Mew Mew 2 at least!! A-again, nothing to do with me!! Eheheh!!
 
 <----->
 
-*(Kris and Susie approach the graveyard.)*
+*(Kris and Susie approach an alley where Bratty is sitting, plus Alphys's Alley — external dialogue msc 1037.)*
 
-**[Graveyard]**
+**[Bratty's Alley]**
 
-**Susie:** * ... So, uh, this is your idea of hanging out, Kris? Going to the graveyard? ... works for me I guess.
+*(First time talking to Bratty in the alley:)*
+**Bratty:** * (snicker, snicker)
+**Bratty:** * Like, Lil Krissy, you hear? That, uh, guy at the pizza place?
+**Bratty:** * God, what was his name? Pizzapants?
+**Bratty:** * Heard he got, like, a SUPER hot girlfriend.
+**Bratty:** * What was her name? Like, uh....
+**Bratty:** * Hahahah... haha... Pizza...rina? Hahahah.
+**Bratty:** * Anyway, what, did you like, wanna talk?
 
-*(They approach Gerson's grave. His son, Alvin, is standing there.)*
-**Alvin:** * Kris. Welcome. Did you seek something from me?
+*(If talked to again:)*
+**Bratty:** * Lil Krissy. Come to visit me in my alley?
+**Bratty:** * Hahaha. I'm a real alley-gator, aren't I~?
 >**(Choose an option)**
 >
->
-> >**Gerson**
+> >**Talk:**
 > >
-> >**Alvin:** * It's been a few years since my father passed on... Fans of his famous book series, Lord of the Hammer... We still received condolences from them until just recently. A brave warrior... Kris, it is a shame you were not able to have him as a teacher. And, difficult for Ms. Alphys, as his replacement. Let us pray that the Angel will smile upon her.
+> >**Bratty:** * Krissy, like, GUESS what?
+> >**Bratty:** * Today I like, went to the beach to play my uke, and...
+> >**Bratty:** * Like, guess who's ALREADY there?
+> >**Bratty:** * That COPYCAT, playing the same song I wanted to play.
+> >**Bratty:** * Oh my god. Cat on the beach. Grody.
+> >**Bratty:** * Did she, like, get lost looking for the litter box?
+> >**Bratty:** * So like, I try to like, play the same song, too...
+> >**Bratty:** * To, you know, assert my ukelele dominance.
+> >**Bratty:** * And we end up, ugh - get this -
+> >**Bratty:** * Playing the whole song. TOGETHER.
+> >**Bratty:** * Like, oh my god, who does this girl think she IS?
+> >**Bratty:** * She thinks she can just, like, HARMONIZE with me!?
+> >**Bratty:** * Ugh. I can't STAND her.
 >
-> >**Hammer**
+> >**Susie:**
 > >
-> >**Alvin:** * As per the ritual, a hammer is buried in the earth here. To symbolize his existence. To connect his spirit to the divine. Originally a smith by trade, he began writing history... And making his own. As a means to entertain his children. That such a story, created for such a simple purpose, Could blossom into such a large, wonderful, world-changing thing... That is the true miracle of creation, is it not? ... My father was blessed to have such a talent for writing.
+> >**Bratty:** * (OMG, it's, like, SO sweet you have a nasty dirty little friend.)
+> >**Bratty:** * (But like... this is MY polluted alleyway? So like...)
+> >**Bratty:** * (I think I might have to go to the mayor and get a traffic sign?)
+> >**Bratty:** * (That says like, no plus-ones. Because, like... okay?)
 >
-> >**Nothing**
+> >**Don't:**
 > >
-> >**Alvin:** * ...
-*(You heard Alvin mumbling to himself as you walked away.)*
-**Alvin:** * ... were you proud of me, father...? And... is it right for this hammer to...
-</Combined_Deltarune_Chapter_2_Hometown_Walk_(Normal-Route)>
-<Combined_Deltarune_Chapter_2_Sleepover_Susie_(ALL_Routes)>
+> >**Bratty:** * Oh, like, you, like, just like, like alleys?
+> >**Bratty:** * Oh my god. Like, me too. I LOVE alleys.
+> >**Bratty:** * Like, don't even THINK you can like them as much as me.
+
+<----->
+
+###**obj_Hometown_North_FlowerKing_Lake**
+
+*(North Town)*
+**Small Frog:** * Ribbit, ribbit.
+**Small Frog:** * (I sometimes hear beautiful singing from that house over there.)
+**Small Frog:** * (How eerie... could it be a ghost?)
+*(If talked to again:)*
+**Small Frog:** * Ribbit.
+**Small Frog:** * (That would make sense. A ghost lives there.)
+
+**Bunny NPC:** * My brother's too old to take for a walk anymore... hm...
+**Bunny NPC:** * I'm aimless... wish I had someone to whip me into shape.
+
+**Monster outside Flower King:** * I wanted to buy flowers, but the store's closed.
+**Monster outside Flower King:** * The door around back's unlocked, but I don't think I should go in...
+*(If talked to again:)*
+**Monster outside Flower King:** * I saw a bed through the back window... Wonder what the deal is.
+
+**[Flower King — Upstairs]**
+
+*(Kris enters through the back door of Flower King and checks the fridge and wedding photo upstairs.)*
+>**(Choose an option)**
+>
+> >**Check the Fridge:**
+> >
+> >*(If carrying an Egg from Ch2:)*
+> >*(All that's inside is a jar with a single pickle in it.)*
+> >*(...)*
+> >*(You put the Egg you were carrying inside, too...)*
+> >
+> >*(If two Eggs are already inside:)*
+> >*(There are two Eggs inside the fridge.)*
+> >
+> >*(If one Egg is already inside:)*
+> >*(All that's inside is a jar with a single pickle in it...)*
+> >*(... and, for some reason, a lone egg.)*
+> >*(You decide to pass.)*
+> >
+> >*(Default — no Eggs inside:)*
+> >*(All that's inside is a jar with a single pickle in it.)*
+> >*(You decide to pass.)*
+>
+> >**Don't Look:**
+> >
+> >*(You decide not to look.)*
+>
+> >**Wedding Photo:**
+> >
+> >*(A photo of your mother and father on their wedding day.)*
+> >*(She's holding a bouquet of seven flowers.)*
+> >*(A reindeer-looking monster stands nearby in a tuxedo.)*
+> >*(They all look happy.)*
+
+<----->
+
+**[Lake — Onion]**
+
+*(Kris stands by the lake shore alone or at the water's edge.)*
+
+*(Depending on Ch1 flags, Onion greets Kris as Crisper or Hyper-Potato-Mouse.)*
+**Onion:** * ... hey!!
+**Onion:** * Crisper!!
+**Onion:** * I missed you, y'hear!? Hahaha!! Missed you all day!!
+**Onion:** * Didja miss... me?
+>**(Choose an option)**
+>
+> >♥ **Yes:**
+> >
+> >**Onion:** * Oh!!! I was missed!!!
+> >**Onion:** * My existence!! Being acknowledged!!
+> >**Onion:** * Feels good, y'hear!!
+> >**Onion:** * ...
+> >**Onion:** * Y'hear... Y'hear closely for a second.
+> >**Onion:** * Y'hou're my friend. Right?
+> >**Onion:** * As my friend... Do you wanna... y'hear a secret?
+> >**Onion:** * ...
+> >**Onion:** * Sometimes... I hear a song at night.
+> >**Onion:** * Just a little piece of a song, y'hear.
+> >**Onion:** * It sounds like... it's coming from under the water. Deep.
+> >**Onion:** * ...
+> >**Onion:** * Do... Do you think....
+> >**Onion:** * Someone's auditioning for my band!?
+> >**Onion:** * Oh, I'm about to make another friend! I can feel it, y'hear!!
+> >**Onion:** * ...
+> >**Onion:** * Do you wanna y'hear another secret...?
+> >**Onion:** * ...
+> >**Onion:** * ... I think...
+> >**Onion:** * Maybe...
+> >**Onion:** * ...
+> >**Onion:** * ... I've heard that song before... coming from the sea.
+> >**Onion:** * The whole thing.
+> >**Onion:** * It's not a "new" song.
+> >**Onion:** * But... I can't remember... I can't... Can't remember, y'hear!
+> >**Onion:** * I'm going to investigate, y'hear!
+> >**Onion:** * Come back here tomorrow, y'hear!
+> >**Onion:** * Onion is on the case!
+> >**Onion:** * (That's my name, right?)
+> >**Onion:** * See you, Kiss!
+>
+> >**No:**
+> >
+> >*(Conversation ends silently.)*
+
 ###**obj_home_final**
 
 *(Kris and Susie approach Kris's house.)*
@@ -4864,145 +5673,316 @@ Back
 **Susie:** * Don't wanna walk home by yourself, huh?
 **Susie:** * Well, if you're gonna MAKE me, I guess...
 **Susie:** * Let's go.
-
+</Combined_Deltarune_Chapter_2_Hometown_Walk_(Normal-Route)>
+<Combined_Deltarune_Chapter_2_Sleepover_Susie_(ALL_Routes)>
 ###**obj_ch2_scene30b**
 
-*(Susie walks Kris home.)*
+*(Susie walks Kris home. Toriel steps out of the living room and greets them near the front door.)*
 
-**Toriel:**Feel free to come in.
-**Susie:**...
+**Toriel:** * Feel free to come in.
+**Susie:** * ...
 
-**Toriel:**Oh, excuse me. I am Kris's mother, Toriel...
-**Susie:**Y.. yes, Ma'am. I... remember.
-**Toriel:**Oh, you do? And you are... Susie, are you not?
-**Susie:**H... huh? You, um... remember my name, too...?
-**Toriel:**Of course. Ms. Alphys is a good friend of mine.
-**Toriel:**She often talks about you!
-**Susie:**... umm, glad to hear it.
-**Susie:**(Kris, the hell is Alphys saying about me!?)
+**Toriel:** * Oh, excuse me. I am Kris's mother, Toriel...
+**Susie:** * Y.. yes, Ma'am. I... remember.
+**Toriel:** * Oh, you do? And you are... Susie, are you not?
+**Susie:** * H... huh? You, um... remember my name, too...?
+**Toriel:** * Of course. Ms. Alphys is a good friend of mine.
 
-**Toriel:**Susie, why don't you wash your hands over there... Then we can make the pie together?
-**Susie:**Make it... together?
-**Susie:**Uhh... but I don't know how to...
-**Toriel:**Do not worry, I can teach you!
-**Susie:**... OK.
+*(Toriel laughs cheerfully.)*
 
-**Toriel:**Kris, Susie seems like a nice girl.
-**Toriel:**I am very happy you are friends with her, but...
-**Susie:**...
-**Toriel:**Kris, I... heard from Alphys, about her... behavior.
-**Toriel:**If by any chance, she, er, influences you, er... Leave the chalk alone, alright???
+**Toriel:** * She often talks about you!
+**Susie:** * ... umm, glad to hear it.
 
-**Susie:**Hands, uh... washed.
-**Toriel:**Wonderful! Now we can...
-**Toriel:**Oh, Kris! How about YOU show Susie how to bake it?
-**Susie:**Kris!? You know how to make pie!?
-**Susie:**The hell haven't you made ME any then, dumbass!!
-**Susie:**You pie-hoarding piece of -
-**Susie:**I mean, uhh... 'scuse me, Ma'am.
-**Toriel:**Susie, you can just call me Toriel outside of school.
-**Susie:**Oh okay sweet.
+*(Susie unslouches slightly, glancing awkwardly at Kris.)*
 
-**Toriel:**... huh? Kris? Oh, YOU need to wash your hands too?
-**Toriel:**Then, I suppose I shall teach Susie for now. Susie and I will start getting ready to make the pie!
-**Susie:**Uhhh, we will? Wait--!
+**Susie:** * (Kris, the hell is Alphys saying about me!?)
 
-**Susie:**(Kris! This is not the time to sneak some chocolates!)
-**Susie:**(Kris, get me some at least.)
-**Susie:**(The hell are you leaving me here with your mom!?)
-**Susie:**(Is this like a... what's it called? An introvert thing?)
+**Toriel:** * Susie, why don't you wash your hands over there...
+
+*(Susie freezes and shakes nervously as Toriel turns back to her.)*
+
+**Toriel:** * Then we can make the pie together?
+**Susie:** * Make it... together?
+**Susie:** * Uhh... but I don't know how to...
+**Toriel:** * Do not worry, I can teach you!
+**Susie:** * ... OK.
+
+*(Susie walks left toward the kitchen sink. Toriel turns to Kris.)*
+
+**Toriel:** * Kris, Susie seems like a nice girl.
+**Toriel:** * I am very happy you are friends with her, but...
+**Toriel:** * ...
+**Toriel:** * Kris, I... heard from Alphys, about her... behavior.
+**Toriel:** * If by any chance, she, er, influences you, er...
+
+*(Toriel laughs again.)*
+
+**Toriel:** * Leave the chalk alone, alright???
+
+*(Susie walks back from the kitchen sink.)*
+
+**Susie:** * Hands, uh... washed.
+**Toriel:** * Wonderful! Now we can...
+**Toriel:** * Oh, Kris! How about YOU show Susie how to bake it?
+**Susie:** * Kris!? You know how to make pie!?
+
+*(Susie turns to Kris and playfully punches them on the shoulder.)*
+
+**Susie:** * The hell haven't you made ME any then, dumbass!!
+**Susie:** * You pie-hoarding piece of -
+
+*(Toriel laughs. Susie freezes and shakes nervously in embarrassment.)*
+
+**Susie:** * I mean, uhh... 'scuse me, Ma'am.
+**Toriel:** * Susie, you can just call me Toriel outside of school.
+**Susie:** * Oh okay sweet.
+
+*(Kris steps down toward the hallway.)*
+
+**Toriel:** * ... huh? Kris? Oh, YOU need to wash your hands too?
+**Toriel:** * Then, I suppose I shall teach Susie for now.
+**Toriel:** * Susie and I will start getting ready to make the pie!
+**Susie:** * Uhhh, we will? Wait--!
+
+*(Toriel and Susie walk left into the kitchen. Kris is briefly able to walk around the hall before entering the bathroom.)*
+
+*(If Kris tries to walk up toward the kitchen counter:)*
+**Toriel:** * (Kris! This is not the time to sneak some chocolates!)
+**Susie:** * (Kris, get me some at least.)
+
+*(If Kris tries to walk right back into the living room:)*
+**Susie:** * (The hell are you leaving me here with your mom!?)
+**Susie:** * (Is this like a... what's it called? An introvert thing?)
 
 ###**obj_ch2_scene31**
 
-**Susie:**It started to run.
-**Susie:**It's making a lot of noise.
+*(Kris walks into the bathroom and checks the sink.)*
 
-**Toriel:**Well, let us get the flour.
+*(It's the bathroom sink.)*
+*(Will you run the tap?)*
+>**(Choose an option)**
+>
+> >♥ **Yes:**
+> >
+> >*(Kris turns on the tap. Water begins roaring out of the faucet.)*
+>
+> >**No:**
+> >
+> >*(Then the tap will be waiting until you choose to run it.)*
 
-**Susie:**So, that's... this bag? And you just...
-**Susie:**... oops.
+*(It started to run.)*
+*(It's making a lot of noise.)*
 
-**Toriel:**Hee hee hee! Susie, you have flour on your nose! Uh, I meant to do that. Thought you would stop to "smell the flour," eh?
-**Susie:**Hahaha, ughhh - ACHOO! C'mon!!!
-**Toriel:**Now, onto the next part...
+*(Kris shudders violently, then reaches into their chest and tears out their SOUL. Moving toward the under-sink cabinet, Kris opens the door, shoves the SOUL inside, and slams the cabinet shut.)*
 
-**Susie:**... so, where the he-- uh, HECK, is Kris?
-**Toriel:**Oh, Kris, er... does this sometimes.
-**Susie:**Well they should hurry. I'm getting sleepy.
-**Toriel:**Do you know what they call a sleeping Susie?
-**Susie:**Huh...? What?
-**Toriel:**They would call her... A "Snoozie!"
-**Susie:**Uhh... haha. Then...
-**Susie:**Then I guess you'd be, uh... "Snoriel?"
-**Toriel:**HAHAHA!! Hahaha!! Snoriel!!! Snoozy and Snoriel!!!
-**Susie:**Uhh, heheh, you... really liked that one, huh?
-**Toriel:**Wasn't it funny?
+*(Stumbling slowly across the bathroom floor without their SOUL, Kris reaches the window, raises the sash, and climbs outside into the night.)*
 
-**Susie:**Toriel???
+*(Meanwhile, muffled voices drift from the kitchen as Toriel and Susie bake the pie.)*
 
-**Toriel:**... Alright, where the HELL is Kris? The pie is nearly done...
+**Toriel:** * Well, let us get the flour.
+**Susie:** * So, that's... this bag? And you just...
+**Susie:** * ... oops.
+**Toriel:** * Hee hee hee! Susie, you have flour on your nose!
+**Susie:** * Uh, I meant to do that.
+**Toriel:** * Thought you would stop to "smell the flour," eh?
+**Susie:** * Hahaha, ughhh - ACHOO! C'mon!!!
+**Toriel:** * Now, onto the next part...
 
-**Toriel:**Oh, the sugar! Wait here a moment, I left it in the car!
+*(A quiet pause passes in the kitchen.)*
 
-**Susie:**OK!
+**Susie:** * ... so, where the he-- uh, HECK, is Kris?
+**Toriel:** * Oh, Kris, er... does this sometimes.
+**Susie:** * Well they should hurry. I'm getting sleepy.
+**Toriel:** * Do you know what they call a sleeping Susie?
+**Susie:** * Huh...? What?
+**Toriel:** * They would call her... A "Snoozie!"
+**Susie:** * Uhh... haha. Then...
+**Susie:** * Then I guess you'd be, uh... "Snoriel?"
+**Toriel:** * HAHAHA!! Hahaha!! Snoriel!!!
+**Toriel:** * Snoozy and Snoriel!!!
+**Susie:** * Uhh, heheh, you... really liked that one, huh?
+**Toriel:** * Wasn't it funny?
+
+*(Another long pause passes before Toriel suddenly drops the cheerful tone. Susie stares at her in shock: "Toriel???")*
+
+**Toriel:** * ... Alright, where the HELL is Kris?
+**Toriel:** * The pie is nearly done...
+**Toriel:** * Oh, the sugar! Wait here a moment, I left it in the car!
+**Susie:** * OK!
+
+*(Toriel heads outside toward the car. Moments later, Kris leaps back in through the bathroom window, landing hard on the floor. Stumbling back over to the running sink, Kris washes and dries their hands, turning the faucet off. Kris opens the cabinet under the sink, pulls their SOUL back out, and forces it into their chest.)*
 
 ###**obj_ch2_scene32**
 
-**Toriel:**Hey Kris, hurry up next time. We're already almost done...
-**Susie:**...
-**Susie:**So what's next?
-**Susie:**Oh, err, the pie...
+*(Kris exits the bathroom and walks over to the kitchen, where Susie is waiting alone.)*
 
-**Toriel:**We already worked quite hard, have we not? How about we finish it later?
-**Susie:**... Umm, OK!
-**Susie:**Then... uh... guess I'll walk home...?
-**Toriel:**Oh, no, no, there's no need to do that!
-**Toriel:**Oh, actually! Susie, would you like to stay over?
-**Susie:**Huh?! I mean, umm... if it's OK, then...
-**Toriel:**Here, look at this!
-**Toriel:**Our couch is used to being used as a bed!
-**Toriel:**It's not perfect, but we could all sleep out here!
-**Susie:**That... sounds good to me! Yeah!
-**Toriel:**Splendid! I will make sure everything is in order.
-**Toriel:**Just... call your parents, will you not?
-**Susie:**Yeah, of course! 
+**Susie:** * Hey Kris, hurry up next time.
+**Susie:** * We're already almost done...
 
-(Susie pretended the call)
+*(The front door shuts. Toriel walks in from outside looking deeply unsettled and unhappy.)*
 
-**Susie:**So what the hell, a sleepover?  Damn, I haven't had one of those in forever, heh...
-**Susie:**(Hey, Kris, it's not like someone has to tell you to sit, right!?)
-**Susie:**There, chill out for a sec! So now what?
-**Susie:**I got it! Maybe... between... the pillows... here? There! Knew I'd find the remote in there! You can always find good stuff wedged in the couch. Jeez, it's dusty. When'd you last use this thing?
-**Susie:**Heheheh! *Now lemme just... get comfortable, here, and... There!... Well, who cares! Let's just watch TV! So what are we gonna marathon tonight? Blood Crushers 3? Hell Busters? Invasion of the Cat Petters? Heh, maybe ICE-E The Movie's more your speed, huh, Kris? HAHAHAHA!!! HAHAHAHA!!! Hahahaha... haha... ha...
+**Toriel:** * ...
+**Susie:** * So what's next?
+**Toriel:** * Oh, err, the pie...
+**Toriel:** * We already worked quite hard, have we not?
+**Toriel:** * How about we finish it later?
+**Susie:** * ... Umm, OK!
+**Susie:** * Then... uh... guess I'll walk home...?
+**Toriel:** * Oh, no, no, there's no need to do that!
+**Toriel:** * Oh, actually!
+**Toriel:** * Susie, would you like to stay over?
+**Susie:** * Huh?!
+**Susie:** * I mean, umm... if it's OK, then...
+**Toriel:** * Here, look at this!
 
-<----->
+*(Toriel leads Kris and Susie over into the living room in front of the couch.)*
 
-*(Kris and Susie watch TV.)*
+**Toriel:** * Our couch is used to being used as a bed!
+**Toriel:** * It's not perfect, but we could all sleep out here!
+**Susie:** * That... sounds good to me! Yeah!
+**Toriel:** * Splendid! I will make sure everything is in order.
+**Toriel:** * Just... call your parents, will you not?
+**Susie:** * Yeah, of course!
 
-**Susie:**It's been a good day, huh, Kris? You, Ralsei, Lancer, everyone... It's... just cool hanging out together, right? ... that's why, y'know... Don't you think we should... Try to have them come to OUR world?
-**Susie:**Now THIS is something we can MARATHON! Are you READY Kris? For 12 hours of building-bashing, car-crunching action!? 'cause we are LOCKED IN. Got it? I better not see you move until your eyes are bloodshot!
+*(Toriel walks left into the kitchen. Susie walks over to the landline phone and pretends to make a call, then trots back toward the couch.)*
 
-**Susie:**Heheheh! *Now lemme just... get comfortable, here, and... There!
+**Susie:** * So what the hell, a sleepover?
+**Susie:** * Damn, I haven't had one of those in forever, heh...
+
+*(Susie leaps backward onto the couch with a heavy thud.)*
+
+**Susie:** * (Hey, Kris, it's not like someone has to tell you to sit, right!?)
+
+*(Kris walks over and sits down on the left side of the couch.)*
+
+**Susie:** * There, chill out for a sec!
+**Susie:** * So now what?
+**Susie:** * I got it!
+
+*(Susie reaches down and digs between the couch cushions.)*
+
+**Susie:** * Maybe... between... the pillows... here?
+**Susie:** * There! Knew I'd find the remote in there!
+**Susie:** * You can always find good stuff wedged in the couch.
+**Susie:** * Jeez, it's dusty. When'd you last use this thing?
+**Susie:** * ... Well, who cares! Let's just watch TV!
+
+*(Susie clicks the remote, turning on the TV to a cooking show.)*
+
+**Susie:** * So what are we gonna marathon tonight?
+**Susie:** * Blood Crushers 3? Hell Busters? Invasion of the Cat Petters?
+
+*(Susie flips the channel to the weather forecast and turns toward Kris, laughing.)*
+
+**Susie:** * Heh, maybe ICE-E The Movie's more your speed, huh, Kris?
+**Susie:** * HAHAHAHA!!! HAHAHAHA!!!
+**Susie:** * Hahahaha... haha... ha...
+**Susie:** * Heh.
+**Susie:** * It's been a good day, huh, Kris?
+**Susie:** * You, Ralsei, Lancer, everyone...
+**Susie:** * It's... just cool hanging out together, right?
+**Susie:** * ... that's why, y'know... Don't you think we should...
+**Susie:** * Try to have them come to OUR world?
+**Susie:** * C'mon, think about how much better it would be!
+**Susie:** * Ralsei could do our homework... Lancer could live under your bed...
+**Susie:** * We could all walk to school together...
+**Susie:** * It'd... be perfect, y'know?
+**Susie:** * I mean, we'd be unstoppable, is what I'm saying.
+>**(Choose an option)**
+>
+> >**Seems a little far fetched:**
+> >
+> >**Susie:** * What?! C'mon, it'd be easy!
+> >**Susie:** * Ralsei looks like your mom, right?
+> >**Susie:** * Just say he's a long lost cousin! It'd be easy!
+> >**Susie:** * Lancer can even make him a fake mustache!
+>
+> >**Yeah let's do it:**
+> >
+> >**Susie:** * Yeah, that's the attitude!
+> >**Susie:** * Ugh, what if Ralsei became a teacher's pet, though?
+> >**Susie:** * Or, not if. Just feels like a matter of time, honestly.
+> >**Susie:** * Well, whatever. As long as he brings ME an apple, too.
+> >**Susie:** * ...
+> >**Susie:** * What? Apple shampoo? No, I didn't drink any of that.
+
+**Susie:** * ... Well, whatever, let's just get back to watching.
+
+*(Susie changes the channel back to the cooking show and watches quietly for a while.)*
+
+**Susie:** * So the festival is coming up, right?
+**Susie:** * That thing where the town becomes... a carnival.
+**Susie:** * Stupid, right?
+
+**Susie:** * But say you had to, uh, take someone.
+**Susie:** * Noelle... or Ralsei?
+>**(Choose an option)**
+>
+> >**Noelle / Ralsei:**
+> >
+> >**Susie:** * What!? Why are you saying it so confused?
+> >**Susie:** * It's not like I meant anything weird.
+> >**Susie:** * You know what, forget it.
+>
+> >**You:**
+> >
+> >**Susie:** * H.. huh?
+> >**Susie:** * Way to dodge the question, dumbass!!
+> >**Susie:** * ... I mean, if I went, obviously you'd be there too.
+> >**Susie:** * That goes without saying, right?
+>
+> >**...:**
+> >
+> >**Susie:** * What!? I was just joking!!
+> >**Susie:** * You don't have to stare at me like a weirdo!
+
+**Susie:** * ... Look, let's just go back to watching TV!
+
+*(Susie flips the channel to a giant monster movie.)*
+
+**Susie:** * Now this is what I'm talking about!
+**Susie:** * A giant monster movie special!
+**Susie:** * (Always liked them better than the giant human movies.)
+**Susie:** * Now THIS is something we can MARATHON!
+**Susie:** * Are you READY Kris?
+**Susie:** * For 12 hours of building-bashing, car-crunching action!?
+**Susie:** * 'cause we are LOCKED IN. Got it?
+**Susie:** * I better not see you move until your eyes are bloodshot!
+**Susie:** * Heheheh!
+**Susie:** * Now lemme just... get comfortable, here, and...
+**Susie:** * There!
+
+*(Susie settles into the couch and starts snoring.)*
 
 *(... Susie fell asleep.)*
 
+*(Kris lies back and falls asleep on the couch as the living room dims.)*
+
 <----->
 
-*(Toriel calling a police mid-night.)*
+*(Later that night, Toriel speaks quietly on the kitchen phone, visibly distressed.)*
 
-**Toriel:**Officer...? Officer...?
-**Toriel:**Thank goodness, I finally got through...
+**Toriel:** * Officer...? Officer...?
+**Toriel:** * Thank goodness, I finally got through...
+**Toriel:** * I thought I saw someone prowling around outside...
+**Toriel:** * And when I checked our car--
+**Toriel:** * The tires... looked like they'd been <span class="R">slashed</span>.
+**Toriel:** * Officer, if you could please come over...
+**Toriel:** * You will? Soon? Thank you...
 
-**Toriel:**I thought I saw someone prowling around outside...
-**Toriel:**And when I checked our car--
-**Toriel:**The tires... looked like they'd been <span class="R">slashed</span>.
+*(Toriel walks over into the living room and looks down at Kris and Susie on the couch.)*
 
-**Toriel:**Officer, if you could please come over...
+**Toriel:** * ... they're already asleep...
 
-**Toriel:**You will? Soon? Thank you...
+*(Toriel returns to Chairiel to read, and eventually falls asleep in the chair as the room plunges into darkness.)*
 
-**Toriel:**... they're already asleep...
+<----->
 
-*(In the middle of the night, Kris gets up. Their body moves on its own. They walk to the center of the living room. With a single, decisive motion, they plunge their knife into the floor. A geyser of darkness erupts, consuming the room. The TV's screen flickers to life, displaying a wide, manic smile.)*
-</Combined_Deltarune_Chapter_2_Sleepover_Susie_(ALL_Routes)>
+*(In the middle of the night, Kris sits up on the couch, tears their SOUL out of their chest, and stuffs it deep between the couch cushions.)*
+
+*(Moving stiffly without their SOUL, Kris creeps over to the front door and leaves it unlocked/ajar. Next, they walk over to the television and switch it on to glowing static. Passing quietly behind the sleeping Susie, Kris steps to the center of the living room, draws a knife, and plunges it straight into the floor.)*
+
+*(A massive geyser of darkness and smoke erupts, flashing across the sleeping faces of Susie and Toriel.)*
+
+*(As the dark smoke fills the room, Kris stumbles back over to the couch, pulls their SOUL back out from between the cushions, shoves it into their chest, and lies back down. Through the thickening darkness, the television screen shifts from static into a wide, sinister smile.)*</Combined_Deltarune_Chapter_2_Sleepover_Susie_(ALL_Routes)>
 </Combined_Deltarune_Chapter_2_Storytext>

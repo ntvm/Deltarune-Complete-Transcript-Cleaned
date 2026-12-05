@@ -40,7 +40,8 @@ Toriel: "Well, hurry out of bed. It is time for school."
 [Scene: Obj Bathroom]
 *(It's a toilet.)*
 *(Flush)*
-[Player Choice: Yes]
+> [Choice L1: Yes]
+[Branches Converge]
 *(CYBER-SOUND)*
 *(It is not yet time to wash your hands.)*
 *(On the shower ledge, there's a small container of apple-scented shampoo...)*
@@ -136,12 +137,18 @@ Noelle: "Uh, Kris, you can come to- I mean!"
 Susie: "Uhhhhhhhhhh... I mean..."
 Susie: "We're like, uhhh..."
 Susie: "busy, with, uh."
-Susie: "(Kris! Help me out here! What do- we say!?)"
-[Player Choice: Crime]
-Susie: "Y'know, just... committin'... crimes."
-Susie: "Just gonna do some crimes and g- to.."
-Susie: "F-"
-Susie: "It suc-"
+Susie: "(Kris! Help me out here! What do we say!?)"
+> [Choice L1: (Choose an option)]
+>> [Choice L2: Hanging out alone in the closet]
+>> Susie: "Y'know, just... chillin' out alone in the closet."
+>> Susie: "Just two friends, chillin' out in the closet, like normal."
+>> Susie: "Touchin'... brooms and stuff."
+>> [Choice L2: ♥ Crime]
+>> Susie: "Y'know, just... committin'... crimes."
+>> Susie: "Just gonna do some crimes and go to... jail."
+>> Susie: "Forever."
+>> Susie: "It sucks."
+[Branches Converge]
 Noelle: "U-oh...? Umm, well... er... that s-sounds, um,"
 Noelle: "Have fun, you two! I'll, um, be at the Library!"
 Noelle: "(Kris, if you could bring her by later...)"
@@ -151,7 +158,7 @@ Susie: "Why would NOELLE?? Ask ME??"
 Susie: "To do HOMEWORK?"
 Susie: "Deathwish much? Does she WANNA get pulverized?"
 Susie: "..."
-Susie: "... wait a second. WAIT a s--on-"
+Susie: "... wait a second. WAIT a second-"
 Susie: "Kris, did you notice how nervous she was."
 Susie: "And like... blushing and stuff?"
 Susie: "Kris, you don't think... she... uh..."
@@ -235,7 +242,8 @@ Mama Miba: "Our special chefs spin baked goods at the TOP of their game!"
 Lancer: "Hoho! I am Chef Lancer!"
 Lancer: "Try my delicious hand-formed cookies!"
 Lancer: "They are free..."
-[Player Choice: Take Cookie]
+> [Choice L1: Take Cookie]
+[Branches Converge]
 Lancer: "I now pronounce you... cookie and wife."
 *(LancerCookie was added to your ITEMS.)*
 Smith: "Well, well. Welcome to TOP BAKERY."
@@ -268,17 +276,29 @@ Seam: "Me? I'll just be here offering the same old junk."
 Seam: "As you find stronger treasure, I'm sure you'll have little reason to return."
 Seam: "But if you have some time, I'll offer you a biscuit and a hint!"
 Block: "Bow bow."
-Block: "(I'm bjust a block.)"
+Block: "(I'm just a block.)"
+*(Kris talks to King inside his cage in Castle Town.)*
 King: "Ah... the Lightners."
 King: "... have you come to humiliate me...?"
-[Player Choice: Hell yeah!]
-Ralsei: "Mr. King, the Lightners returned everyone here safely."
-Ralsei: "If you're willing to reconsider, then..."
-King: "What? Live in a kingdom ruled by..."
-King: "The Lightners' little patsy...?"
-King: "Staying in this cell is far less humiliating."
-King: "Now, if you will excuse me..."
-King: "My giant hamster wheel is getting c--l."
+> [Choice L1: (Choose an option)]
+>> [Choice L2: Hell yeah!]
+>> Susie: "Hell yeah!"
+>> Susie: "EAT IT, old man!"
+>> Susie: "... hey, why the hell does HE get a giant water thing?"
+>> King: "... jealous, are you?"
+>> King: "Then gaze in envy, whelps!!"
+>> King: "As I SUCKLE from this giant hamster bottle!"
+>> King: "Ha ha ha! (Glub glub) Feel despair!!"
+>> Susie: "Uhhh, nevermind."
+>> [Choice L2: ♥ No...]
+>> Ralsei: "Mr. King, the Lightners returned everyone here safely."
+>> Ralsei: "If you're willing to reconsider, then..."
+>> King: "What? Live in a kingdom ruled by YOU?"
+>> King: "The Lightners' little patsy...?"
+>> King: "Staying in this cell is far less humiliating."
+>> King: "Now, if you will excuse me."
+>> King: "My giant hamster wheel is getting cold."
+[Branches Converge]
 King: "We have NOTHING to discuss."
 King: "..."
 King: "By the way..."
@@ -290,7 +310,7 @@ King: "... besides, even IF I threw him, he would just..."
 King: "Bounce."
 King: "My son..."
 King: "A bouncy little pumpkin."
-[Player Choice: Aww, cute! / WE'RE DONE TALKING TO YOU!]
+> [Choice L1: Aww, cute! / WE'RE DONE TALKING TO YOU!]
 
 [Scene: Obj Castle Rooms]
 Ralsei: "I... have a surprise for you two!"
@@ -442,14 +462,23 @@ Susie: "If there's a Dark Fountain here..."
 Susie: "You can just seal it..."
 Susie: "And it'll turn back into the computer lab, right?"
 Susie: "... So what's it gonna be, Kris?"
-[Player Choice: ♥ Let's go!]
-[Player Choice: We can use the computer at my house]
-Susie: "Yeah, let's just get this over with."
-Susie: "Our last adventure was great, right?"
-Susie: "I couldn't stop thinking about having another!"
-Susie: "I don't know what's in there, but..."
-Susie: "We can't live if we don't find out, right!?"
-Susie: "C'mon, Kris!"
+> [Choice L1: (Choose an option)]
+>> [Choice L2: ♥ Let's go! Let's go!]
+>> Susie: "Yeah, let's just drop the act!"
+>> Susie: "Our last adventure was great, right?!"
+>> Susie: "I couldn't stop thinking about having another!"
+>> Susie: "I don't know what's in there, but..."
+>> Susie: "We can't live if we don't find out, right!?"
+>> [Choice L2: We can use the computer at my house]
+>> Susie: "..."
+>> Susie: "Kris, you're right."
+>> Susie: "Like, you said a correct fact."
+>> Susie: "But you made a mistake."
+>> Susie: "The mistake of knowing me."
+>> Susie: "'Cause when I see a big pit,"
+>> Susie: "All I wanna do is jump in."
+>> Susie: "And as long as you're with me..."
+>> Susie: "I'm dragging you in too!"
 
 [Scene: Obj Cyberworld Intro]
 *(Kris and Susie fall into the Cyber World.)*
@@ -540,7 +569,8 @@ Susie: "Let's go!"
 *(You are filled with the power of a new adventure.)*
 Ralsei: "Oh, Kris! It's a free editable CYBERPEDIA! I'll add an entry...!"
 *(Ralsei wrote an article about LOSING RECRUITS. Read it?)*
-[Player Choice: Yes]
+> [Choice L1: Yes]
+[Branches Converge]
 Ralsei: "From now on, defeating enemies with violence will make them LOST."
 Ralsei: "LOST enemies cannot become citizens of our town."
 Ralsei: "But, the bonds you break may make you stronger..."
@@ -576,13 +606,15 @@ Nubert: "Forever."
 Sweet: "Yo, (snicker), it's hard work being Queen's minion, huh?"
 Cap'n: "Why don't you take a break and grab a bite at our..."
 K_K: "Ultra seedy CD Bagels, only $400 -"
-[Player Choice: Don't Buy]
+> [Choice L1: Don't Buy]
+[Branches Converge]
 Sweet: "Pleasure doin' business with ya! ... (snicker)"
 *(CD Bagel was added to your STORAGE.)*
 *(It's a lone doorframe.)*
 *(But for some reason, you can't see through it.)*
 
-[Scene: Obj Queencapture Noelle]
+[Scene: Obj Queencapture Noelle/Obj Ch2 Scene10]
+*(Kris, Susie, and Ralsei run into the Cyber Field plaza, where Queen is holding Noelle trapped inside a suspended capsule.)*
 Queen: "Noelle Honey Become My Willing Peon And I Will Free You"
 Queen: "All You Have To Do Is Hit Yes On The Peon Release Form"
 Noelle: "I... I'm scared..."
@@ -590,50 +622,66 @@ Queen: "Oh Have You Never Signed A Form Before"
 Noelle: "No!! It's everything else that's scary!!"
 Queen: "Please Abort Your Sadness Protocol"
 Queen: "I Told You Being A Peon Will Be Cool"
+*(Kris, Susie, and Ralsei rush forward to confront Queen.)*
 Susie: "Noelle!"
-Noelle: "S... Susie? Kris...!?"
-Susie: "Don't worry, we won't let your face get all... robotted up."
-Noelle: "That's... SOMETHING they're going to do!?"
+Noelle: "S... Susie!? Kris...!?"
+Susie: "Don't worry, we won't let your face get roboticized!"
+*(Noelle shakes in pure horror inside the capsule.)*
+Noelle: "THAT'S... SOMETHING THEY'RE GOING TO DO!?"
 Susie: "Whoops, thought, uh, you knew that."
+*(Queen turns toward them, looking mildy surprised.)*
 Queen: "Oh Dear That Was Supposed To Be A Surprise"
 Queen: "Oh Well"
-Susie: "W-wait-"
+*(Queen raises her arm with a snap. The capsule carrying Noelle flies straight up into the sky.)*
+Susie: "W-wait--!!"
+*(Susie tries to give chase, but Queen casually turns back to face the party.)*
 Queen: "It Is Quite Troubling"
 Queen: "A Peon Must Be "Willing" To Assist Me In World Domination"
 Queen: "If Only She Had Fellow Peons To Encourage Her"
+Susie: "... So?"
+*(Queen walks closer to the trio.)*
 Queen: "So Like"
 Queen: "You "Guys""
-Queen: "Doing Anything"
+Queen: "Hey"
+Queen: "Are You Like"
+Queen: "..."
+Queen: "Doing Anything Right Now"
 Ralsei: "We aren't going to help you!!"
 Queen: "Understood. Mind-Changing Protocol Necessitated"
-*(A large arcade machine appears, piloted by a mysterious figure.)*
+*(A Swatchling suddenly drops out of the sky in a cannonball dive, slamming into the ground and knocking the party back. Swatchling sets up a massive silver platter. A giant arcade cabinet drops onto the platter, expanding and growing to colossal size before powering on.)*
 Susie: "A giant arcade game!?"
-Queen: "I Shall Humiliate You At: A Simple Children's Dogfighting Game"
+Queen: "I Shall Humiliate You At: A Simple Children's Diversion"
 Queen: "With Your Self-Esteem Eradicated"
 Queen: "There Will Be No Choice But To Serve Me"
-Susie: "The hell!? I've never played this one before!"
+Susie: "The hell!? I've never played this one before...!"
 Ralsei: "But Kris is quite good at games, aren't they?"
 Susie: "Oh yeah. Kris, forgot you were a nerd. Show her!!"
-*(Kris is unable to reach the controls.)*
+*(Susie and Ralsei step back to let Kris take the controls. Electric forcefields snap on, sealing the arena.)*
+*(Kris steps up to the controls of the massive arcade machine.)*
 *(You tried to use the arcade machine.)*
-*(You weren't tall or strong enough to use it.)*
+*(You weren't tall or strong enough to use the controls...)*
+*(Kris is unable to reach the controls.)*
+*(Kris hangs their head in defeat.)*
 Queen: "Self-Esteem Eradication Complete"
 Queen: "Running Laughing Protocol"
 Queen: "Ha Ha Ha Ha Ha Ha Ha Ha Ha Ha"
-Ralsei: "Uh... umm... it's ok, Kris... err... I'm short, too..."
+Ralsei: "Uh... ummm... it's ok, Kris... err... I'm short, too..."
 Ralsei: "K... Kris...!! Wait, I have an idea!!"
 Ralsei: "Kris, if we can combine our powers, then..."
 Ralsei: "Look!! I'll show you what I've been practicing!!"
+*(A bright flash of light envelopes Ralsei as he transforms into a stool.)*
 Ralsei: "Magical Stool Forme R!!"
-Susie: "Now we're talking!! Arright Kris, leave it to me!"
+Susie: "Now we're talking!! Arright Kris, leave it to me!!"
 Susie: "Put your arms out!!"
+*(Kris strikes an impassive T-pose. Susie leaps from above, landing in a matching T-pose right behind Kris and grabbing onto their waist.)*
 Susie: "Power Beast Forme S!!"
 Susie: "Move your arms and I'll move 'em with ya!"
-Susie: "Let's go!"
+Susie: "Let's go!!"
+*(Susie and Kris leap onto the Ralsei-stool, completely flattening Ralsei into a puddle on the floor.)*
 Queen: "Incredible"
 Queen: "Your Transformation Is Combining All Your Weak Points"
 Queen: "Self-Esteem Crushing Efficiency 300% And Rising"
-Queen: "Commence Virtual Beatdown"
+Queen: "Commence Virtual Combat"
 *(The arcade battle begins.)*
 *ROUND 1*
 *FIGHT*
@@ -643,25 +691,37 @@ Queen: "Commence Virtual Beatdown"
 *HIT IT*
 *I said shut up!!*
 *K.O.*
-*(The arcade machine explodes.)*
-Susie: "Heh, thought you could beat us?"
-Queen: "Regal Laughter"
+*(After the virtual combat minigame, the giant arcade machine explodes violently, sending both sides stumbling backward.)*
+Susie: "Heh, thought you could beat US!?"
+*(Queen strikes an arrogant standing pose, laughing haughtily.)*
+Queen: "[Regal Laughter]"
 Queen: "Oh My That Was Actually Quite... Amusing"
 Queen: "You Lifeform(s) Have Exceeded My Expectations"
-Queen: "I Will Offer You A New, Exceedingly Benevolent Deal"
+Queen: "I Will Offer You A New, Exceedingly Benevolent Compromise"
 Queen: "Assimilate Into My Cyber-Army"
-Queen: "And There Is Only A Fifty Percent Chance I Will Reprogram Your Brains"
+Queen: "And There Is Only A Fifty Percent Chance I Will Reprogram Your Face"
 Queen: "Please Select Your Choice"
 Queen: "Perish In The Chill Of Absolute Destruction"
-Queen: "Flourish Under The Warm Bosom of My Hellish Reign"
-[Player Choice: Perish]
-Susie: "(... the hell did you say that so enthusiastically!?)"
-Ralsei: "Err, Queen... aren't there any other options?"
-Queen: "Yes... You Can Also: Mega-Perish"
-Susie: "Yeah, uh, no."
-Queen: "You Could Say It: Mega-Bytes"
-Susie: "Would you get out of here already!?"
-Queen: "Understood. Preference Settings Set To "Perish""
+Queen: "Or"
+Queen: "Flourish Under The Warm Bosom Of My Hellish Reign"
+> [Choice L1: (Choose an option)]
+>> [Choice L2: Bosom]
+>> *(Ralsei blushes furiously.)*
+>> Ralsei: "B... Bosom...?"
+>> Queen: "It Means Tity"
+>> Susie: "WE KNOW WHAT IT MEANS!!!"
+>> Susie: "We aren't helping you!!!"
+>> Queen: "Understood, Preference Settings Set To Perish"
+>> [Choice L2: ♥ Perish]
+>> Susie: "(... the hell did you say that so enthusiastically!?)"
+>> Ralsei: "Err, Queen... aren't there any other options?"
+>> Queen: "Yes... You Can Also: Mega-Perish"
+>> Susie: "Yeah, uh, no. Perishing... bites."
+>> Queen: "You Could Say It: Mega-Bytes"
+>> Susie: "Would you get out of here already!?!?"
+>> Queen: "Understood. Preference Settings Set To "Perish""
+[Branches Converge]
+*(Queen floats upward and flies off to the right.)*
 Susie: "C'mon, let's go after her!"
 
 [Scene: Obj Cyberfield Puzzles]
@@ -758,10 +818,12 @@ Shopkeeper 2: "So far all I found are these weird cats."
 Shopkeeper 1: "Want to buy a bagel? Only $80."
 Shopkeeper 2: "K_K, no! It's 400! 400!"
 Shopkeeper 1: "Want to buy 400 bagels? Only $80."
-[Player Choice: Buy 400 bagels]
+> [Choice L1: Buy 400 bagels]
+[Branches Converge]
 *(You were crushed under the weight of 400 bagels and defeated instantly...)*
-*(Game Over Screen) Not really. You just can't carry that many.)*
-[Player Choice: Buy 1 bagel]
+> *((Game Over Screen) Not really. You just can't carry that many.)*
+> [Choice L1: Buy 1 bagel]
+[Branches Converge]
 *(You paid $80 for a bagel.)*
 Shopkeeper 2: "Can I have one, too?"
 Shopkeeper 1: "You're selling them!"
@@ -773,25 +835,27 @@ Rebel_darkner: "But, I realized I don't really know how I would help them."
 [Scene: Obj Rebel Base Shop]
 *(The party enters the shop. The shopkeepers are Sweet, Cap'n, and K_K.)*
 *[Shop Menu]*
-[Player Choice: Yo!]
-[Player Choice: What's up?]
-[Player Choice: Hey!]
+> [Choice L1: Yo!]
+> [Choice L1: What's up?]
+> [Choice L1: Hey!]
+[Branches Converge]
 *[Buy Menu]*
-*CD Bagel** ($100) - Musical food with a crunch. Heals 80HP*
-*GlowWrist** ($200) - ARMOR. Made of green wires. [Kris +1 DF, Susie +1 DF, Ralsei +2 DF]*
-*MechaSaber** ($250) - WEAPON. Press hilt to extend. [Kris +4 ATK, Ralsei +0 ATK]*
-*AutoAxe** ($250) - WEAPON. Make sure to charge it. [Susie +4 ATK, Ralsei +0 ATK]*
+*CD Bagel ($100) - Musical food with a crunch. Heals 80HP*
+*GlowWrist ($200) - ARMOR. Made of green wires. [Kris +1 DF, Susie +1 DF, Ralsei +2 DF]*
+*MechaSaber ($250) - WEAPON. Press hilt to extend. [Kris +4 ATK, Ralsei +0 ATK]*
+*AutoAxe ($250) - WEAPON. Make sure to charge it. [Susie +4 ATK, Ralsei +0 ATK]*
 *Exit*
 *(Player buys 3 CD Bagels and 1 GlowWrist.)*
 Shopkeeper: "Thanks!"
 Shopkeeper: "Cool! It's in your STORAGE."
 Shopkeeper: "Thanks, guys!"
 *[Talk Menu]*
-[Player Choice: About yourselves]
-[Player Choice: Performance]
-[Player Choice: About Queen]
-[Player Choice: Junk Work]
-[Player Choice: Exit]
+> [Choice L1: About yourselves]
+> [Choice L1: Performance]
+> [Choice L1: About Queen]
+> [Choice L1: Junk Work]
+> [Choice L1: Exit]
+[Branches Converge]
 *[About yourselves]*
 Sweet: "I'm Sweet."
 Cap'n: "The ladies call me Cap'n!"
@@ -932,11 +996,11 @@ Berdly: "Fear not, my beloved Noelle!!"
 Berdly: "This valiant warrior of brave intelligence"
 Berdly: "Will be your knight in glow in the dark armor!"
 Susie: "Berdly!? You asked BERDLY to be on your team!?"
-Queen: "(I Did Not Ask Him I Did Not Ask Him I Did Not Ask"
+Queen: "(I Did Not Ask Him I Did Not Ask Him I Did Not Ask)"
 Berdly: "That's LORD Berdly to you simpletons!!"
 Berdly: "And soon... SUPER Lord Berdly!"
 Susie: "... the hell does that mean?"
-Queen: "(I Have No Damn Clue Just Go With It"
+Queen: "(I Have No Damn Clue Just Go With It)"
 Berdly: "You see, thanks to our WONDROUS Queen."
 Berdly: "WE... will soon RULE the WORLD!"
 Berdly: "And turn this Land of Fools... into a Smartopia."
@@ -955,7 +1019,8 @@ Berdly: "Now, Kris!"
 Berdly: "I must admit, I feel pity for you."
 Berdly: "Unlike Susie, I always saw some potential in you."
 Berdly: "Join our side, and I might let you scrub our royal toilet!"
-[Player Choice: Join / ♥ Do not join]
+> [Choice L1: Join / ♥ Do not join]
+[Branches Converge]
 Berdly: "Ah, Kris. I suppose I knew you would never amount to much."
 Berdly: "Well, if you're dead-set on proving your inferiority..."
 Berdly: "Allow me to assist you!!"
@@ -1041,7 +1106,8 @@ Susie: "Woah, that seems like pretty useful information."
 Ralsei: "There's a fork in the path... Kris, it seems like..."
 Ralsei: "It might be advantageous if we split up."
 Ralsei: "Who do you want to go with?"
-[Player Choice: Go with Ralsei / ♥ Go with Susie]
+> [Choice L1: Go with Ralsei / ♥ Go with Susie]
+[Branches Converge]
 Susie: "Hey, why does Kris get to choose all the time!?"
 Susie: "Ralsei, you're going with me!"
 Ralsei: "H-huh!? K-Kris, I...!!"
@@ -1142,11 +1208,12 @@ Queen: "Toodles"
 *(Queen struts off-screen to the right. Noelle steps cautiously out of the alcove and walks down to Kris, her portrait showing a gentle, bashful smile, glancing slightly aside.)*
 Noelle: "(Shyly smiling) Kris, I... um... if it's okay..."
 Noelle: "(Shyly smiling) ... G-got any room for another truce?"
-*Choose an option*
-[Player Choice: ♥ Of course]
-Noelle: "(Relieved, gentle smile) Thanks, Kris..."
-[Player Choice: No Triple Trucies]
-Noelle: "(Playfully laughing, eyes closed) Har har, very funny! (Warm, earnest smile) Well, I'd rather take my chances with you than her!"
+> [Choice L1: (Choose an option)]
+>> [Choice L2: ♥ Of course]
+>> Noelle: "(Relieved, gentle smile) Thanks, Kris..."
+>> [Choice L2: No Triple Trucies]
+>> Noelle: "(Playfully laughing, eyes closed) Har har, very funny! (Warm, earnest smile) Well, I'd rather take my chances with you than her!"
+[Branches Converge]
 *(Noelle joined the party!)*
 *(Kris touches the nearby Save Point.)*
 *(Noelle has joined your party.)*
@@ -1211,7 +1278,7 @@ Virovirokun: "Nice"
 *(You won! Got 0 EXP and 94 D$.)*
 
 [Scene: Obj Mouse Puzzle Normal]
-*(Kris and Noelle walk south into the first "annoying mouse room". Kris reads the INFO sign (`Mice will rotate 90 degrees when they collide with the block. Push blocks to get mice in the holes. Use the bell to reset.`) and steps on the blue release switch. A purple mouse pops out; Noelle's portrait snaps to sheer horror, hair bristling and eyes wide, before shifting into a strained, apologetic nervous smile.)*
+*(Kris and Noelle walk south into the first "annoying mouse room". Kris reads the INFO sign (Mice will rotate 90 degrees when they collide with the block. Push blocks to get mice in the holes. Use the bell to reset.) and steps on the blue release switch. A purple mouse pops out; Noelle's portrait snaps to sheer horror, hair bristling and eyes wide, before shifting into a strained, apologetic nervous smile.)*
 Noelle: "(Terrified) A M-m-m-m..."
 Noelle: "(Terrified) Mouse!?"
 Noelle: "(Nervous smile) S... sorry, Kris, could you... d-deal with them somehow?"
@@ -1240,8 +1307,9 @@ Noelle: "(Pleading) The... the peppermint cookies I shared with you!"
 Noelle: "(Desperate smile) I'll do your homework for you."
 *(Third attempt: Noelle looks genuinely hurt and wide-eyed.)*
 Noelle: "(Worried/hurt) Kris? Are... you really going to leave me...?"
-[Player Choice: ♥ Sorry, I'll do the puzzle]
-[Player Choice: Proceed]
+> [Choice L1: ♥ Sorry, I'll do the puzzle]
+> [Choice L1: Proceed]
+[Branches Converge]
 *(Noelle relaxes into a shy, relieved smile.)*
 Noelle: "(Relieved) Th-thanks, Kris..."
 *(Kris flips the directional arrow and routes the mouse cleanly into the "in" hole. The barrier opens; Noelle walks over smiling sheepishly.)*
@@ -1285,7 +1353,7 @@ Noelle: "(Baffled, sweatdropping) (Why would I want to eat a casserole made of w
 Noelle: "(Solemn, distressed) (And why can't I... Just... Refuse?)"
 Noelle: "(Vulnerable, downcast) (Sometimes I feel like...)"
 Noelle: "(Weak, wistful half-smile) (Kris and Dad are the only ones I can say no to...)"
-*(Kris opens the nearby chest and obtains `Pink Ribbon`, equipping it onto Noelle in place of RoyalPin.)*
+*(Kris opens the nearby chest and obtains Pink Ribbon, equipping it onto Noelle in place of RoyalPin.)*
 Noelle (Menu): "... feels familiar."
 *(Heading up onto the upper traffic avenue, Kris solves the multi-lane STOP switch crosswalk and speaks to two citizens on the right sidewalk.)*
 Wired NPC: "Can't even cross the street without getting my ass kicked."
@@ -1300,13 +1368,13 @@ Noelle: "(Excited grin) Gosh, that's amazing!"
 Noelle: "(Warm, open-eyed smile) Makes the one at the festival look like a toy, haha!"
 Noelle: "(Shy, wistful smile) I... I wonder if Susie would want to..."
 Noelle: "(Awkward laugh, sweatdropping) ... Gosh, who am I kidding?"
-*Choose an option*
-[Player Choice: ♥ I will ride with you]
-Noelle: "(Skeptical squint) Oh, so you can shake it when we reach the top? (Cringing memory, eyes squeezed shut) Just like at the festival when we were kids? (Playful, suspicious glare) I KNOW there's a catch with you, Kris! NO thanks!"
-[Player Choice: Susie would]
-Noelle: "(Shy, hopeful blush) R-really? Y-you really think so? (Cheerful, closed-eyes laugh) Faha, and coming from Susie Expert Kris! Thanks! (Blank silence) ... (Squinting, suspiciously baffled) (Hey, Kris, how'd YOU become the Susie Expert!?)"
-[Player Choice: Susie wouldn't]
-Noelle: "(Flustered, startled) Y-you're right! Even if I asked her, she'd... (Tense grimace) Probably just laugh at me. (Wide-eyed, blushing fluster) And, gosh, push me to the ground, and... (Starry-eyed, blushing daydream) L-laugh at me some more, and then... (Panicked, sweating) (... What were we talking about again?)"
+> [Choice L1: (Choose an option)]
+>> [Choice L2: ♥ I will ride with you]
+>> Noelle: "(Skeptical squint) Oh, so you can shake it when we reach the top? (Cringing memory, eyes squeezed shut) Just like at the festival when we were kids? (Playful, suspicious glare) I KNOW there's a catch with you, Kris! NO thanks!"
+>> [Choice L2: Susie would]
+>> Noelle: "(Shy, hopeful blush) R-really? Y-you really think so? (Cheerful, closed-eyes laugh) Faha, and coming from Susie Expert Kris! Thanks! (Blank silence) ... (Squinting, suspiciously baffled) (Hey, Kris, how'd YOU become the Susie Expert!?)"
+>> [Choice L2: Susie wouldn't]
+>> Noelle: "(Flustered, startled) Y-you're right! Even if I asked her, she'd... (Tense grimace) Probably just laugh at me. (Wide-eyed, blushing fluster) And, gosh, push me to the ground, and... (Starry-eyed, blushing daydream) L-laugh at me some more, and then... (Panicked, sweating) (... What were we talking about again?)"
 
 [Scene: Obj Shoe Shop]
 *(Stepping south into a side alley, Kris and Noelle encounter a Pink Addison running a shoe storefront.)*
@@ -1320,11 +1388,12 @@ Noelle: "(Gentle, closed-eyes smile) (Kris's been my neighbor forever...)"
 Noelle: "(Gentle smile) (We've been through so much, sometimes it feels like...)"
 Noelle: "(Calm, earnest) (We know each other better than anyone.)"
 Noelle: "(Uncertain confusion) (... yet, somehow, it's hard to say we're exactly friends...?)"
-*Choose an option*
-[Player Choice: ♥ We're friends]
-Noelle: "(Cheerful, closed-eyes smile) Yep! That's right! We're friends! (Shy, softly touched glance aside) (It's... surprisingly nice just hearing Kris say that...)"
-[Player Choice: We're something else]
-Noelle: "(Wide-eyed, horrified bewilderment) (Wh-what does that mean???) (Panicked, sweating grimace) (There's no good interpretation, that's for sure!)"
+> [Choice L1: (Choose an option)]
+>> [Choice L2: ♥ We're friends]
+>> Noelle: "(Cheerful, closed-eyes smile) Yep! That's right! We're friends! (Shy, softly touched glance aside) (It's... surprisingly nice just hearing Kris say that...)"
+>> [Choice L2: We're something else]
+>> Noelle: "(Wide-eyed, horrified bewilderment) (Wh-what does that mean???) (Panicked, sweating grimace) (There's no good interpretation, that's for sure!)"
+[Branches Converge]
 Addison (Pink): "Ah, you two don't look together!"
 Addison (Pink): "Can I interest you in some brand new Divorcing Shoes...?"
 
@@ -1335,8 +1404,9 @@ Noelle: "Kris, you keep standing on this one!"
 *(As Noelle walks toward the second switch, Kris steps off the first switch, snapping the barrier back up. Noelle spins around in wide-eyed panic, then adopts a half-lidded, sardonic squint.)*
 Noelle: "(Panicked) Kris!! Stay on the switch! Stay! Stay!"
 Noelle: "(Sardonic squint) ... gosh, do you need a dog treat or something?"
-[Player Choice: ♥ Yes]
-[Player Choice: Nooooo]
+> [Choice L1: ♥ Yes]
+> [Choice L1: Nooooo]
+[Branches Converge]
 *(Noelle freezes with huge, stunned, sweating eyes.)*
 Noelle: "(Stunned) (... why did they sound so genuine?)"
 *(Kris steps back on the switch; Noelle crosses and stands on the second switch.)*
@@ -1450,7 +1520,8 @@ Sweet: "Good thinkin', K_K! Gotta have a way to get around!"
 K_K: "Honk! Honk!"
 *(Kris steps up to the counter.)*
 Cap'n: "What'll it be, chief? I got CD Bagels, $80 a pop!"
-[Player Choice: Talk]
+> [Choice L1: Talk]
+[Branches Converge]
 Cap'n: "And who is that, ahem, madimoyzel?"
 Sweet: "Leave her alone, Cap!"
 Cap'n: "Nice radio antenna you got there..."
@@ -1475,7 +1546,8 @@ K_K: "It was big."
 *(Backtracking left up to the street shops, Kris visits the Blue Addison outside "Cyber Shoes II".)*
 Addison (Blue): "Welcome to Cyber Shoes"
 Addison (Blue): "Free samples!! Would you like one??"
-[Player Choice: Don't (1st & 2nd) -> Take (3rd)]
+> [Choice L1: Don't (1st & 2nd) -> Take (3rd)]
+[Branches Converge]
 Noelle: "(Sheepish smile) Umm, I don't really do... shoes."
 Noelle: "(Shy sidelong glance) (At least not unless they're custom-made...)"
 Addison (Blue): "You'll never get stronger without a daily dose of shoes!!"
@@ -1483,37 +1555,37 @@ Addison (Blue): "You'll never get stronger without a daily dose of shoes!!"
 *(You got a small shoe with a toothpick through it...)*
 *(Using Lancer in KEY ITEMS: Lancer pops out dancing at the bottom of the menu and crunches the shoe.)*
 Lancer: "Wow! Thanks for the free sample! I couldn't eat another bite!!"
-*(Walking right to the Pink Addison's "Tea shop", Kris buys `Kris Tea` and `Noelle Tea` for $100 each.)*
+*(Walking right to the Pink Addison's "Tea shop", Kris buys Kris Tea and Noelle Tea for $100 each.)*
 Addison (Pink): "This is the HOTTEST tea shop! HOT HOT!! 50% off!"
 Addison (Pink): "For $100, Choose your OWN flavor!!"
 *(Kris Tea and Noelle Tea were added to your STORAGE.)*
-*(Continuing down and left past a spinning Virovirokun to a red chest, Kris obtains `BounceBlade` and tests equipping Kris's weapons onto Noelle in the EQUIP menu:)*
+*(Continuing down and left past a spinning Virovirokun to a red chest, Kris obtains BounceBlade and tests equipping Kris's weapons onto Noelle in the EQUIP menu:)*
 BounceBlade: "S-stop thwacking me!"
 MechaSaber: "\*chk\* A-AHH! Scared myself..."
 Spookysword: "(It's kinda cool...)"
 Wood Blade: "(It has bite marks...)"
-*(Interacting with the nearby Save Point (`Dark World?`) to move teas into Pocket, Kris tests consumables on the party).)*
-*Noelle (Using Kris Tea on Kris, +10 HP):** * (... no reaction?)*
-*Noelle (Using Noelle Tea on Noelle, +10 HP):** * ... this is just water! You're pranking me, right?!*
-*Noelle (Using Kris Tea on Noelle, +70 HP):** * Tastes like cinnamon! (What is this aftertaste...?)*
-*Noelle (Using Noelle Tea on Kris, +70 HP):** * (Umm, do they like it or not...?)*
-*(Returning to the avenue past the Tasque area, Kris inspects and buys the $300 `Mannequin` from a Yellow Addison (`Buy! Buy! Buy! We're sold out! Buy!`).)*
-*Noelle (Attempting to equip Mannequin):** * (Why did they spend $300 on this!?)*
+*((Interacting with the nearby Save Point (Dark World?) to move teas into Pocket, Kris tests consumables on the party).)*
+Noelle (Using Kris Tea on Kris, +10 HP): "(... no reaction?)"
+Noelle (Using Noelle Tea on Noelle, +10 HP): "... this is just water! You're pranking me, right?!"
+Noelle (Using Kris Tea on Noelle, +70 HP): "Tastes like cinnamon! (What is this aftertaste...?)"
+Noelle (Using Noelle Tea on Kris, +70 HP): "(Umm, do they like it or not...?)"
+*(Returning to the avenue past the Tasque area, Kris inspects and buys the $300 Mannequin from a Yellow Addison (Buy! Buy! Buy! We're sold out! Buy!).)*
+Noelle (Attempting to equip Mannequin): "(Why did they spend $300 on this!?)"
 *(Kris equips the Mannequin onto Armor Slot II instead, changing Kris's overworld sprite into the blue dress.)*
 
 [Scene: Obj City Battles And Traffic]
 *(Along the avenue and traffic lanes, Kris and Noelle can encounter local enemies:)*
-Tasques: "Noelle:** * (Oh, it's a cat... I wonder if it likes being pet...) (Noelle pet Tasque! Tasque is purring.)"
+Tasques: "Noelle: * (Oh, it's a cat... I wonder if it likes being pet...) (Noelle pet Tasque! Tasque is purring.)"
 Werewires: "(You jiggled your body! / Noelle pulled on the plug! / Werewire is emitting a low purr.)"
 Virovirokuns: "(Noelle offered a cold compress!)"
 Ambyu-Lances: "(Noelle acted warmly towards Ambyu-Lance!)"
 *(Crossing the next multi-lane traffic puzzle with Annoying Dog warning signs, Kris walks down an isolated blue alley to the right—only for the Annoying Dog in a tiny red toy car to slam into Kris in rapid bursts of 24 damage, flattening them into a GAME OVER screen as the dog casually drives past.)*
 
 [Scene: Obj City Moss And Egg]
-*(Resuming in a dark alley beside a green dumpster and whistling green cloud, Kris inspects behind the dumpster: `(The room between... There is a room between.)` and checks the dumpster: `(It's a dumpster... seems like there's a pillow inside.)`)*
+*(Resuming in a dark alley beside a green dumpster and whistling green cloud, Kris inspects behind the dumpster: (The room between... There is a room between.) and checks the dumpster: (It's a dumpster... seems like there's a pillow inside.))*
 *(Walking to the left corner, Kris inspects a patch of green moss.)*
 *(You found the [Moss]!)*
-*(Your title was upgraded to [Moss Finder].)* *(Noelle's title upgrades to [Moss Neutral].)*
+*((Your title was upgraded to [Moss Finder].) (Noelle's title upgrades to [Moss Neutral].))*
 Noelle: "(Wide-eyed, sweating bewilderment) (Why do they look so pleased?)"
 *(Inspecting the moss a second time, Noelle forces a cheerful closed-eyes smile before cringing sheepishly.)*
 Noelle: "(Cheerful, closed-eyes smile) (I guess marimos and stuff are kind of cute...?)"
@@ -1526,10 +1598,10 @@ Stranger: "This here is my pride and joy..."
 *(Well, there is a man here. He might be happy to see you. What do you think? -> ♥ Yes)*
 *(You got the Egg.)*
 *(Well, there was not a man here.)*
-*(Stepping out and using `Egg` from KEY ITEMS: `(You used the Egg.)`, Kris walks back out onto the Cyber City road beside Noelle.)*
+*(Stepping out and using Egg from KEY ITEMS: (You used the Egg.), Kris walks back out onto the Cyber City road beside Noelle.)*
 
 [Scene: Obj City Mouse Puzzles]
-*(Weaving back and forth across the pedestrian crossings between the two busy highways of yellow cars, Kris and Noelle enter the second mouse puzzle chamber (`annoying mouse room 2`), featuring rotation tiles, "out" and "in" mouse pipes, an [INFO] terminal, and an electric barrier blocking a blue switch.)*
+*(Weaving back and forth across the pedestrian crossings between the two busy highways of yellow cars, Kris and Noelle enter the second mouse puzzle chamber (annoying mouse room 2), featuring rotation tiles, "out" and "in" mouse pipes, an [INFO] terminal, and an electric barrier blocking a blue switch.)*
 Noelle: "(Mildly concerned) Looks like another electric wall."
 *(Noelle walks to the "in" hole beside the terminal with curious surprise, then thoughtful skepticism.)*
 Noelle: "(Curious) Huh? This hole has a switch inside of it..."
@@ -1537,23 +1609,24 @@ Noelle: "(Thoughtful) Maybe we could try to put something inside...?"
 Noelle: "(Neutral) What do you think, Kris?"
 *(Sign on the wall lights up: "annoying mouse room 2".)*
 *[INFO BOX]*
-*It's a citizen's duty to properly rotate and release mice using the traffic signs.*
-[Z]: "Engage and Disengage."
-[Left] [Right]: "Rotate."
-[Down]: "Release."
+*(It's a citizen's duty to properly rotate and release mice using the traffic signs.)*
+*[Z]: Engage and Disengage.*
+*[Left] [Right]: Rotate.*
+*[Down]: Release.*
 *(When Kris releases mice from the "out" pipe, stray mice bounce into Noelle several times, startling her into the air.)*
 Noelle: "(Startled, sweating) I... I wish they wouldn't jump out like that!"
 Noelle: "(Dismayed, sweating) (How many more times am I gonna get hit by mice...?)"
 *(After taking a third stray hit, Noelle's portrait shifts to panicked disbelief and exasperated worry.)*
 Noelle: "(Panicked) Wh-why do those mice keep attacking me?!"
 Noelle: "(Worried) What do I look like, the girl from the Nutcracker?"
-*Choose an option*
-[Player Choice: ♥ Yes]
-Noelle: "(Shy, hopeful smile looking aside) Then, Kris... m-maybe you can take your sword... (Bright, closed-eyes blushing smile) And be the hero that protects me from the mice? (Smile fading into blank waiting) (...) (Uncomfortable, sweatdropping squint as Kris stands silent) (Don't just stand there in silence...)"
-[Player Choice: They like you]
-Noelle: "(Flustered stammer) H-huh? No way! If that's the case... Get them to just give me a lunchbox instead!"
-[Player Choice: Unknown]
-Noelle: "(Dry, knowing squint) (Only Kris would say "unknown", not "I don't know.") (... then keep standing there like that.) (...) (Are they waiting for me to stop mumbling?)"
+> [Choice L1: (Choose an option)]
+>> [Choice L2: ♥ Yes]
+>> Noelle: "(Shy, hopeful smile looking aside) Then, Kris... m-maybe you can take your sword... (Bright, closed-eyes blushing smile) And be the hero that protects me from the mice? (Smile fading into blank waiting) (...) (Uncomfortable, sweatdropping squint as Kris stands silent) (Don't just stand there in silence...)"
+>> [Choice L2: They like you]
+>> Noelle: "(Flustered stammer) H-huh? No way! If that's the case... Get them to just give me a lunchbox instead!"
+>> [Choice L2: Unknown]
+>> Noelle: "(Dry, knowing squint) (Only Kris would say "unknown", not "I don't know.") (... then keep standing there like that.) (...) (Are they waiting for me to stop mumbling?)"
+[Branches Converge]
 *(Kris routes a mouse cleanly into the "in" hole. Noelle walks onto the grid with a beaming smile, only to freeze in blank confusion and puzzled worry.)*
 Noelle: "(Beaming) Kris! You did it! We should be able to..."
 Noelle: "(Blank confusion) ... huh?"
@@ -1570,8 +1643,9 @@ Noelle: "(Cheerful smile) Let's go, Kris."
 *(In the next hallway, Kris approaches a wedge of yellow cheese beneath a warning sign. Noelle watches with an anxious, pleading smile.)*
 Noelle: "(Anxious, pleading) Kris..."
 Noelle: "You aren't going to touch that cheese, are you?"
-[Player Choice: ♥ I am going to touch the cheese]
-[Player Choice: I do not touch the cheese]
+> [Choice L1: ♥ I am going to touch the cheese]
+> [Choice L1: I do not touch the cheese]
+[Branches Converge]
 *(If [I do not touch the cheese] is chosen, Noelle repeats her warning until Kris chooses to touch it.)*
 *(You rubbed the cheese down like a beloved pet.)*
 *(Suddenly...!)*
@@ -1590,10 +1664,10 @@ Maus: "(I can't help it, I'm a scary guy.)"
 Noelle: "(Exhausted disgust) I... I never want to see cheese ever again..."
 *(Walking east into a massive hall whose floor is completely covered in dozens of cheese wedges, Noelle freezes with bulging eyes and screams.)*
 Noelle: "(Horrified shout) KRIS!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
-*(Kris weaves across the sea of cheese, opens a hidden chest in the top-left alcove (`CD Bagel` added to ITEMs), and engages a patrolling pair of Maice.)*
+*(Kris weaves across the sea of cheese, opens a hidden chest in the top-left alcove (CD Bagel added to ITEMs), and engages a patrolling pair of Maice.)*
 *[Battle Text]*
 *Maice blocked the way!*
-*(After an initial missed TrapAll, Kris traps and spares the first Maus (RECRUIT 2/3), then focuses on trapping and having Noelle repeatedly Spare the second Maus—using [Heal Prayer] (+55 HP) and `ClubsSandwhich` along the way.)*
+*(After an initial missed TrapAll, Kris traps and spares the first Maus (RECRUIT 2/3), then focuses on trapping and having Noelle repeatedly Spare the second Maus—using [Heal Prayer] (+55 HP) and ClubsSandwhich along the way.)*
 *Noelle spared Maus! But its name wasn't YELLOW...*
 Maus: "(Catch me, catch me!) (Hee hee hee...)"
 *Maus is thinking about overly elaborate machines.*
@@ -1608,7 +1682,7 @@ Maus: "(Catch me, catch me!) (Hee hee hee...)"
 [Scene: Obj Berdly Puzzle Encounter]
 *(Kris and Noelle enter a large puzzle chamber featuring an upper catwalk, a red wall lever, two grid towers beneath a digital red signboard reading "??????????", and a dark pit below. Kris stops at the broken bridge edge; Noelle looks forward worriedly.)*
 Noelle: "(Worried) It's a dead end...?"
-*(Walking left and down the stairs past the lever, Noelle steps onto the first tile of the left grid (`I?????????`) and looks up at the board in confusion.)*
+*(Walking left and down the stairs past the lever, Noelle steps onto the first tile of the left grid (I?????????) and looks up at the board in confusion.)*
 Noelle: "(Confused) Hmm... the switch didn't seem to work?"
 *(Suddenly, the platform shakes violently and begins dropping downward. Noelle's portrait twists into wide-eyed, screaming terror.)*
 Noelle: "(Screaming panic) Kris!! The platform's falling!! H-help me!!"
@@ -1619,14 +1693,14 @@ Noelle: "(Squinting scowl) Otherwise YOU'D be facedown in a mousepile!"
 Noelle: "(Frowning silence) ..."
 Noelle: "(Shy, apologetic) S... sorry, I didn't mean to get so mad."
 Noelle: "(Calm smile) Sure... okay, we can try again."
-*(Resetting the puzzle, Kris launches two mice through the "in" pipe; they erupt beneath Noelle, tossing her safely onto the right tower grid (`IL????????`). Noelle lands wide-eyed in panic, blinks in stunned surprise, then shifts into a sheepish, flustered smile.)*
+*(Resetting the puzzle, Kris launches two mice through the "in" pipe; they erupt beneath Noelle, tossing her safely onto the right tower grid (IL????????). Noelle lands wide-eyed in panic, blinks in stunned surprise, then shifts into a sheepish, flustered smile.)*
 Noelle: "(Panicked) Kris!! What are you doing!! You made me --"
 Noelle: "(Stunned blink) H... huh?"
 Noelle: "(Sheepish, flustered smile) S-sorry, Kris, you just saved me, didn't you...?"
 *(Immediately, the second platform begins shaking and dropping beneath her feet.)*
 Noelle: "(Panicked) Th... this one's falling, too!"
 Noelle: "(Desperate, pleading) Kris, whatever you just did, keep doing it!!"
-*(Berdly glides onto the upper-left catwalk above Kris, smirking smugly as Kris adjusts the rotation tiles and launches mice to bounce Noelle rapidly between the tiles—spelling `ILO???????`, `ILOV??????`, `ILOVE?????`, `ILOVEM????`, `ILOVEMO???`, `ILOVEMOU??`, and `ILOVEMOUS?`—while Noelle repeatedly reacts via tiny corner mini-portraits.)*
+*(Berdly glides onto the upper-left catwalk above Kris, smirking smugly as Kris adjusts the rotation tiles and launches mice to bounce Noelle rapidly between the tiles—spelling ILO???????, ILOV??????, ILOVE?????, ILOVEM????, ILOVEMO???, ILOVEMOU??, and ILOVEMOUS?—while Noelle repeatedly reacts via tiny corner mini-portraits.)*
 Berdly: "Ahh, Kris. Stuck on this puzzle, I see?"
 Berdly: "I thought I heard Noelle calling for help, but..."
 Berdly: "I get what that sound was now. Kris."
@@ -1635,7 +1709,7 @@ Berdly: "Poor, sweet, Noelle. Where could she be now."
 Berdly: "Stuck on a puzzle just like this one, no doubt."
 Berdly: "If only I was there to do it for her."
 Berdly: "She's but a powerless doe without my help..."
-*Noelle (mini-portrait, indignant):** (Powerless!?)*
+Noelle (mini-portrait, indignant): "(Powerless!?)"
 Berdly: "Though being alone might be better than being with you!"
 Berdly: "Kris, you would only get in the way!"
 Berdly: "After all, you can't understand Noelle like I can."
@@ -1644,21 +1718,21 @@ Berdly: "I am a maestro of emotional intelligence."
 Berdly: "I can read her feelings like a strategy guide."
 Berdly: "Which, I have NEVER needed by the way!"
 Berdly: "You may see her as the simpleton girl next door."
-*Noelle (mini-portrait, exasperated):** SIMPLETON?*
+Noelle (mini-portrait, exasperated): "SIMPLETON?"
 Berdly: "But the reality. Is that she is."
 Berdly: "A lovestruck girl with her heart on her sleeve."
-*Noelle (mini-portrait, startled):** ... H-huh? Berdly?*
+Noelle (mini-portrait, startled): "... H-huh? Berdly?"
 Berdly: "And... Kris... The target of her affection..."
 Berdly: "May be surprising to you."
-*Noelle (mini-portrait, wide-eyed panic):** BERDLY??? BERDLY KNOWS???*
+Noelle (mini-portrait, wide-eyed panic): "BERDLY??? BERDLY KNOWS???"
 Berdly: "It's... Truly sad. Such love... May never fruit."
-*Noelle (mini-portrait, stunned silence):** ...*
+Noelle (mini-portrait, stunned silence): "..."
 Berdly: "But still, I have to support her, Kris."
 Berdly: "She's my friend."
-*Noelle (mini-portrait, touched):** Berdly...*
+Noelle (mini-portrait, touched): "Berdly..."
 Berdly: "Also, my only worthy opponent at racing games."
-*Noelle (mini-portrait, furious shock):** WHY THAT!?*
-*(On the final bounce, Noelle lands on the last tile. The digital signboard turns bright green, displaying **`ILOVEMOUSE`**! All barriers drop, and Noelle steps calmly onto the floor below.)*
+Noelle (mini-portrait, furious shock): "WHY THAT!?"
+*(On the final bounce, Noelle lands on the last tile. The digital signboard turns bright green, displaying ILOVEMOUSE! All barriers drop, and Noelle steps calmly onto the floor below.)*
 *(Berdly freezes on the upper catwalk in stunned disbelief, pushes up his glasses in flustered denial, and runs off to the right.)*
 Berdly: "What."
 Berdly: "How did you..."
@@ -1677,7 +1751,7 @@ Noelle: "(Smiling) Anyways, let's keep going."
 *(Noelle is now immune to mice.)*
 
 [Scene: Obj City Trash And Poppup]
-*(Climbing the stairs past a Save Point into the next dark blue street, Kris searches three glowing blue trash cans along the walkway and lower alcove, finding `$20`, `$80`, and a `CD Bagel`.)*
+*(Climbing the stairs past a Save Point into the next dark blue street, Kris searches three glowing blue trash cans along the walkway and lower alcove, finding $20, $80, and a CD Bagel.)*
 *(Walking east past a dolphin billboard, Kris and Noelle are ambushed by a Poppup and a Maus.)*
 *[Battle Text]*
 *(Kris clicks Poppup with [ACT] -> [Click], spawning a second Poppup; Noelle acts alongside Kris.)*
@@ -1856,28 +1930,31 @@ Spamton: "HAEAHAEAHAEAH!!"
 *HEY HEY HEY! I'VE NEVER SEEN A [[HeartShapedObject]] LIKE THAT BEFORE!!*
 *MY EYES ARE [[Burning]] LIKE [[DVDs of ANY movie at Half-price!]]*
 *I HAVE A VERY SPECIL [Deal] FOR YOU KID!*
-*Choose an option*
-[Player Choice: TELL ME MORE]
-Spamton: "THAT'S THE ATTITUDE YOU LITTLE [[Slime]]!"
+> [Choice L1: (Choose an option)]
+>> [Choice L2: TELL ME MORE]
+>> Spamton: "THAT'S THE ATTITUDE YOU LITTLE [[Slime]]!"
+[Branches Converge]
 *DEALS LIKE THIS ONLY COME ONCE IN YOUR [[Ant-sized]] [[Rapidly-shrinking]] LIFE!!*
 *MEET LOCAL SINGLES STRAIGHT FROM [My] [[Hyperlink Blocked]].*
 *THERE'S NOTHING WRONG WITH HAVING A NICE [Splurge] EVERY ONCE IN A WHILE.*
 *BELIEVE IT OR [[Not]]!! I USED TO BE A BIG SHOT. THE BIGGEST!!! BUT NOW...*
 *I NEED A LITTLE [[Genorisity]]*
-*Choose an option*
-[Player Choice: GIVE MONEY]
-Spamton: "YUM YUM. DELICIOUS KROMER."
+> [Choice L1: (Choose an option)]
+>> [Choice L2: GIVE MONEY]
+>> Spamton: "YUM YUM. DELICIOUS KROMER."
+[Branches Converge]
 *DID YOU HAVE ANYMORE?*
-*You felt your KROMER being absorbed...*
-*Wrong choice...?*
+*(You felt your KROMER being absorbed...)*
+*(Wrong choice...?)*
 *THERE'S NOTHING WRONG WITH HAVING A NICE [Splurge] EVERY ONCE IN A WHILE.*
 *DON'T WORRY KID I WILL GIVE YOU [Deal Insurance]*
 *ONLY FOR THE LOW, LOW PRICE OF 1000 KROMER.*
 *AN AWESOME PRICE. AN ABSOLUTELY [[Terrifying]] PRICE*
 *PRICES SO LOW. EVERYONE I KNOW IS [[Dead]]!!!*
-*Choose an option*
-[Player Choice: DON'T BUY]
-Spamton: "WHAT!? YOU DON'T HAVE ENOUGH [Wacky Stacks]!?"
+> [Choice L1: (Choose an option)]
+>> [Choice L2: DON'T BUY]
+>> Spamton: "WHAT!? YOU DON'T HAVE ENOUGH [Wacky Stacks]!?"
+[Branches Converge]
 *Kid. you're [Killing] me! HAHAHA!!! HAHAHA!!!*
 *PLEASE STOP [Killing] ME I WILL GIVE Y OU ANOTHER DEAL.*
 *I WAS ONLY EVER IN IT FOR THE [Freedom].*
@@ -1887,17 +1964,19 @@ Spamton: "WHAT!? YOU DON'T HAVE ENOUGH [Wacky Stacks]!?"
 *SO... SOUNDS GOOD. DOESN'T IT? KID!?*
 *DON'T YOU WANT TO BE JUST LIKE YOUR OLD PAL SPAMTON?????*
 *TAKE THE DEAL*
-*Choose an option*
-[Player Choice: TAKE DEAL]
-Spamton: "DEAL OR NO DEAL. THAT'S THE TV SHOW."
+> [Choice L1: (Choose an option)]
+>> [Choice L2: TAKE DEAL]
+>> Spamton: "DEAL OR NO DEAL. THAT'S THE TV SHOW."
+[Branches Converge]
 *WHERE THE PEOPLE WHO DON'T TAKE THE DEAL*
 *GET FILLED WITH BULLETS FIRED FROM THE HOST'S MOUTH!!!*
 *DON'T WORRY KIDS I'M AN [HonestMan]*
 *I JUST NEED YOUR [Account Details] AND THE [Number on theB4ck]!*
 *THEN YOU CAN ENJOY 1000 Fr3e KROmer*
-*Choose an option*
-[Player Choice: REFUSE]
-Spamton: "WHAT!? YOU DON'T NEED IT!?!?"
+> [Choice L1: (Choose an option)]
+>> [Choice L2: REFUSE]
+>> Spamton: "WHAT!? YOU DON'T NEED IT!?!?"
+[Branches Converge]
 *THAT'S A REAL BIGSHOT MOVE KID!!! YOU'RE LIKE ME...*
 *[Desperate]*
 *BUT WE KNOW WHAT WE WANT, DON'T WE!?*
@@ -1905,9 +1984,10 @@ Spamton: "WHAT!? YOU DON'T NEED IT!?!?"
 *[Hyperlink Blocked].*
 *WILL Y OU TAKE THE FINAL DEAL!?*
 *REMEMBER... THIS IS UP TO YOU! I WON'T FORCE YOU.*
-*Choose an option*
-[Player Choice: YES DEAL]
-Spamton: "THEN A DEAL 'S A DEAL!!!"
+> [Choice L1: (Choose an option)]
+>> [Choice L2: YES DEAL]
+>> Spamton: "THEN A DEAL 'S A DEAL!!!"
+[Branches Converge]
 *PLEASURE DOING BUSINESS WITH YOU KID!!!*
 *You Won!*
 *Got 0 EXP and -36 D$.*
@@ -1978,7 +2058,7 @@ Noelle: "(Uneasy) It's so wild... It kind of makes my head spin."
 Noelle: "(Blank curiosity) ...?"
 Noelle: "(Curious) Looks like another puzzle..."
 Noelle: "(Sheepish smile) Maybe if I go... down... here?"
-*(Noelle drops down onto the lower level, stepping across the letter tiles **`D`**, **`E`**, **`C`**, **`E`**, **`M`**, **`B`**, **`E`**, **`R`** as Kris triggers the corresponding floor switches behind dark skyscraper silhouettes along the upper path.)*
+*(Noelle drops down onto the lower level, stepping across the letter tiles D, E, C, E, M, B, E, R as Kris triggers the corresponding floor switches behind dark skyscraper silhouettes along the upper path.)*
 Noelle: "... when I said this city makes my head spin..."
 Noelle: "I didn't mean in a bad way... you know?"
 Noelle: "I always wanted to go someplace new, you know?"
@@ -1995,7 +2075,7 @@ Noelle: "Dess wiping away my tears with Azzy's jacket..."
 Noelle: "With warm sleeves that smelled like cinnamon."
 Noelle: "I guess I didn't mind being scared if it meant..."
 Noelle: "Someone would comfort me."
-*(Stepping onto "R", the display completes **`DECEMBER`** and clears the upper barrier. Noelle hops back up beside Kris; her portrait shifts from an eyes-closed sighing smile, to a shyly downcast warm smile, to a wide-eyed pouting blush, and finally into a bright closed-eyes laugh.)*
+*(Stepping onto "R", the display completes DECEMBER and clears the upper barrier. Noelle hops back up beside Kris; her portrait shifts from an eyes-closed sighing smile, to a shyly downcast warm smile, to a wide-eyed pouting blush, and finally into a bright closed-eyes laugh.)*
 Noelle: "(Sighing smile) (Sigh...)"
 Noelle: "(Shy, warm) (Kris is the only one who knows how weird I am.)"
 Noelle: "(Pouting, blushing) (It's not fair, y'know??)"
@@ -2003,7 +2083,7 @@ Noelle: "(Cheerful laugh) (Everyone knows how weird YOU are. Fahahaha.)"
 *(Kris and Noelle walk east together toward the carnival plaza.)*
 
 [Scene: Obj City Carnival]
-*(Kris and Noelle pass four carnival ball-throwing booths (`LOOK`, `BUY`, dolphin signs) with white pin targets.)*
+*(Kris and Noelle pass four carnival ball-throwing booths (LOOK, BUY, dolphin signs) with white pin targets.)*
 *(It's a ball throwing game. Prizes are seated under the counter.)*
 *(As Kris nears the rightmost dolphin booth, Queen's laugh echoes from the right. Noelle panics wide-eyed and ducks out of sight behind the "LOOK" booth counter—before slipping into her cardboard box inside the dolphin booth.)*
 Noelle: "(Panicked) Q-queen!!"
@@ -2029,36 +2109,37 @@ Susie: "God, teaching you sarcasm was a mistake."
 Ralsei: "Hahahahaha!"
 Ralsei: "... Oh, Kris...? What's that you have there?"
 Ralsei: "Is that a... gift for someone?"
-*Choose an option*
-[Player Choice: Give to Noelle]
-*(Kris walks over to the dolphin booth and offers the plushie to Noelle inside her box. Noelle's portrait shifts from startled fluster, to a deeply touched closed-eyes smile, to hopeful wide-eyed anticipation—before snapping into stunned disbelief, indignant glare, and a furious shout as she pops up and knocks the cardboard box clean off her head.)*
-Noelle: "(Startled, flustered) K... Kris...? Y... You have something for me...?"
-Noelle: "(Touched, closed-eyes smile) (Kris hasn't given me a gift like this...)"
-Noelle: "(Gentle smile) (Since we were little kids.)"
-Noelle: "(Hopeful surprise) (Are they saying they want things to go back to...)"
-Noelle: "(Stunned disbelief) W-wait, isn't that the plush I just gave Queen!?"
-Noelle: "(Indignant glare) What!? You want a refund!? So you can...!?"
-Noelle: "(Furious shout) Come on, say that to my face!! Gosh!!"
-[Player Choice: Give to Berdly]
-*(Berdly appears.)*
-Berdly: "Kris, have you seen..."
-Berdly: "Kris!? We took a break from trucing for ONE second..."
-Berdly: "And you're ALREADY back with Susie!?"
-Susie: "???????"
-Berdly: "Should have expected this... hmph..."
-Berdly: "You couldn't keep up with my puzzle-solving skills!"
-*(Kris gives the plush toy to Berdly.)*
-Berdly: "H... huh...?"
-Berdly: "A plush...? Of... me?"
-Berdly: "With... nipples?"
-Berdly: "... Hmph. Guess I'll forgive you for now."
-Berdly: "See you, Kris."
-*(Berdly leaves.)*
-Susie: "Why the hell'd you give it to Berdly!?"
-Noelle: "Why did you give it to Berdly!?"
-Ralsei: "Um, what.. unexpected kindness, Kris!"
-Susie: "... Let's just get the hell out of here."
-*(Noelle runs out from her hiding spot: "W... wait!")*
+> [Choice L1: (Choose an option)]
+>> [Choice L2: Give to Noelle]
+>> *(Kris walks over to the dolphin booth and offers the plushie to Noelle inside her box. Noelle's portrait shifts from startled fluster, to a deeply touched closed-eyes smile, to hopeful wide-eyed anticipation—before snapping into stunned disbelief, indignant glare, and a furious shout as she pops up and knocks the cardboard box clean off her head.)*
+>> Noelle: "(Startled, flustered) K... Kris...? Y... You have something for me...?"
+>> Noelle: "(Touched, closed-eyes smile) (Kris hasn't given me a gift like this...)"
+>> Noelle: "(Gentle smile) (Since we were little kids.)"
+>> Noelle: "(Hopeful surprise) (Are they saying they want things to go back to...)"
+>> Noelle: "(Stunned disbelief) W-wait, isn't that the plush I just gave Queen!?"
+>> Noelle: "(Indignant glare) What!? You want a refund!? So you can...!?"
+>> Noelle: "(Furious shout) Come on, say that to my face!! Gosh!!"
+>> [Choice L2: Give to Berdly]
+>> *(Berdly appears.)*
+>> Berdly: "Kris, have you seen..."
+>> Berdly: "Kris!? We took a break from trucing for ONE second..."
+>> Berdly: "And you're ALREADY back with Susie!?"
+>> Susie: "???????"
+>> Berdly: "Should have expected this... hmph..."
+>> Berdly: "You couldn't keep up with my puzzle-solving skills!"
+>> *(Kris gives the plush toy to Berdly.)*
+>> Berdly: "H... huh...?"
+>> Berdly: "A plush...? Of... me?"
+>> Berdly: "With... nipples?"
+>> Berdly: "... Hmph. Guess I'll forgive you for now."
+>> Berdly: "See you, Kris."
+>> *(Berdly leaves.)*
+>> Susie: "Why the hell'd you give it to Berdly!?"
+>> Noelle: "Why did you give it to Berdly!?"
+>> Ralsei: "Um, what.. unexpected kindness, Kris!"
+>> Susie: "... Let's just get the hell out of here."
+>> *(Noelle runs out from her hiding spot: "W... wait!")*
+[Branches Converge]
 *(Hearing Noelle, Susie leaps back in shock as Noelle steps out from behind the counter.)*
 Susie: "N... Noelle!?"
 Susie: "... the hell were you doing in there? That's cheating."
@@ -2073,14 +2154,15 @@ Noelle: "(Wide-eyed panic, sweating) H-huh!?"
 Noelle: "(Frantic) W-wait, wait, wait, wait, wait!!"
 Noelle: "(Sweating) Umm, I... I..."
 Noelle: "(Desperate plea toward Kris) (Kris, help me...)"
-*Choose an option*
-[Player Choice: We have a truce]
-Noelle: "(Relieved, stammering) Th... that's right! We have a truce!!"
-Noelle: "Kris said I could... I could be on your team!"
+> [Choice L1: (Choose an option)]
+>> [Choice L2: We have a truce]
+>> Noelle: "(Relieved, stammering) Th... that's right! We have a truce!!"
+>> Noelle: "Kris said I could... I could be on your team!"
+[Branches Converge]
 Susie: "Oh, really?"
 Susie: "... well, if Kris said so, I guess."
 Susie: "Didn't really wanna kill you anyway."
-*Noelle (mini-portrait, blushing):** Thump, thump...*
+Noelle (mini-portrait, blushing): "Thump, thump..."
 Susie: "So? Get in line already."
 Noelle: "(Eager, flustered) O... okay!!"
 *(Noelle hops into line, then quickly swaps places with Ralsei to stand directly behind Susie.)*
@@ -2096,7 +2178,7 @@ Susie: "Where the hell'd you put that cool box?"
 Noelle: "(Flustered stammer, sweating) Umm, I... I just sort of... I..."
 Susie: "Whatever. Just make us another one."
 Noelle: "(Relieved, sheepish sweatdrop smile) ... um... o-okay, sure!"
-*(Kris briefly inspects the remaining carnival booth (`It's a ball throwing game. Prizes are seated under the counter.`), and the team leaves the carnival area.)*
+*(Kris briefly inspects the remaining carnival booth (It's a ball throwing game. Prizes are seated under the counter.), and the team leaves the carnival area.)*
 
 [Scene: Obj Teacup Ride 2]
 *(The team approaches the teacup ride.)*
@@ -2231,7 +2313,7 @@ Clubswich: "A sandwich that can be split into 3. Heals 70 HP to the team."
 ReviveMint: "Heals a fallen ally to MAX HP. A minty green crystal."
 *(The player uses the Clubswich. Kris's health is restored to 120/120. Then the player checks stats and equipment.)*
 *[Stats Screen]*
-*KRIS** LV2 Tactician - Commands the party by ACTs. Sometimes.*
+*KRIS LV2 Tactician - Commands the party by ACTs. Sometimes.*
 STATS: "ATK 12, Defense 6, Magic 0, Guts 0."
 SPELLS: "ACT - Do all sorts of things. It isn't magic."
 *(The player changes Kris's equipment. The Wood Blade is replaced with the BounceBlade, the White Ribbon with the Pink Ribbon.)*
@@ -2527,22 +2609,25 @@ Queen: "I Was Just Warning You LMAO"
 *(Tasque Manager appears.)*
 Tasque Manager: "Just what do you think you're doing?"
 Tasque Manager: "Would you assist in organizing these paintings?"
-[Player Choice: Yes]
+> [Choice L1: Yes]
+[Branches Converge]
 Tasque Manager: "How refined."
 Tasque Manager: "Then, the first question."
 Tasque Manager: "Which painting's name is first alphabetically?"
-[Player Choice: ♥ Left]
+> [Choice L1: ♥ Left]
+[Branches Converge]
 Tasque Manager: "How refined."
 Tasque Manager: "Then, the next question."
 Tasque Manager: "Which painting's name is third alphabetically?"
-[Player Choice: Bottom]
+> [Choice L1: Bottom]
+[Branches Converge]
 Tasque Manager: "Incorrect. It seems your organization is lacking."
 Tasque Manager: "Someone ought to whip you into shape!"
 *(A battle with Tasque Manager begins.)*
 *[Battle Text]*
 *Tasque Manager blocks the way!*
-*Everyone asked Tasque Manager to show you order. She obliges!*
-*Everyone asked Tasque Manager to show you order. She obliges!*
+*(Everyone asked Tasque Manager to show you order. She obliges!)*
+*(Everyone asked Tasque Manager to show you order. She obliges!)*
 *Tasque Manager has found things to be sufficiently organized.*
 *You won!*
 *Got 0 EXP and 368 D$.*
@@ -2596,7 +2681,8 @@ Swatchling (Red): "How elegant!"
 *(The party travels back through the Cyber Field to the Trash Zone where they first met Spamton.)*
 *(The party approaches the dumpster where Spamton's shop is located.)*
 *(The door is unlocked.)*
-[Player Choice: ♥ Go Inside / Don't go in]
+> [Choice L1: ♥ Go Inside / Don't go in]
+[Branches Converge]
 Susie: "What? You wanna go in by yourself...?"
 Susie: "... whatever. Do what you want."
 *(Kris enters alone.)*
@@ -2605,7 +2691,8 @@ Susie: "... whatever. Do what you want."
 *(Kris enters Spamton's shop. Spamton is behind the counter.)*
 Spamton: "HEY EVERY !"
 Spamton: "IT'S ME, SPAMTON G. SPAMTON!"
-[Player Choice: LET'S MAKE A DEAL.]
+> [Choice L1: LET'S MAKE A DEAL.]
+[Branches Converge]
 Spamton: "KRIS!!! YOU [Little Sponge]! I KNEW YOU'D COME HERE [[On a Saturday Night]]!"
 Spamton: "AFTER ALL, YOU WANNA BE A [Big Shot]! EAHAEAHAEAH!!"
 Spamton: "BUT HOW? HOW CAN YOU BE?"
@@ -2623,7 +2710,8 @@ Spamton: "AS A [Commemorative Ring] I WILL LET YOU BUY [KeyGen] FROM ME AT [The 
 Spamton: "WHAT DO YOU THINK!?!? IT'S SUCH A STEAL, I'M [$!X$]ING MYSELF!!!"
 Spamton: "TAKE THIS DEAL AND YOU WILL [[Die]]!! IT'S THAT GOOD!!"
 Spamton: "[BUY] THE KEYGEN FROM ME, UNLOCK THE BASEMENT, AND GET THAT EmptyDisk!!"
-[Player Choice: BUY]
+> [Choice L1: BUY]
+[Branches Converge]
 Spamton: "HURRY UP AND BUY!"
 *(Kris buys the KeyGen from Spamton for 58 Kromer.)*
 Spamton: "MANSION... BASEMENT!"
@@ -2652,7 +2740,8 @@ Susie: "Me n' Ralsei'll have fun without you."
 *(He/they reaches a large, dark chamber. In the center, suspended by wires, is a large, unfinished robotic body. This is the body for Spamton NEO.)*
 *(Kris interacts with a machine next to the body.)*
 *There's something shining inside the old machine... take it?*
-[Player Choice: ♥ Yes / No]
+> [Choice L1: ♥ Yes / No]
+[Branches Converge]
 *The EmptyDisk was added to your KEY ITEMS.*
 *(Kris tries to call on his Cell Phone.)*
 *You tried to call on the Cell Phone.*
@@ -2675,7 +2764,8 @@ Spamton: "EVERY [Big], EVERY [Shot], EVERY [Hyperlink Blocked], ALL YOURS, KRIS.
 Spamton: "SO WHAT DO YOU SAY? BIG SHOT..."
 Spamton: "[[Warning! If you consent to the terms and agreements,]]"
 Spamton: "[[OUR STORE IS PERMANENTLY Closing Down!!!]]"
-[Player Choice: ♥ TRANSFER]
+> [Choice L1: ♥ TRANSFER]
+[Branches Converge]
 Spamton: "FINALLY!!! I KNEW YOU WOULD [Request Accepted]"
 Spamton: "KRIS!!! HERE I GO!!! BEGIN THE [[ trasferimento di dati ]]!!!"
 *(Spamton disappears into the disk. The EmptyDisk is now the LoadedDisk.)*
@@ -2811,7 +2901,8 @@ Berdly: "Let's go, Susie! Just the two of us! Haha!"
 Susie: "Fine, whatever!"
 *(Susie and Berdly go into the secret passage.)*
 Ralsei: "Kris, do you think of me as your lackey...?"
-[Player Choice: Of course / ♥ Of course not]
+> [Choice L1: Of course / ♥ Of course not]
+[Branches Converge]
 Ralsei: "H-huh...? Y-you mean..."
 Ralsei: "(Y-you think of me as more than a lackey...?)"
 *(A sparkle appears above Ralsei, he is happy.)*
@@ -2892,9 +2983,9 @@ Rouxls Kaard: "Firsthandeth, in the form of varieth Bulletst!"
 *(A "Capture the Houses" minigame-battle begins.)*
 *[Battle Text]*
 *Thrash Machine reluctantly fights you!*
-*[ACT Menu]** Check / Take House / Take House 2 / Take House 3 / Take House 4*
-*[ACT -> Take House]** Claim with [Z]! You can take this tile!*
-*[Rules]** The Rouxls (pronounced Rules) art Simple! Conquer Houses! Whoeverst has the most, Winst!*
+*[ACT Menu] Check / Take House / Take House 2 / Take House 3 / Take House 4*
+*[ACT -> Take House] Claim with [Z]! You can take this tile!*
+*[Rules] The Rouxls (pronounced Rules) art Simple! Conquer Houses! Whoeverst has the most, Winst!*
 *The player captures houses, coloring them in their color.*
 Ralsei: "Umm, Mr. Kaard? What happens if WE win?"
 Rouxls Kaard: "STOP!!! STOP BUILDINGETH HOUSES!! I HAVE TO WIN!!!"
@@ -2919,7 +3010,8 @@ Ralsei: "Well, let's go, Kris."
 *(Kris and Ralsei continue to sail on the swan.)*
 Ralsei: "Looks like the ride's almost over."
 Ralsei: "O-oh, there's a camera! Should we, um... pose?"
-[Player Choice: Do not pose / Peace sign / ♥ Hug Ralsei / Rude gesture]
+> [Choice L1: Do not pose / Peace sign / ♥ Hug Ralsei / Rude gesture]
+[Branches Converge]
 *(Kris hugs Ralsei. The camera takes a picture with a flash.)*
 Ralsei: "K... Kris!?"
 Ralsei: "D... did it r-really take a picture of that!?"
@@ -2933,7 +3025,8 @@ Ralsei: "... that was a nice boatride, wasn't it, Kris?"
 [Scene: Obj Ferris Wheel Dream]
 Ralsei: "Kris..."
 Ralsei: "Are you wondering how Susie is doing right now?"
-[Player Choice: ♥ Wondering / Don't care]
+> [Choice L1: ♥ Wondering / Don't care]
+[Branches Converge]
 Ralsei: "Well then... why don't we close our eyes..."
 Ralsei: "... and think about what she's doing?"
 *(The screen darkens and transitions to a dream scene. Noelle is lying in bed in her room in the Mansion. Snow is falling outside the window.)*
@@ -2957,7 +3050,8 @@ Noelle: "(... b-but it's weird, isn't it?)"
 Noelle: "(How did we get here...?)"
 Noelle: "(No, what even IS this place?)"
 Susie: "Uhh, it's uhhh..."
-[Player Choice: ♥ Dark World / Evil Queen's Castle]
+> [Choice L1: ♥ Dark World / Evil Queen's Castle]
+[Branches Converge]
 Susie: "Uhh... you're, uh... just having a dream!"
 Noelle: "(H... huh...?)"
 Noelle: "(Oh... Oh, that's right.)"
@@ -3003,7 +3097,8 @@ Noelle: "S-Sorry!"
 *(They get into a heart-shaped ride, which turns out to be a Ferris wheel. The scene shifts to a view of the night city with the Ferris wheel in the foreground.)*
 Susie: "(What... the hell am I supposed to do, uh, here.)"
 Susie: "(Damn, Kris would know what to do!)"
-[Player Choice: ♥ Point and hearts come out / Eat Moss]
+> [Choice L1: ♥ Point and hearts come out / Eat Moss]
+[Branches Converge]
 Susie: "(...Actually, uh, maybe Kris would eat moss.)"
 Susie: "So, uh... Ferris wheels, huh."
 Susie: "Kinda makes you wonder what car they were built for."
@@ -3031,7 +3126,8 @@ Noelle: "You're the... good kind of scary."
 Noelle: "You aren't afraid to... break the rules, y'know?"
 Noelle: "... I wish I could do crazy stuff like you."
 Susie: "..."
-[Player Choice: ♥ Do something nuts / Do something crazy]
+> [Choice L1: ♥ Do something nuts / Do something crazy]
+[Branches Converge]
 Susie: "So, um..."
 Susie: "If YOU could do something crazy right now..."
 Susie: "What would you do?"
@@ -3048,7 +3144,8 @@ Noelle: "Hahaha!! No promises!"
 Noelle: "... Susie...?"
 Noelle: "What do YOU think looking out there?"
 Susie: "M... me? Umm..."
-[Player Choice: Say something romantic / ♥ Say something cool]
+> [Choice L1: Say something romantic / ♥ Say something cool]
+[Branches Converge]
 Susie: "Uh... seeing everything small, makes me feel like, um..."
 Susie: "If I was Susiezilla or something, I could wreck the whole city."
 Noelle: "Hah..."
@@ -3056,7 +3153,8 @@ Noelle: "Hahahaha!!! Susie!!"
 Susie: "Heh, what!?"
 Noelle: "... is being Susiezilla something you think about a lot?"
 Susie: "Uhh, like,"
-[Player Choice: ♥ Lie / Lie]
+> [Choice L1: ♥ Lie / Lie]
+[Branches Converge]
 Susie: "No I just made it up."
 Noelle: "... does your tail always do that when you lie?"
 Susie: "H.. hey!! Don't look at that!!"
@@ -3302,84 +3400,85 @@ Queen: "I Was Going To Put Like Memes In It And Stuff"
 Queen: "It Would Have Been A Really Sick Final Attack Kris You Would Have Loved It"
 Queen: "Yeah Still Thinking About That Move HashtagFinalAttack"
 *(Random Battle Banter)*
-*(Regal Laughter) / Enjoy Your: Destruction / I'm Computer / Perish Under My Bosom Or Whatever)*
+*((Regal Laughter) / Enjoy Your: Destruction / I'm Computer / Perish Under My Bosom Or Whatever)*
 
 [Scene: Obj Mansion Rooftop Aftermath]
 *(The battle ends, leading into two possible outcomes depending on whether Berdly was spared/recruited in his previous encounters and freed from the wire here.)*
-♥ Route A: "Violent / Incomplete Mercy Defeat (Berdly fries his wing)"
-[Player Choice: [Note: In this playthrough, Berdly was beaten up in the alley.]]
-*(Triggers if Berdly was defeated violently in Cyber Field or the Alley, or if Queen's chair was defeated without loosening his wire to 100%.)*
-Queen: "Not Bad You Foolish Children"
-Queen: "But Even If You Deplete The Health Points (Of My: Chair) (or if loosened to 100% after beating him earlier: But No Matter How Long This Battle Drags On)"
-Queen: "I Can Simply Make Another Barrier Using My: Drink"
-Queen: "Bottoms Up"
-*(Queen tips her wineglass, only for an error sound to play — it's completely empty.)*
-Queen: "Wait A Second"
-Queen: "Hey Chat Does Anyone Know What Happened To That Stuff"
-*(Back on the roof, Queen looks shocked at her empty glass.)*
-Queen: "Oh Dear It Seems"
-Queen: "Someone Sipped Up All Of My Shield Power"
-Susie: "In other words..."
-*(The party steps forward. Susie points at Queen.)*
-Susie: "Nothing's stopping us from beating you up now, huh?"
-Queen: "Well"
-Queen: "Not Nothing"
-*(Queen raises her glass. The control wire drops back down, knocking the party backward, and surrounds Berdly with a tornado.)*
-Queen: "Mr. Birdy Here Still Has Maximum HP"
-Queen: "So Unless You Want Your Dear Friend To Get Hurt"
-Queen: "I Recommend"
-Queen: "Letting Him Hurt You Instead"
-*(Queen laughs maniacally. Suddenly, Berdly begins struggling against the wire.)*
-Berdly: "You... won't... control... me..."
-Queen: "What"
-Queen: "What Are You Doing"
-*(Berdly grabs the plug on his face with his wing.)*
-Berdly: "Taking... off... this... plug!"
-Queen: "Stop--"
-Queen: "Stop That At Once Your Arm Will--"
-Queen: "STOP!!!"
-*(Berdly rips the plug off in a massive explosion of sparks and electricity, sending Queen flying away in a flash of white light.)*
-*(The light fades. Berdly stands on the roof, trembling, before falling to one knee. His right wing is visibly burnt and smoking.)*
-Susie: "Berdly... what the hell, man!?"
-Susie: "Your arm is... That was stupid...!"
-Berdly: "Yes... It was, wasn't it...?"
-Susie: "(Small face) IT'S NOT PRAISE!!"
-Berdly: "Kris. Susie. I can't do much with a fried wing..."
-Berdly: "Please... promise. You'll save Noelle."
-Ralsei: "We... we promise!"
-Route B: "Full Mercy / Pacifist Defeat (All encounters spared & Berdly loosened to 100%)"
-*(Triggers only if Berdly was spared in all previous fights—Cyber Field and the Alley—and his wire is loosened to 100% here.)*
-Queen: "...?"
-*(Berdly shakes violently on the wire.)*
-Queen: "What The"
-Queen: "What Are You Doing"
-Queen: "Why Isn't My Control Wire Working"
-*(Berdly floats up, breaking free of the wire's grip.)*
-Berdly: "Thanks to... my comrades' kindness... their mercy!"
-*(Berdly grabs the plug and pulls it off cleanly.)*
-Berdly: "Now..."
-Berdly: "It's time... for me to take my freedom!!"
-*(A flash of light frees Berdly completely. He lands safely on the roof beside the party.)*
-Berdly: "Queen...!"
-Berdly: "You may have mastered the number three..."
-Berdly: "But can you stand up against FOUR of us!?"
-Queen: "Running Simulation For: The Number Four"
-Queen: "..."
-Queen: "Hmm"
-Queen: "You Are Definitely Going To Kick: My Ass"
-Queen: "Unless"
-*(Queen points dramatically behind the party.)*
-Queen: "Oh No What That"
-*(Kris, Susie, Ralsei, and Berdly all turn around to look. Queen immediately bolts off-screen to the right.)*
-*(They turn back around. Berdly is shocked.)*
-Berdly: "W-wait! Wait one nanosecond! You... you cowardette!"
-Berdly: "You... you..."
-*(Berdly suddenly collapses to his knees.)*
-Berdly: "Alas..."
-Susie: "B-Berdly!?"
-Berdly: "Haha, just now, was nothing more than simple bravado..."
-Berdly: "The truth is, that wire..."
-Berdly: "Already absorbed all of my succulent energy juices."
+> [Choice L1: ♥ Route A: Violent / Incomplete Mercy Defeat (Berdly fries his wing)]
+> [Choice L1: [Note: In this playthrough, Berdly was beaten up in the alley.]]
+> *(Triggers if Berdly was defeated violently in Cyber Field or the Alley, or if Queen's chair was defeated without loosening his wire to 100%.)*
+> Queen: "Not Bad You Foolish Children"
+> Queen: "But Even If You Deplete The Health Points (Of My: Chair) (or if loosened to 100% after beating him earlier: But No Matter How Long This Battle Drags On)"
+> Queen: "I Can Simply Make Another Barrier Using My: Drink"
+> Queen: "Bottoms Up"
+> *(Queen tips her wineglass, only for an error sound to play — it's completely empty.)*
+> Queen: "Wait A Second"
+> Queen: "Hey Chat Does Anyone Know What Happened To That Stuff"
+> *(Back on the roof, Queen looks shocked at her empty glass.)*
+> Queen: "Oh Dear It Seems"
+> Queen: "Someone Sipped Up All Of My Shield Power"
+> Susie: "In other words..."
+> *(The party steps forward. Susie points at Queen.)*
+> Susie: "Nothing's stopping us from beating you up now, huh?"
+> Queen: "Well"
+> Queen: "Not Nothing"
+> *(Queen raises her glass. The control wire drops back down, knocking the party backward, and surrounds Berdly with a tornado.)*
+> Queen: "Mr. Birdy Here Still Has Maximum HP"
+> Queen: "So Unless You Want Your Dear Friend To Get Hurt"
+> Queen: "I Recommend"
+> Queen: "Letting Him Hurt You Instead"
+> *(Queen laughs maniacally. Suddenly, Berdly begins struggling against the wire.)*
+> Berdly: "You... won't... control... me..."
+> Queen: "What"
+> Queen: "What Are You Doing"
+> *(Berdly grabs the plug on his face with his wing.)*
+> Berdly: "Taking... off... this... plug!"
+> Queen: "Stop--"
+> Queen: "Stop That At Once Your Arm Will--"
+> Queen: "STOP!!!"
+> *(Berdly rips the plug off in a massive explosion of sparks and electricity, sending Queen flying away in a flash of white light.)*
+> *(The light fades. Berdly stands on the roof, trembling, before falling to one knee. His right wing is visibly burnt and smoking.)*
+> Susie: "Berdly... what the hell, man!?"
+> Susie: "Your arm is... That was stupid...!"
+> Berdly: "Yes... It was, wasn't it...?"
+> Susie: "(Small face) IT'S NOT PRAISE!!"
+> Berdly: "Kris. Susie. I can't do much with a fried wing..."
+> Berdly: "Please... promise. You'll save Noelle."
+> Ralsei: "We... we promise!"
+> [Choice L1: Route B: Full Mercy / Pacifist Defeat (All encounters spared & Berdly loosened to 100%)]
+> *(Triggers only if Berdly was spared in all previous fights—Cyber Field and the Alley—and his wire is loosened to 100% here.)*
+> Queen: "...?"
+> *(Berdly shakes violently on the wire.)*
+> Queen: "What The"
+> Queen: "What Are You Doing"
+> Queen: "Why Isn't My Control Wire Working"
+> *(Berdly floats up, breaking free of the wire's grip.)*
+> Berdly: "Thanks to... my comrades' kindness... their mercy!"
+> *(Berdly grabs the plug and pulls it off cleanly.)*
+> Berdly: "Now..."
+> Berdly: "It's time... for me to take my freedom!!"
+> *(A flash of light frees Berdly completely. He lands safely on the roof beside the party.)*
+> Berdly: "Queen...!"
+> Berdly: "You may have mastered the number three..."
+> Berdly: "But can you stand up against FOUR of us!?"
+> Queen: "Running Simulation For: The Number Four"
+> Queen: "..."
+> Queen: "Hmm"
+> Queen: "You Are Definitely Going To Kick: My Ass"
+> Queen: "Unless"
+> *(Queen points dramatically behind the party.)*
+> Queen: "Oh No What That"
+> *(Kris, Susie, Ralsei, and Berdly all turn around to look. Queen immediately bolts off-screen to the right.)*
+> *(They turn back around. Berdly is shocked.)*
+> Berdly: "W-wait! Wait one nanosecond! You... you cowardette!"
+> Berdly: "You... you..."
+> *(Berdly suddenly collapses to his knees.)*
+> Berdly: "Alas..."
+> Susie: "B-Berdly!?"
+> Berdly: "Haha, just now, was nothing more than simple bravado..."
+> Berdly: "The truth is, that wire..."
+> Berdly: "Already absorbed all of my succulent energy juices."
+[Branches Converge]
 *(Continuing from both routes: Berdly collapses face-first onto the roof.)*
 Susie: "Berdly!! Hey!! Hey, Berdly!! Are you OK!?"
 Berdly: "Everything... getting dark..."
@@ -3667,59 +3766,123 @@ Susie: "Kris, it's your turn."
 *(Kris approaches the fountain. His SOUL begins to glow. He enters the fountain, and the screen is flooded with white light.)*
 
 [Scene: Obj Library Wakeup]
-*(The scene returns to the library's computer lab. All the characters are lying on the floor unconscious. Berdly is the first to wake up.)*
-Berdly: "H... huh...?"
-Berdly: "What... what happened?"
-Noelle: "Oh... it WAS a dream, wasn't it..."
-Berdly: "Huh... A dream? That was all... a DREAM?"
-Berdly: "..."
-Berdly: "... Of... of course!! That MUST have been a dream!!"
-Berdly: "Such feelings... such thoughts... Oh, sweet lady of justice!!"
-Berdly: "To think, I would ever think Susie would be..."
-Berdly: "Susie"
-Noelle: "S... Susie!? Wh.. What are you doing here!?"
-Susie: "Uhhh,"
-Susie: "..."
-Susie: "... you invited us to study. Remember?"
-Noelle: "O-oh, right..."
-Berdly: "What!? Studying with THEM??"
-Berdly: "Noelle!! Heavens to yikes!! They're... they're..."
-Berdly: "..."
-Berdly: "H... Huh? My... my alarm??"
-Berdly: "Ahh, I'm going to be late for my shift with Ms. Boom!!"
-Noelle: "Oh no, how is it that late already!?"
-Berdly: "Well, adieu, everyone. I must gather my books."
-Berdly: "Ahh, how I love the texture of freshly-picked-up books!"
-Berdly: "Noelle!"
-Berdly: "Now, let us hasten, my dear Noelle!"
-*(Berdly and Noelle leave.)*
-Berdly: "... Good day, Kris."
-Noelle: "Bye Kris!"
-Noelle: "And... umm... bye, Susie!"
-Susie: "Umm... see ya."
-*(Kris and Susie are left alone in the computer lab.)*
-Susie: "WHAT!? WHAT!? Are you looking for something!?"
-Noelle (from behind the door): "N-nothing!!"
-Susie: "The heck is her problem, anyway?"
-Susie: "Way to treat someone who just saved the world."
+*(The blinding white light fades back into the darkened computer lab of the Hometown Library. Kris and Susie stand facing the table where Noelle and Berdly lie asleep over their open books.)*
+> [Choice L1: (Choose an option)]
+>> [Choice L2: ♥ Normal Route / Aborted before Snowgrave]
+>> *(Berdly stirs awake, looking right.)*
+>> Berdly: "H... huh...?"
+>> Berdly: "What... what happened?"
+>> *(Noelle wakes up, glancing left.)*
+>> Noelle: "Oh... it WAS a dream, wasn't it..."
+>> Berdly: "Huh... A dream? That was all... A DREAM?"
+>> Berdly: "..."
+>> Berdly: "... Of... of course!! That MUST have been a dream!!"
+>> Berdly: "Such feelings... such thoughts... Oh, sweet lady of justice!!"
+>> Berdly: "To think, I would ever think Susie would be..."
+>> *(Both Noelle and Berdly freeze, then jump in shock as they spot Susie standing beside Kris.)*
+>> Berdly: "SUSIE!?"
+>> Noelle: "S... Susie!? Wh... What are you doing here!?"
+>> Susie: "Uhhhh,"
+>> Susie: "... you invited us to study. Remember?"
+>> Noelle: "O-oh, right, I, err-- I--"
+>> Berdly: "What!? Studying with THEM??"
+>> Berdly: "Noelle!! Heavens to yikes!! They're... they're..."
+>> Berdly: "..."
+>> Berdly: "... Well, I guess we could... TRY it."
+>> *(A phone alarm rings out. Berdly jumps in panic.)*
+>> Berdly: "H... Huh?? My... my alarm??"
+>> Berdly: "Ahh, I'm going to be late for my shift with Ms. Boom!!"
+>> Noelle: "Oh no, how is it that late already!?"
+>> Berdly: "Well, adieu, everyone. I must gather my booklongings."
+>>> [Choice L3: ♥ Berdly's Arm Damaged (Fried / Violent — flag 457 == 0)]
+>>> *(Berdly tries to lift his books, pauses in confusion, and clutches his right arm.)*
+>>> Berdly: "H... huh? That's funny, my right arm... won't move."
+>>> Noelle: "O-oh...? It must have fallen asleep."
+>>> *(Noelle gets up and gathers both her own books and Berdly's stack.)*
+>>> Noelle: "Here. I'll carry your books for you, Berdly."
+>>> Berdly: "Ah, Noelle... You're... always helping me. Thank you."
+>>> [Choice L3: Berdly Spared Cleanly (Healthy Arm — flag 457 == 1)]
+>>> *(Berdly scoops his stack of books off the table cleanly.)*
+>>> Berdly: "Ahh, how I love the texture of freshly-picked-up books!"
+>>> *(Noelle picks up her books as well.)*
+>>> Berdly: "Now, let us hasten, my dear Noelle!"
+>> *(Berdly and Noelle walk around the table toward the doorway.)*
+>> Berdly: "... Good day, Kris. ... Susie."
+>> *(Berdly walks out of the computer lab. Noelle lingers for a moment at the door.)*
+>> Noelle: "Bye Kris!"
+>> Noelle: "And... umm... bye, Susie!"
+>> Susie: "Umm... see ya."
+>> *(Noelle steps down slightly, then stops, turns back, and tilts her head thoughtfully, staring toward Susie's back. Suddenly, Susie whips around in alarm.)*
+>> Susie: "WHAT!? WHAT!? Are you looking for something!?"
+>> *(Noelle bolts out of the doorway and slams the door shut behind her.)*
+>> Noelle: "N-nothing!! B-bye!!"
+>> *(Susie turns back toward Kris, bewildered.)*
+>> Susie: "The heck is her problem, anyway?"
+>> Susie: "Way to treat someone who just saved the WORLD."
+>> [Choice L2: Weird Route (Snowgrave Cast — Berdly Does Not Wake Up)]
+>> *(After a long silence, a phone alarm rings from the table. Noelle wakes up alone while Berdly remains slumped motionless over his books. The alarm rings a second time.)*
+>> Noelle: "H-huh... Berdly's... alarm?"
+>> Noelle: "A dream...? It was really just a..."
+>> *(Noelle jumps in shock as she notices Susie.)*
+>> Noelle: "Susie!?"
+>> Noelle: "Susie! What are you doing here?"
+>> Susie: "Uhh..."
+>> Susie: "You invited us to study. Remember?"
+>> Noelle: "Oh, right! I did, didn't I! Haha!"
+>> Susie: "... uhh, you're in a good mood."
+>> Susie: "Did you, uh, have a good dream?"
+>> Noelle: "It was a nightmare."
+>> Susie: "Oh."
+>> Noelle: "I'm... just happy I woke up."
+>> Susie: "..."
+>> Noelle: "The... end was nice, though."
+>> Susie: "What happened?"
+>> Noelle: "HAHA, w-well, umm ---"
+>> *(Noelle turns left toward the motionless Berdly.)*
+>> Noelle: "HAHA HEY, Berdly time to get up and go!"
+>> *(A long, heavy silence stretches across the room. Berdly does not stir. Noelle's smile fades.)*
+>> Noelle: "... Berdly?"
+>> *(Another long silence passes. Noelle stands up and gathers both her books and Berdly's books into her arms.)*
+>> Noelle: "Gosh, you've been studying too much, Berdly."
+>> Noelle: "Honestly, you deserve a little rest, y'know?"
+>> Noelle: "Sweet dreams!"
+>> *(Noelle walks around the table toward the doorway, leaving Berdly slumped at the desk. At the exit, she stops and tilts her head thoughtfully at Susie.)*
+>> Susie: "Wh... what are you doing?"
+>> Noelle: "You don't have a tail, do you, Susie?"
+>> Susie: "H-huh!? N-no way, of course not!"
+>> Noelle: "Really? That's great!"
+>> *(Noelle turns and walks calmly out of the computer lab. Susie watches her go.)*
+>> Susie: "...That was weird, Kris."
+>> Susie: "Somehow, it doesn't feel like we just saved the world..."
+[Branches Converge]
+*(Both routes converge as Susie steps back in realization, then rushes over and shakes Kris excitedly by the shoulders.)*
 Susie: "KRIS!! Hey, wait a sec, Kris!!"
 Susie: "We... we just actually saved the world, didn't we!?"
 Susie: "Damn, we really are heroes!"
-Susie: "And no one even knows it."
+Susie: "And no one even knows!"
+*(Susie lets go of Kris and looks down thoughtfully.)*
 Susie: "... guess it's better that way though, right?"
 Susie: "People'd freak out if they knew the world's in danger."
+*(Susie scratches the back of her head.)*
 Susie: "... though, kinda sucks Noelle has to forget, too..."
 Susie: "..."
 Susie: "Whatever. Let's get out of here."
-*(Susie leaves. Kris is left alone. He looks around the room.)*
-*It's a recycling bin.*
-*Looks like someone threw away a perfectly good laptop.*
-*Looks like the library's state-of-the-art public laptop.*
-*It's been thrown away.*
-*The closet is spacious and full of old electronics.*
-*A large personal computer is inside.*
-*(Kris leaves the computer lab.)*
-*Before you left, you gathered up everything in the room...*
+*(Susie leaves the computer lab, shutting the door behind her. Kris is left alone to inspect the room.)*
+*(It's a recycling bin.)*
+*(Looks like someone threw away a perfectly good laptop.)*
+*(Looks like the library's state-of-the-art public laptop.)*
+*(It's been thrown away.)*
+*(The closet is spacious and full of old electronics.)*
+*(A large personal computer is inside.)*
+*(Kris walks out the exit. The screen fades to black.)*
+*(Before you left, you gathered up everything in the room...)*
+*[Library Lobby]*
+*(Inside the library lobby, Kris speaks to the monster NPC near the stairs.)*
+???-Monster: "I love reading books. Especially the books upstairs. You should really."
+???-Monster: "Read them!"
+*(If talked to again:)*
+???-Monster: "I love reading books. Especially..."
+???-Monster: "The books."
 
 [Scene: Hometown]
 *(Kris leaves the library. Susie is waiting for him outside.)*
@@ -3735,6 +3898,8 @@ Susie: "..."
 Susie: "(Hey Kris, shouldn't we go check on Lancer?)"
 Susie: "(He should be back in the school closet, right...?)"
 *(Kris and Susie go into the closet.)*
+
+[Scene: Castle Town]
 *(Kris and Susie return to Castle Town and place Lancer on the ground. He comes back to life.)*
 Lancer: "Hoho! I'm back, baby!"
 Susie: "Lancer! You're okay!"
@@ -3744,15 +3909,106 @@ Queen: "So This Is Your "Castle Town". It's Not Bad. Kris, Susie... On Behalf of
 King: "Hmph. Do what you please with the boy. But if he cries... Bounce him on the ground like a ball."
 Queen: "I Think It Is Time To A"
 King: "... As you wish."
+*(Kris and Susie check on Lancer in his room.)*
+Susie: "Lancer!! Hey, Lancer!! How you feeling!?"
+Lancer: "(huff, puff...) One-hundred percent, my purplish pal!"
+Susie: "Uhh, you sure? You're breathing kinda heavy."
+Lancer: "Haha! Just a little winded from jumping from Kris's POCKET!"
+Lancer: "Feel free to clown around town. I'll be in your ITEMs!"
+Susie: "No idea what you mean, but, sure."
+*(If talked to again:)*
+*(Normal Route:)*
+Lancer: "Susie, Susie! Can you carry me on your back again?"
+*(Weird Route:)*
+Lancer: "Susie, Susie! Can you carry me on your back?"
+Susie: "Heh, sure! If you can stay on when I'm at full speed!"
+Lancer: "Wow!! The Susie-train!! Castle Town's most exciting attraction!!!"
+Ralsei: "..."
+Susie: "YOU AND KRIS STOP FORMING A LINE!!"
+
+[Scene: Hometown Evening]
 *(Kris and Susie leave the school. It is now evening.)*
 Susie: "Alright, let's go."
+*(Kris and Susie walk through the town streets.)*
+*[Hometown Streets — North & Church, Mid, South.]*
+*(South Town — Traffic Jam)*
+Snail Car: "Traffic's moving at a snail's pace."
+Snail Car: "I love snails. Could today get any better!?"
+*(If talked to again:)*
+Snail Car: "Wow, my first traffic jam!!"
+Snail Car: "I can't help but feel a sense of pride..."
+Man (Donut Car): "I heard a dog was doing "donuts" so I sped over here."
+Man (Donut Car): "But I just learned "Donuts" is actually the name of a special attack for cars."
+Man (Donut Car): "Why is my life stuck in a loop of doughy disappointment...?"
+*(If talked to again:)*
+Man (Donut Car): "My life, like a donut, is stuck in a loop of doughy disappointment..."
+*(Kris inspects a parked gray car.)*
+*(Looks like a car.)*
+*(If after obtaining the Egg in Chapter 2 — flag 910 == 2:)*
+*(Looks like a car.)*
+*(There is even a man inside this one.)*
+*(He waves at you happily.)*
+*(Mid Town)*
+Snail Car: "This is a great parking place!"
+Snail Car: "I can see myself settling down here..."
+*(If talked to again:)*
+Snail Car: "Home is where the car is!"
+Donut Car: "I just wanna go home, but I'm still stuck in a traffic jam..."
+Donut Car: "... even though it's only one other person..."
+*(If talked to again:)*
+Donut Car: "That's the trouble with cars."
+Donut Car: "If you wanna do donuts, you have to be prepared for jam!"
+Scarf Lady: "You kids came out of the library, didn't you? Studying... How wonderful."
+Scarf Lady: "Personally, I hate libraries, but..."
+*(If talked to again:)*
+Scarf Lady: "Libraries are outdated. We have things like newspapers now."
 *(Kris and Susie walk through the town. They approach the Town Hall.)*
 *[Town Hall]*
 *(Inside the Town Hall are several characters.)*
-Receptionist: "Oh, I'm sorry. You're looking for the mayor. She's very busy."
-Bear: "That bald guy keeps trying to show me something from his briefcase. Is it a bribe?"
+Receptionist: "Oh, I'm sorry. You're looking for the mayor."
+Receptionist: "She's very, very busy preparing for the festival."
+Politics Bear: "That bald guy keeps trying to show me something from his briefcase."
+Politics Bear: "Is it a bribe...? I'm really deep into politics now..."
 Athlete: "PUT ME IN, COACH!!!"
-Business Baby: "Well well. If it isn't the teens. Our beloved "rats of the city." You wanna get a job? You better graduate from Diaper School first. That's what I did. And look at me now. I don't have a job."
+Business Guy: "Well well. If it isn't the teens. Our beloved "rats of the city.""
+Business Guy: "You wanna get into Politics? Heh."
+Business Guy: "You better graduate from Diaper School first."
+Business Guy: "That's what I did. And look at me now."
+Business Guy: "I don't even work here."
+*(If talked to again:)*
+Business Guy: "This Briefscase, is full of Diapers. Or, to the Pro's, "Diaps.""
+Business Guy: "You're gonna have to level up to understand a Man's World."
+
+[Scene: Obj Hometown Church Graveyard]
+*(Outside the Church)*
+Terry: "I'm not Jerry. I'm Terry."
+Terry: "I'm super cool."
+Terry: "I totally DON'T have to go to the bathroom."
+Icecap Teens: "Oh!!! Terry!! Say it again!!"
+Icecap Teens: "Say you don't have to go to the bathroom again!!"
+Royal Guard Bunny: "Nothing like admiring the great paint job, me and my bro did on our church."
+Royal Guard Dragon: ".... missed a spot."
+Rabbit Kid: "We tried to play baseball, but that kid kept dancing in the middle of the lot."
+Rabbit Kid: "I... don't feel like there's any way to stop him..."
+*(If talked to again:)*
+Rabbit Kid: "If I can't stop him... Should I join him? No... no."
+*(Kris and Susie approach the graveyard.)*
+*[Graveyard]*
+Susie: "... So, uh, this is your idea of hanging out, Kris? Going to the graveyard? ... works for me I guess."
+*(They approach Gerson's grave. His son, Alvin, is standing there.)*
+Alvin: "Kris. Welcome. Did you seek something from me?"
+> [Choice L1: (Choose an option)]
+>> [Choice L2: Gerson]
+>> Alvin: "It's been a few years since my father passed on... Fans of his famous book series, Lord of the Hammer... We still received condolences from them until just recently. A brave warrior... Kris, it is a shame you were not able to have him as a teacher. And, difficult for Ms. Alphys, as his replacement. Let us pray that the Angel will smile upon her."
+>> [Choice L2: Hammer]
+>> Alvin: "As per the ritual, a hammer is buried in the earth here. To symbolize his existence. To connect his spirit to the divine. Originally a smith by trade, he began writing history... And making his own. As a means to entertain his children. That such a story, created for such a simple purpose, Could blossom into such a large, wonderful, world-changing thing... That is the true miracle of creation, is it not? ... My father was blessed to have such a talent for writing."
+>> [Choice L2: Nothing]
+>> Alvin: "..."
+[Branches Converge]
+*(You heard Alvin mumbling to himself as you walked away.)*
+Alvin: "... were you proud of me, father...? And... is it right for this hammer to..."
+
+[Scene: Obj Hometown Bunker Hospital]
 *(Kris and Susie approach the bunker in the south of the town. Monster Kid and Snowy are standing there.)*
 *[Bunker]*
 Snowy: "You think it's true? You really think there's..."
@@ -3772,6 +4028,12 @@ Susie: "Well, you don't gotta talk about it."
 *(It's locked.)*
 *(Kris and Susie go to the hospital.)*
 *[Hospital]*
+*(In the lobby.)*
+Receptionist: "Here to make an appointment...?"
+Susie: "Nah, just here to hang out."
+Receptionist: "... I see."
+*(If talked to again:)*
+Receptionist: "Should I pencil you in for hanging out?"
 *(In Rudy's room.)*
 Noelle: "SUSIE!? WHY ARE YOU HERE!?"
 Rudy: "Susie! Nice! Heard a lot about you!"
@@ -3785,102 +4047,498 @@ Susie: "Huh?"
 Rudy: "Hahaha! Hahahaha!! Just kidding!! Well, kinda kidding."
 *(Rudy starts coughing.)*
 Rudy: "What is it, Krismas?"
-*Choose an option*
-[Player Choice: Current situation]
-Rudy: "Heheh... seems like, I need some more tests. So just... gotta wait it out. They can't keep me down for too long, baby! Sooner or later, I'll be back on my feet! 'Sides, your dad ain't much without his main man!"
-[Player Choice: Noelle]
-Rudy: "(Look, Kris. Can't say much, but...) (Noelle... might look like she has it all.) (But her mother. Her mother, you know?) (Love her, but... she's... tough on her.) (Normally, I balance it all out.) (But...) (I can't... do much. When I'm not there.) (But I'm gonna get better.) (I have to.)"
-[Player Choice: Susie]
-Rudy: "Hey, Kris, she's a nice girl, huh? The hell you taking her HERE for? Why don't you take her to the movies?"
-Susie: "Hey, yeah, the hell didn't we go to the movies, Kris?"
-Rudy: "Yeah! And take me too while you're at it! Kettle corn, Kris! Big! Don't skimp out!"
-[Player Choice: Nothing]
-Rudy: "Heh, not much of a talker, huh? That's fine."
-*(Kris and Susie go to Sans's store.)*
-*[Sans's Store]*
-Sans: "hey. hey. welcome to the convenience store. you wanna buy something, put it in a basket and bring it here. in case you didn't know what a store was."
-*Choose an option*
-[Player Choice: Buy things]
-Sans: "hey, what's up"
-[Player Choice: Occupation]
-Susie: "Hey, you the boss around here?"
-Sans: "me? i'm just the janitor."
-Susie: "Then who's the cashier?"
-Sans: "cashier? we don't have one."
-Susie: "Then that makes you the cashier."
-Sans: "nope. i'm the janitor."
-Susie: "Are there any other employees?"
-Sans: "nope."
-Susie: "Then why don't you hire someone else!?"
-Sans: "woah, you think i can afford that on a janitor's salary?"
-[Player Choice: See brother]
-Sans: "sorry, kid. the brother thing's gonna have to wait. how long? maybe a day... maybe another 2 years."
-[Player Choice: Nothing]
-Sans: "alright."
-*(Kris and Susie approach an alley where Bratty is sitting.)*
-*[Bratty's Alley]*
-Bratty: "(snicker, snicker) Like, Lil Krissy, you hear? That, uh, guy at the pizza place? God, what was his name? Pizzapants? Heard he got, like, a SUPER hot girlfriend. What was her name? Like, uh... Hahahah... haha... Pizza... rina? Hahahah. Anyway, what, did you like, wanna talk?"
-*Choose an option*
-[Player Choice: Talk]
-Bratty: "Krissy, like, GUESS what? Today I like, went to the beach to play my uke, and... Like, guess who's ALREADY there? That COPYCAT, playing the same song I wanted to play. Oh my god. Cat on the beach. Grody. Did she, like, get lost looking for the litter box? So like, I try to like, play the same song, too... To, you know, assert my ukelele dominance. And we end up, ugh - get this - Playing the whole song. TOGETHER. Like, oh my god, who does this girl think she IS? She thinks she can just, like, HARMONIZE with me!? Ugh."
-[Player Choice: Don't]
-Bratty: "(snicker, snicker)"
-[Player Choice: Susie]
-Bratty: "OMG, it's, like, SO sweet you have a nasty dirty little friend. But like... this is MY polluted alleyway? So like... I think I might have to go to the mayor and get a traffic sign? That says like, no plus-ones. Because, like... okay?"
-*(Kris and Susie approach the pizzeria.)*
-*[ICE-E'S P'ZZA]*
-Pizzapants: "Little buddy! You aren't gonna BELIEVE this!! I'VE!!! Got a GIRLFRIEND!!! Asriel!! You've GOT to tell Asriel RIGHT NOW!! He's gonna be so proud of me!!! ... Huh? What's she look like? Ah, Little BUDDY. How do I put it... I... I... don't actually know!! I haven't met her in real life!! But from her online profile... God, Little Buddy. She must be STACKED."
-[Player Choice: Lie and say you want to hear more]
-Pizzapants: "So far, she's the perfect girl, little buddy. She loves pizza, AND bikes. And to top it off... she sent me a picture. Of herself. Wearing a pizza bikini. Look!!! LOOK AT THIS!!! GOD DAMN!!!!"
-*(It's several pixels that vaguely resemble a zoomed-in JPEG of a pepperoni pizza.)*
-Pizzapants: "Yes, I know what you're thinking, Little Buddy. Her camera. Is not. Of the highest caliber. But to a scholarly man of the world like myself, This is what love looks like, Little Buddy."
+> [Choice L1: (Choose an option)]
+>> [Choice L2: Current situation]
+>> Rudy: "Heheh... seems like, I need some more tests. So just... gotta wait it out. They can't keep me down for too long, baby! Sooner or later, I'll be back on my feet! 'Sides, your dad ain't much without his main man!"
+>> [Choice L2: Noelle]
+>> Rudy: "(Look, Kris. Can't say much, but...) (Noelle... might look like she has it all.) (But her mother. Her mother, you know?) (Love her, but... she's... tough on her.) (Normally, I balance it all out.) (But...) (I can't... do much. When I'm not there.) (But I'm gonna get better.) (I have to.)"
+>> [Choice L2: Susie]
+>> Rudy: "Hey, Kris, she's a nice girl, huh? The hell you taking her HERE for? Why don't you take her to the movies?"
+>> Susie: "Hey, yeah, the hell didn't we go to the movies, Kris?"
+>> Rudy: "Yeah! And take me too while you're at it! Kettle corn, Kris! Big! Don't skimp out!"
+>> [Choice L2: Nothing]
+>> Rudy: "Heh, not much of a talker, huh? That's fine."
+
+[Scene: Obj Hometown Police Station]
 *(Kris and Susie approach the police station, where Alphys is talking to Undyne.)*
 *[Police Station]*
 Susie: "Uh oh. Alphys. Hell if I'm going any further. Already close enough to getting banned from school. Don't wanna be banned from outside of school too. (... that's a thing, right?)"
 *(Kris goes inside.)*
+*(If Kris talks to Napstablook before the jailbreak:)*
+Napstablook: "(oh no.... i accidentally ended up as a police officer...)"
+Napstablook: "(oh no.... i can't quit because my cousins are relying on me...)"
+Napstablook: "oh... hey..."
+Napstablook: "don't do anything illegal... please..."
+*(If talked to again:)*
+Napstablook: "oh... sorry... did i intimidate you too much..."
+Napstablook: "oh...."
+Napstablook: "it's ok to do a little crime sometimes."
+Napstablook: "like if you eat candy off the floor..."
+Napstablook: "even after 5 seconds..."
+Napstablook: "i won't arrest you."
 Undyne: "HEY!!! Uhh, punk! Anything to report!?"
-[Player Choice: Dark World]
-Undyne: "Huh? A super-dangerous alternate world in the Library? More are appearing? People might fall inside...? Hahahaha... listen, punk! You seriously think I'm gonna believe that? Haha... DARK WORLD?? Hahahaha... seriously!? Hahahaha!! NGAAAHhahahahahahah!!!"
-*(Undyne laughs so hard she accidentally presses a button, opening the prison cells. The criminals run out.)*
-Undyne: "NGAAAHHH!!! NOT AGAIN!!! Looks like I gotta go recapture those criminals... Hey, by the way, I was just about to go see Alphys. She kinda had an accident earlier with her, uh, bike. Just wanted to make sure she was feeling better. So, uh, could you give this to her for me?"
-*(You got a heart-shaped box of candies that says "Get Well Soon.")*
-*(It has "to your bike" hastily scrawled underneath the Get Well Soon.)*
-Undyne: "Look, "GET WELL SOON"'S ALL THE STORE HAD!! OPEN IT AND I'LL ARREST YOU!! LOOK!! I'LL EVEN PUT A NOTE ON IT!!! NOW STOP INTERRUPTING ME!! I GOTTA GO!!"
-*(You got the previously described box of candy with a note on it.)*
+> [Choice L1: (Choose an option)]
+>> [Choice L2: Dark World]
+>> Undyne: "Huh? A super-dangerous alternate world in the Library? More are appearing? People might fall inside...? Hahahaha... listen, punk! You seriously think I'm gonna believe that? Haha... DARK WORLD?? Hahahaha... seriously!? Hahahaha!! NGAAAHhahahahahahah!!!"
+>> *(Undyne laughs so hard she accidentally presses a button, opening the prison cells. The criminals run out.)*
+>> Undyne: "NGAAAHHH!!! NOT AGAIN!!! Looks like I gotta go recapture those criminals... Hey, by the way, I was just about to go see Alphys. She kinda had an accident earlier with her, uh, bike. Just wanted to make sure she was feeling better. So, uh, could you give this to her for me?"
+>> *(You got a heart-shaped box of candies that says "Get Well Soon.")*
+>> *(It has "to your bike" hastily scrawled underneath the Get Well Soon.)*
+>> Undyne: "Look, "GET WELL SOON"'S ALL THE STORE HAD!! OPEN IT AND I'LL ARREST YOU!! LOOK!! I'LL EVEN PUT A NOTE ON IT!!! NOW STOP INTERRUPTING ME!! I GOTTA GO!!"
+>> *(You got the previously described box of candy with a note on it.)*
+[Branches Converge]
+*(If Kris talks to Napstablook after the jailbreak:)*
+Napstablook: "oh..... jailbreak...."
+Napstablook: "i'll sound the alarm...."
+*(After the alarm triggers — flag 317 == 2:)*
+Napstablook: "i made the jailbreak alarm my mixtape..."
+Napstablook: "it's a nice beat to study or relax to while you escape from prison"
+
+[Scene: Obj Hometown Qcs Diner]
+*(Kris and Susie visit QC's Diner.)*
+*[QC's Diner]*
+*(Catti is working as a waitress)*
+*(Talking to Catti behind the counter for the first time:)*
+Catti: "..."
+Catti: "Just... ignore them."
+Catti: "... I know."
+Catti: "They're embarrassing."
+Catti: "..."
+Catti: "Why are they even here?"
+> [Choice L1: (Choose an option)]
+>> [Choice L2: Cause they care]
+>> Catti: "..."
+>> Catti: "... then they can care."
+>> Catti: "Somewhere else."
+>> Catti: "..."
+>> [Choice L2: Your family is weird]
+>> Catti: "I know."
+>> Catti: "..."
+>> Catti: "Wish they'd be... normal."
+>> Catti: "... or at least."
+>> Catti: "More goth."
+[Branches Converge]
+*(If talked to Catti again:)*
+Catti: "..."
+Catti: "What?"
+> [Choice L1: (Choose an option)]
+>> [Choice L2: Noelle]
+>> Catti: "Golden hair. Starry eyes."
+>> Catti: "She is the light."
+>> Catti: "Laughing in the night."
+>> Catti: "Taught her..."
+>> Catti: "Protection spells."
+>> Catti: "Showed her... occult findings."
+>> Catti: "..."
+>> Catti: "But lately. She slips..."
+>> Catti: "... Into the darkness."
+>> Catti: "..."
+>> Catti: "Kris."
+>> Catti: "You walk among the dark."
+>> Catti: "Protect her."
+>> Catti: "... From Susie."
+>> Catti: "... I'm talking about Susie."
+>> [Choice L2: Family]
+>> Catti: "..."
+>> Catti: "Dad. Mom. Sister."
+>> Catti: "Ukelele. Football games. Soap operas."
+>> Catti: "Yelling. Standing on tables. Afraid of vacuums."
+>> Catti: "Stupid. Loud. Very loud."
+>> Catti: "Kris. ... you and I..."
+>> Catti: "Studied occult. Together."
+>> Catti: "... Incantation for silence."
+>> Catti: "... Find it. Tell me."
+>> [Choice L2: Jockington]
+>> Catti: "Pure boy. Heart of gold."
+>> Catti: "Curiosity high."
+>> Catti: "Intelligence low."
+>> Catti: "... fetches frisbees."
+>> Catti: "Dress him up."
+>> Catti: "Carry in a bag."
+>> Catti: "Precious boy."
+>> Catti: "... don't know why."
+>> [Choice L2: Nothing]
+>> *(Conversation ends.)*
+[Branches Converge]
+*(Talking to QC behind the counter:)*
+*(If did not receive Hot Chocolate in Ch1 — flag 261 != 1:)*
+QC: "Catti's family is always asking when her next shift is..."
+QC: "So they can come in and cheer her on."
+QC: "Never seen anything like it, but it's kind of nice, isn't it?"
+*(If talked to again:)*
+QC: "How you doin', hon?"
+QC: "... what? Sorry, couldn't hear you over the noise."
+*(If received Hot Chocolate in Ch1 — flag 261 == 1:)*
+QC: "Hey hon, how did you like the hot chocolate?"
+QC: "... well, I'm gonna take it that means you enjoyed it."
+QC: "Take it easy, okay? I'm sure your brother will be back in no time."
+Jockington: "Catti's, My friend. And."
+Jockington: "I support my friends, through thick, and thin."
+Jockington: "Long, and short. Cold, and hot."
+Jockington: "Whatever shape, the world takes, I'll be there."
+*(If talked to again:)*
+Jockington: "Life is a big, ballgame,"
+Jockington: "And when the man is on the field."
+Jockington: "He does a big dunk."
+Jockington: "Try, to be that dunk."
+Catti's Dad: "Our little Catti, she's doin' us proud."
+Catti's Dad: "Workin' hard. Supportin' us."
+Catti's Dad: "Servin' us pickles, terrifyin' us with their shape,"
+Catti's Dad: "Tryin' to get us to leave."
+Catti's Dad: "Proud of her."
+*(If talked to again:)*
+Catti's Dad: "My favorite meal? Gotta be the catfood pancakes!"
+Catti's Dad: "And the fish with bones that looks like it's from a cartoon."
+Ficus Guy: "To tell you the truth, I thought this was the post office..."
+Ficus Guy: "But by the time I realized... I'd already sat down..."
+Ficus Guy: "I'm not hungry, so I've just been telling the waitress I'm still deciding for..."
+Ficus Guy: "... a few hours now. How am I supposed to get out of this one!?"
+Bulking Monster: "I don't know if you noticed, but I've been getting stronger."
+Bulking Monster: "You could say I'm bulking up for the winter."
+*(If talked to again:)*
+Bulking Monster: "Oh boy! I love BULKING."
+Aaron: "This guy next to me, he's really bulked up. I admire that."
+*(If talked to again:)*
+Aaron: "I don't know if you do that, bulking up for the winter..."
+*(Catty is sitting outside playing her ukulele.)*
+*(First time talking to Catty:)*
+Catty: "OMG my little sis is SOOOOO CUTE in her outfit!!!"
+Catty: "Krissy, like, listen to the song I made about her!!!"
+Catty: ""Catti's the best! Catti's the best!"
+Catty: "She curses me, every day. Glares 'cause I'm in her way"
+Catty: "Catti's the best sister ever!!""
+Catty: "Hahaha!!! Anyway, what's up, Krissy!?"
+*(If talked to again:)*
+Catty: "What's up, Kris?"
+> [Choice L1: (Choose an option)]
+>> [Choice L2: Talk More]
+>> Catty: "OMG Krissy you're not going to believe this!!!"
+>> Catty: "I was at the beach playing ukelele, right? And..."
+>> Catty: "Like, that green alligator evil neighbor girl, like -"
+>> Catty: "INVADED and started, like, playing MY song!!"
+>> Catty: "With ME!! OMG!!!"
+>> Catty: "Like, it was SOOOOOOO fun...!!"
+>> Catty: "Haha... wait, isn't she like, my enemy?"
+>> [Choice L2: Don't talk more]
+>> Catty: "Wow, Krissy! You're like, in a rush, huh??"
+>> Catty: "OK!! Don't get stuck in a tree!! Mwah!! Mwah!!"
+
+[Scene: Obj Hometown Pezzaria]
+*(Kris and Susie approach the pizzeria.)*
+*[ICE-E'S P'ZZA]*
+*(First time talking to Pizzapants:)*
+Pizzapants: "Little buddy! You aren't gonna BELIEVE this!!"
+Pizzapants: "I'VE!!! Got a GIRLFRIEND!!!"
+Pizzapants: "Asriel!! You've GOT to tell Asriel RIGHT NOW!!"
+Pizzapants: "He's gonna be so proud of me!!!"
+Pizzapants: "... Huh? What's she look like?"
+Pizzapants: "Ah, Little BUDDY. How do I PUT it..."
+Pizzapants: "I... don't actually know!! I haven't met her in real life!!"
+Pizzapants: "But from the way she TEXTS?"
+Pizzapants: "God, Little Buddy. She must be STACKED."
+*(If talked to again:)*
+Pizzapants: "Little buddy!! Here to hear about my, heh, GIRLFRIEND!?"
+> [Choice L1: (Choose an option)]
+>> [Choice L2: Lie and say you want to hear more]
+>> Pizzapants: "So far, she's the perfect girl, little buddy."
+>> Pizzapants: "She loves pizza."
+>> Pizzapants: "AND bikinis!"
+>> Pizzapants: "And to top it off... she sent me a picture."
+>> Pizzapants: "Of herself. Wearing a pizza bikini."
+>> Pizzapants: "Little buddy, perhaps it is uncouth, but..."
+>> Pizzapants: "Look!!! LOOK AT THIS!!!! GOD DAMN!!!!"
+>> *(It's several pixels that vaguely resemble a zoomed-in JPEG of a pepperoni pizza.)*
+>> Pizzapants: "Yes, I know what you're thinking, Little Buddy."
+>> Pizzapants: "Her camera. Is not. Of the highest caliber."
+>> Pizzapants: "But to a scholarly man of the world like myself,"
+>> Pizzapants: "This is what love looks like, Little Buddy."
+>> [Choice L2: Stop Conversation]
+>> Pizzapants: "That's right!! We don't need to say any more!!"
+>> Pizzapants: "Go ahead and tell Asriel right now!!!"
+[Branches Converge]
+*(Kris checks the soda machine inside the pizzeria.)*
+*(It's a soda-dispensing machine.)*
+> [Choice L1: (Choose an option)]
+>> [Choice L2: Inspect]
+>> *(You took a look at the flavors.)*
+>> *(WATER)*
+>> *(ICE)*
+>> *(DOUBLE-ICE)*
+>> *(BREAD)*
+>> *(FLAMIN HOT CHEESE SODA)*
+>> *(GAMER BLOOD ENERGY DRINK)*
+>> *(Juice (Red Flavor))*
+>> [Choice L2: Do not]
+>> Susie: "Heh, good idea. People put their mouth on those y'know."
+>> Susie: "What? What!? They do, right!?"
+[Branches Converge]
+Nice Cream Guy: "Wow, my co-worker seems so energetic lately!!"
+Nice Cream Guy: "I don't know what's happened, but...."
+Nice Cream Guy: "Seeing him happy makes me happy too!!"
+Nice Cream Guy: "Oh!!! A customer!! Would you like a blue soft-serve!?"
+Ice Wolf: "Double-Ice pizza... great!"
+Ice Wolf: "Ice Wolf, big customer!"
+Ice Wolf: "... Ice Wolf, maybe only customer."
+*(If talked to again:)*
+Ice Wolf: "Ice Wolf, thinks ICE-E is cute."
+Ice Wolf: "Ice Wolf, big fan..."
+
+[Scene: Obj Hometown Sans Store]
+*(Kris and Susie go to Sans's store.)*
+*[Sans's Store]*
+*(Upon entering the store, the camera pans right to the counter where Toriel is standing with Sans.)*
+Sans: "hey hey. forget something?"
+Toriel: "Why, er, yes. I think I left my eggs on the counter."
+Sans: "guess your memory's not what it's "cracked" up to be."
+Toriel: "Hee hee hee..."
+Toriel: "There is really egg on my face now, is there not?"
+Sans: "eh. you're egg-scused."
+Toriel: "Now it sounds as if you are egging me on."
+Sans: "egg on or egg off, i eggspect a lot from you."
+Toriel: "Well, I am eggceptional. Hee hee..."
+*(Toriel looks left and Sans turns right as Asgore hurriedly walks up to the counter.)*
+Asgore: "And don't forget me, your eggs-husband."
+*(A long, awkward pause follows. Sans turns up; Toriel turns to face Asgore.)*
+Toriel: "Err, hello, Asgore."
+Asgore: "Tori, I didn't expect to see you here, but, I..."
+Asgore: "I have some extra flowers, and I was wondering if..."
+Toriel: "Oh, I was just about to go, actually."
+Asgore: "Ah, haha, oh! Sure! Home is where the heart is! Haha!"
+*(Toriel walks down toward the exit as Asgore steps aside to let her pass, then faces down.)*
+Asgore: "Umm, so, when Asriel comes home..."
+*(Toriel stops and turns back.)*
+Toriel: "Yes, we should all discuss that together soon."
+Asgore: "Onkey donkey! Say hi to Kris for me!"
+Toriel: "Of course. Have a nice day."
+*(Toriel leaves the store. Sans turns back to face Asgore as Asgore steps up to the counter.)*
+Asgore: "..."
+Asgore: "You know what I want, bone man."
+Sans: "... yep."
+Sans: "free pickles."
+Asgore: "Why, thank you!"
+Asgore: "..."
+Asgore: "Can I ask?"
+Asgore: "What kind of flowers, do you think,"
+Asgore: "Would make her remember how she felt before?"
+Sans: "uhh..."
+Sans: "maybe you should talk to your plants about that."
+Asgore: "Haha! Don't worry. They're the first ones I asked!"
+Asgore: "They're such good listeners, you know. Flowers."
+Sans: "well, yeah. nothin' like a captive audience."
+Asgore: "Yes, haha. I even keep them in glass."
+Sans: "uh... like that movie."
+Asgore: "Yes. It's... It's very similar to that movie."
+Sans: "... well, have a good one."
+Asgore: "Haha! I'm trying!"
+*(Asgore walks out of the store. The camera pans back to Kris and Susie.)*
+Susie: "..."
+Susie: "Hey, Kris, uhh..."
+Susie: "Uhhh... nevermind."
+*(Inside the store, Kris can talk to the other shoppers.)*
+Milklooker: "Yea i'm tha sicko that looks at all the milks to find the best expiration date"
+Milklooker: "You got something about it?"
+*(If talked to again after watching the cutscene — flag 308 != 0:)*
+Milklooker: "Can your family not come in here when I'm looking at milk"
+*(If flag 308 == 0:)*
+Milklooker: "Don't talk to me unless you want to look at milk"
+*(Standing by the freezer:)*
+Tall Diamond NPC: "Sometimes the hoofed girl comes here,"
+Tall Diamond NPC: "Opens the freezer door..."
+Tall Diamond NPC: "Then stands in front of it, lost in thought."
+Tall Diamond NPC: "Guess she really likes the cold. Or waffles."
+*(Kris walks up to the counter and talks to Sans.)*
+Sans: "hey, what's up?"
+> [Choice L1: (Choose an option)]
+>> [Choice L2: Occupation]
+>> Susie: "Hey, you the boss around here?"
+>> Sans: "me? i'm just the janitor."
+>> Susie: "Then where's the cashier?"
+>> Sans: "cashier? we don't have one."
+>> Susie: "Then who do we buy stuff from!?"
+>> Sans: "me."
+>> Susie: "Then that makes you the cashier."
+>> Sans: "nope: i'm the janitor."
+>> Sans: "i'm just filling in."
+>> Susie: "Are there any other employees?"
+>> Sans: "nope."
+>> Susie: "Then why don't you hire someone else!?"
+>> Sans: "woah, you think i can afford that on a janitor's salary?"
+>> [Choice L2: See brother]
+>>> [Choice L3: First time (agreed in Ch1)]
+>>> Sans: "by the way. about my brother..."
+>>> Sans: "looks like you won't be able to meet him today."
+>>> Sans: "yeah, it's a bummer when things don't work out."
+>>> Sans: "sorry about that."
+>>> Sans: "i'm sure you'll meet him someday."
+>>> Sans: "maybe around when your brother comes home?"
+>>> [Choice L3: First time (did not mention in Ch1)]
+>>> Sans: "brother...?"
+>>> Sans: "what are you talking about?"
+>>> Sans: "..."
+>>> Sans: "... i don't have a brother."
+>>> Sans: "haha, just messin' with ya. i totally do."
+>>> Sans: "... though, to be honest..."
+>>> Sans: "i never mentioned him to you, did i?"
+>>> Sans: "... not gonna lie. a little weird you asked."
+>>> Sans: "i'd never let my brother hang out with a stranger."
+>>> Sans: "especially not alone, or in my house."
+>>> Sans: "that's way too irresponsible."
+>>> Sans: "try to have some self-awareness, ok?"
+>>> Sans: "meanwhile, i'll ask what his schedule is."
+>>> [Choice L3: Talked to again]
+>>> Sans: "sorry, kid. the brother thing's gonna have to wait."
+>>> Sans: "how long?"
+>>> Sans: "maybe a day... maybe another 2 years."
+>>> Sans: "who's keeping track at this point?"
+>> [Choice L2: Buy things]
+>> Sans: "hey. welcome to the convenience store."
+>> Sans: "you wanna buy something, put it in a basket and bring it here."
+>> Sans: "in case you didn't know what a store was."
+>> [Choice L2: Nothing]
+>> Sans: "take it easy."
+
+[Scene: Obj Hometown Alphys Bratty]
 *(Kris goes out and gives the candy to Alphys.)*
 Alphys: "H... huh? Kris? Do you have something for me?"
-[Player Choice: Give chocolate]
-Alphys: "H.. huh...? Kris...? What is that you're giving me...? A... a box of... heart shaped ch... chocolates? W-woah, Kris... I... ... What? It's from the... police? You mean sh.. SHE's giving me this... um... Un... Um... Get well soon? Gift? To my bike? A-and um, there's a note on this that says, "Open this and I'll arrest you, you little punk." Kris, I... I... Tell her I... uh, appreciate it?"
-*Choose an option*
-[Player Choice: Complain]
-Alphys: "C... complain? About what?"
-[Player Choice: Talk]
-Alphys: "K... Kris? D-did you need something...?"
-[Player Choice: About Police]
-Alphys: "Oh, U... Undyne? She's... she's great, isn't she? S-so strong, and... passionate... and... I... I'm glad she's looking out for me."
-[Player Choice: About School]
-Alphys: "Oh, school... Yeah, it's... it's tough. But I'm trying my best. For all of you."
-[Player Choice: See ya]
-Alphys: "Oh, how's your project going with, err... Susie? What? Y-you went to the LIBRARY!? Together!? With Noelle and Berdly!? Th-that's amazing, Kris!! And, you're not hurt or anything...? This has nothing to do with me, but the Teen Zone... Seems to have some... g-good anime reviews, you know? Not sure if you and the gang, were, Ch-checking that out as you studied? Next time you go you might want to... Casually bring that up, among your fellow teens. I... I know your dad liked Mew Mew 2 at least!! A-again, nothing to do with me!! Eheheh!!"
-*(Kris and Susie approach the graveyard.)*
-*[Graveyard]*
-Susie: "... So, uh, this is your idea of hanging out, Kris? Going to the graveyard? ... works for me I guess."
-*(They approach Gerson's grave. His son, Alvin, is standing there.)*
-Alvin: "Kris. Welcome. Did you seek something from me?"
-*Choose an option*
-[Player Choice: Gerson]
-Alvin: "It's been a few years since my father passed on... Fans of his famous book series, Lord of the Hammer... We still received condolences from them until just recently. A brave warrior... Kris, it is a shame you were not able to have him as a teacher. And, difficult for Ms. Alphys, as his replacement. Let us pray that the Angel will smile upon her."
-[Player Choice: Hammer]
-Alvin: "As per the ritual, a hammer is buried in the earth here. To symbolize his existence. To connect his spirit to the divine. Originally a smith by trade, he began writing history... And making his own. As a means to entertain his children. That such a story, created for such a simple purpose, Could blossom into such a large, wonderful, world-changing thing... That is the true miracle of creation, is it not? ... My father was blessed to have such a talent for writing."
-[Player Choice: Nothing]
-Alvin: "..."
-*(You heard Alvin mumbling to himself as you walked away.)*
-Alvin: "... were you proud of me, father...? And... is it right for this hammer to..."
+> [Choice L1: (Choose an option)]
+>> [Choice L2: Give chocolate]
+>> Alphys: "H.. huh...? Kris...? What is that you're giving me...? A... a box of... heart shaped ch... chocolates? W-woah, Kris... I... ... What? It's from the... police? You mean sh.. SHE's giving me this... um... Un... Um... Get well soon? Gift? To my bike? A-and um, there's a note on this that says, "Open this and I'll arrest you, you little punk." Kris, I... I... Tell her I... uh, appreciate it?"
+> [Choice L1: (Choose an option)]
+>> [Choice L2: Complain]
+>> Alphys: "C... complain? About what?"
+>> [Choice L2: Talk]
+>> Alphys: "K... Kris? D-did you need something...?"
+>> [Choice L2: About Police]
+>> Alphys: "Oh, U... Undyne? She's... she's great, isn't she? S-so strong, and... passionate... and... I... I'm glad she's looking out for me."
+>> [Choice L2: About School]
+>> Alphys: "Oh, school... Yeah, it's... it's tough. But I'm trying my best. For all of you."
+>> [Choice L2: See ya]
+>> Alphys: "Oh, how's your project going with, err... Susie? What? Y-you went to the LIBRARY!? Together!? With Noelle and Berdly!? Th-that's amazing, Kris!! And, you're not hurt or anything...? This has nothing to do with me, but the Teen Zone... Seems to have some... g-good anime reviews, you know? Not sure if you and the gang, were, Ch-checking that out as you studied? Next time you go you might want to... Casually bring that up, among your fellow teens. I... I know your dad liked Mew Mew 2 at least!! A-again, nothing to do with me!! Eheheh!!"
+[Branches Converge]
+*(Kris and Susie approach an alley where Bratty is sitting, plus Alphys's Alley — external dialogue msc 1037.)*
+*[Bratty's Alley]*
+*(First time talking to Bratty in the alley:)*
+Bratty: "(snicker, snicker)"
+Bratty: "Like, Lil Krissy, you hear? That, uh, guy at the pizza place?"
+Bratty: "God, what was his name? Pizzapants?"
+Bratty: "Heard he got, like, a SUPER hot girlfriend."
+Bratty: "What was her name? Like, uh...."
+Bratty: "Hahahah... haha... Pizza...rina? Hahahah."
+Bratty: "Anyway, what, did you like, wanna talk?"
+*(If talked to again:)*
+Bratty: "Lil Krissy. Come to visit me in my alley?"
+Bratty: "Hahaha. I'm a real alley-gator, aren't I~?"
+> [Choice L1: (Choose an option)]
+>> [Choice L2: Talk]
+>> Bratty: "Krissy, like, GUESS what?"
+>> Bratty: "Today I like, went to the beach to play my uke, and..."
+>> Bratty: "Like, guess who's ALREADY there?"
+>> Bratty: "That COPYCAT, playing the same song I wanted to play."
+>> Bratty: "Oh my god. Cat on the beach. Grody."
+>> Bratty: "Did she, like, get lost looking for the litter box?"
+>> Bratty: "So like, I try to like, play the same song, too..."
+>> Bratty: "To, you know, assert my ukelele dominance."
+>> Bratty: "And we end up, ugh - get this -"
+>> Bratty: "Playing the whole song. TOGETHER."
+>> Bratty: "Like, oh my god, who does this girl think she IS?"
+>> Bratty: "She thinks she can just, like, HARMONIZE with me!?"
+>> Bratty: "Ugh. I can't STAND her."
+>> [Choice L2: Susie]
+>> Bratty: "(OMG, it's, like, SO sweet you have a nasty dirty little friend.)"
+>> Bratty: "(But like... this is MY polluted alleyway? So like...)"
+>> Bratty: "(I think I might have to go to the mayor and get a traffic sign?)"
+>> Bratty: "(That says like, no plus-ones. Because, like... okay?)"
+>> [Choice L2: Don't]
+>> Bratty: "Oh, like, you, like, just like, like alleys?"
+>> Bratty: "Oh my god. Like, me too. I LOVE alleys."
+>> Bratty: "Like, don't even THINK you can like them as much as me."
+
+[Scene: Obj Hometown North Flowerking Lake]
+*(North Town)*
+Small Frog: "Ribbit, ribbit."
+Small Frog: "(I sometimes hear beautiful singing from that house over there.)"
+Small Frog: "(How eerie... could it be a ghost?)"
+*(If talked to again:)*
+Small Frog: "Ribbit."
+Small Frog: "(That would make sense. A ghost lives there.)"
+Bunny NPC: "My brother's too old to take for a walk anymore... hm..."
+Bunny NPC: "I'm aimless... wish I had someone to whip me into shape."
+Monster outside Flower King: "I wanted to buy flowers, but the store's closed."
+Monster outside Flower King: "The door around back's unlocked, but I don't think I should go in..."
+*(If talked to again:)*
+Monster outside Flower King: "I saw a bed through the back window... Wonder what the deal is."
+*[Flower King — Upstairs]*
+*(Kris enters through the back door of Flower King and checks the fridge and wedding photo upstairs.)*
+> [Choice L1: (Choose an option)]
+>> [Choice L2: Check the Fridge]
+>> *(If carrying an Egg from Ch2:)*
+>> *(All that's inside is a jar with a single pickle in it.)*
+>> *(...)*
+>> *(You put the Egg you were carrying inside, too...)*
+>> *(If two Eggs are already inside:)*
+>> *(There are two Eggs inside the fridge.)*
+>> *(If one Egg is already inside:)*
+>> *(All that's inside is a jar with a single pickle in it...)*
+>> *(... and, for some reason, a lone egg.)*
+>> *(You decide to pass.)*
+>> *(Default — no Eggs inside:)*
+>> *(All that's inside is a jar with a single pickle in it.)*
+>> *(You decide to pass.)*
+>> [Choice L2: Don't Look]
+>> *(You decide not to look.)*
+>> [Choice L2: Wedding Photo]
+>> *(A photo of your mother and father on their wedding day.)*
+>> *(She's holding a bouquet of seven flowers.)*
+>> *(A reindeer-looking monster stands nearby in a tuxedo.)*
+>> *(They all look happy.)*
+[Branches Converge]
+*[Lake — Onion]*
+*(Kris stands by the lake shore alone or at the water's edge.)*
+*(Depending on Ch1 flags, Onion greets Kris as Crisper or Hyper-Potato-Mouse.)*
+Onion: "... hey!!"
+Onion: "Crisper!!"
+Onion: "I missed you, y'hear!? Hahaha!! Missed you all day!!"
+Onion: "Didja miss... me?"
+> [Choice L1: (Choose an option)]
+>> [Choice L2: ♥ Yes]
+>> Onion: "Oh!!! I was missed!!!"
+>> Onion: "My existence!! Being acknowledged!!"
+>> Onion: "Feels good, y'hear!!"
+>> Onion: "..."
+>> Onion: "Y'hear... Y'hear closely for a second."
+>> Onion: "Y'hou're my friend. Right?"
+>> Onion: "As my friend... Do you wanna... y'hear a secret?"
+>> Onion: "..."
+>> Onion: "Sometimes... I hear a song at night."
+>> Onion: "Just a little piece of a song, y'hear."
+>> Onion: "It sounds like... it's coming from under the water. Deep."
+>> Onion: "..."
+>> Onion: "Do... Do you think...."
+>> Onion: "Someone's auditioning for my band!?"
+>> Onion: "Oh, I'm about to make another friend! I can feel it, y'hear!!"
+>> Onion: "..."
+>> Onion: "Do you wanna y'hear another secret...?"
+>> Onion: "..."
+>> Onion: "... I think..."
+>> Onion: "Maybe..."
+>> Onion: "..."
+>> Onion: "... I've heard that song before... coming from the sea."
+>> Onion: "The whole thing."
+>> Onion: "It's not a "new" song."
+>> Onion: "But... I can't remember... I can't... Can't remember, y'hear!"
+>> Onion: "I'm going to investigate, y'hear!"
+>> Onion: "Come back here tomorrow, y'hear!"
+>> Onion: "Onion is on the case!"
+>> Onion: "(That's my name, right?)"
+>> Onion: "See you, Kiss!"
+>> [Choice L2: No]
+>> *(Conversation ends silently.)*
 
 [Scene: Obj Home Final]
 *(Kris and Susie approach Kris's house.)*
 Susie: "... Kris, you going home?"
-[Player Choice: ♥ Not yet]
+> [Choice L1: ♥ Not yet]
+[Branches Converge]
 Susie: "Umm, sure, alright, yeah!"
 *(Susie follows Kris. They walk past Susie's house, Napstablook's house, Bratty's house, and return to Kris's house.)*
 Susie: "..."
@@ -3891,7 +4549,7 @@ Susie: "Well, if you're gonna MAKE me, I guess..."
 Susie: "Let's go."
 
 [Scene: Obj Ch2 Scene30B]
-*(Susie walks Kris home.)*
+*(Susie walks Kris home. Toriel steps out of the living room and greets them near the front door.)*
 Toriel: "Feel free to come in."
 Susie: "..."
 Toriel: "Oh, excuse me. I am Kris's mother, Toriel..."
@@ -3899,45 +4557,75 @@ Susie: "Y.. yes, Ma'am. I... remember."
 Toriel: "Oh, you do? And you are... Susie, are you not?"
 Susie: "H... huh? You, um... remember my name, too...?"
 Toriel: "Of course. Ms. Alphys is a good friend of mine."
+*(Toriel laughs cheerfully.)*
 Toriel: "She often talks about you!"
 Susie: "... umm, glad to hear it."
+*(Susie unslouches slightly, glancing awkwardly at Kris.)*
 Susie: "(Kris, the hell is Alphys saying about me!?)"
-Toriel: "Susie, why don't you wash your hands over there... Then we can make the pie together?"
+Toriel: "Susie, why don't you wash your hands over there..."
+*(Susie freezes and shakes nervously as Toriel turns back to her.)*
+Toriel: "Then we can make the pie together?"
 Susie: "Make it... together?"
 Susie: "Uhh... but I don't know how to..."
 Toriel: "Do not worry, I can teach you!"
 Susie: "... OK."
+*(Susie walks left toward the kitchen sink. Toriel turns to Kris.)*
 Toriel: "Kris, Susie seems like a nice girl."
 Toriel: "I am very happy you are friends with her, but..."
-Susie: "..."
+Toriel: "..."
 Toriel: "Kris, I... heard from Alphys, about her... behavior."
-Toriel: "If by any chance, she, er, influences you, er... Leave the chalk alone, alright???"
+Toriel: "If by any chance, she, er, influences you, er..."
+*(Toriel laughs again.)*
+Toriel: "Leave the chalk alone, alright???"
+*(Susie walks back from the kitchen sink.)*
 Susie: "Hands, uh... washed."
 Toriel: "Wonderful! Now we can..."
 Toriel: "Oh, Kris! How about YOU show Susie how to bake it?"
 Susie: "Kris!? You know how to make pie!?"
+*(Susie turns to Kris and playfully punches them on the shoulder.)*
 Susie: "The hell haven't you made ME any then, dumbass!!"
 Susie: "You pie-hoarding piece of -"
+*(Toriel laughs. Susie freezes and shakes nervously in embarrassment.)*
 Susie: "I mean, uhh... 'scuse me, Ma'am."
 Toriel: "Susie, you can just call me Toriel outside of school."
 Susie: "Oh okay sweet."
+*(Kris steps down toward the hallway.)*
 Toriel: "... huh? Kris? Oh, YOU need to wash your hands too?"
-Toriel: "Then, I suppose I shall teach Susie for now. Susie and I will start getting ready to make the pie!"
+Toriel: "Then, I suppose I shall teach Susie for now."
+Toriel: "Susie and I will start getting ready to make the pie!"
 Susie: "Uhhh, we will? Wait--!"
-Susie: "(Kris! This is not the time to sneak some chocolates!)"
+*(Toriel and Susie walk left into the kitchen. Kris is briefly able to walk around the hall before entering the bathroom.)*
+*(If Kris tries to walk up toward the kitchen counter:)*
+Toriel: "(Kris! This is not the time to sneak some chocolates!)"
 Susie: "(Kris, get me some at least.)"
+*(If Kris tries to walk right back into the living room:)*
 Susie: "(The hell are you leaving me here with your mom!?)"
 Susie: "(Is this like a... what's it called? An introvert thing?)"
 
 [Scene: Obj Ch2 Scene31]
-Susie: "It started to run."
-Susie: "It's making a lot of noise."
+*(Kris walks into the bathroom and checks the sink.)*
+*(It's the bathroom sink.)*
+*(Will you run the tap?)*
+> [Choice L1: (Choose an option)]
+>> [Choice L2: ♥ Yes]
+>> *(Kris turns on the tap. Water begins roaring out of the faucet.)*
+>> [Choice L2: No]
+>> *(Then the tap will be waiting until you choose to run it.)*
+[Branches Converge]
+*(It started to run.)*
+*(It's making a lot of noise.)*
+*(Kris shudders violently, then reaches into their chest and tears out their SOUL. Moving toward the under-sink cabinet, Kris opens the door, shoves the SOUL inside, and slams the cabinet shut.)*
+*(Stumbling slowly across the bathroom floor without their SOUL, Kris reaches the window, raises the sash, and climbs outside into the night.)*
+*(Meanwhile, muffled voices drift from the kitchen as Toriel and Susie bake the pie.)*
 Toriel: "Well, let us get the flour."
 Susie: "So, that's... this bag? And you just..."
 Susie: "... oops."
-Toriel: "Hee hee hee! Susie, you have flour on your nose! Uh, I meant to do that. Thought you would stop to "smell the flour," eh?"
+Toriel: "Hee hee hee! Susie, you have flour on your nose!"
+Susie: "Uh, I meant to do that."
+Toriel: "Thought you would stop to "smell the flour," eh?"
 Susie: "Hahaha, ughhh - ACHOO! C'mon!!!"
 Toriel: "Now, onto the next part..."
+*(A quiet pause passes in the kitchen.)*
 Susie: "... so, where the he-- uh, HECK, is Kris?"
 Toriel: "Oh, Kris, er... does this sometimes."
 Susie: "Well they should hurry. I'm getting sleepy."
@@ -3946,44 +4634,127 @@ Susie: "Huh...? What?"
 Toriel: "They would call her... A "Snoozie!""
 Susie: "Uhh... haha. Then..."
 Susie: "Then I guess you'd be, uh... "Snoriel?""
-Toriel: "HAHAHA!! Hahaha!! Snoriel!!! Snoozy and Snoriel!!!"
+Toriel: "HAHAHA!! Hahaha!! Snoriel!!!"
+Toriel: "Snoozy and Snoriel!!!"
 Susie: "Uhh, heheh, you... really liked that one, huh?"
 Toriel: "Wasn't it funny?"
-Susie: "Toriel???"
-Toriel: "... Alright, where the HELL is Kris? The pie is nearly done..."
+*(Another long pause passes before Toriel suddenly drops the cheerful tone. Susie stares at her in shock: "Toriel???")*
+Toriel: "... Alright, where the HELL is Kris?"
+Toriel: "The pie is nearly done..."
 Toriel: "Oh, the sugar! Wait here a moment, I left it in the car!"
 Susie: "OK!"
+*(Toriel heads outside toward the car. Moments later, Kris leaps back in through the bathroom window, landing hard on the floor. Stumbling back over to the running sink, Kris washes and dries their hands, turning the faucet off. Kris opens the cabinet under the sink, pulls their SOUL back out, and forces it into their chest.)*
 
 [Scene: Obj Ch2 Scene32]
-Toriel: "Hey Kris, hurry up next time. We're already almost done..."
-Susie: "..."
+*(Kris exits the bathroom and walks over to the kitchen, where Susie is waiting alone.)*
+Susie: "Hey Kris, hurry up next time."
+Susie: "We're already almost done..."
+*(The front door shuts. Toriel walks in from outside looking deeply unsettled and unhappy.)*
+Toriel: "..."
 Susie: "So what's next?"
-Susie: "Oh, err, the pie..."
-Toriel: "We already worked quite hard, have we not? How about we finish it later?"
+Toriel: "Oh, err, the pie..."
+Toriel: "We already worked quite hard, have we not?"
+Toriel: "How about we finish it later?"
 Susie: "... Umm, OK!"
 Susie: "Then... uh... guess I'll walk home...?"
 Toriel: "Oh, no, no, there's no need to do that!"
-Toriel: "Oh, actually! Susie, would you like to stay over?"
-Susie: "Huh?! I mean, umm... if it's OK, then..."
+Toriel: "Oh, actually!"
+Toriel: "Susie, would you like to stay over?"
+Susie: "Huh?!"
+Susie: "I mean, umm... if it's OK, then..."
 Toriel: "Here, look at this!"
+*(Toriel leads Kris and Susie over into the living room in front of the couch.)*
 Toriel: "Our couch is used to being used as a bed!"
 Toriel: "It's not perfect, but we could all sleep out here!"
 Susie: "That... sounds good to me! Yeah!"
 Toriel: "Splendid! I will make sure everything is in order."
 Toriel: "Just... call your parents, will you not?"
 Susie: "Yeah, of course!"
-*(Susie pretended the call)*
-Susie: "So what the hell, a sleepover?  Damn, I haven't had one of those in forever, heh..."
+*(Toriel walks left into the kitchen. Susie walks over to the landline phone and pretends to make a call, then trots back toward the couch.)*
+Susie: "So what the hell, a sleepover?"
+Susie: "Damn, I haven't had one of those in forever, heh..."
+*(Susie leaps backward onto the couch with a heavy thud.)*
 Susie: "(Hey, Kris, it's not like someone has to tell you to sit, right!?)"
-Susie: "There, chill out for a sec! So now what?"
-Susie: "I got it! Maybe... between... the pillows... here? There! Knew I'd find the remote in there! You can always find good stuff wedged in the couch. Jeez, it's dusty. When'd you last use this thing?"
-Susie: "Heheheh! *Now lemme just... get comfortable, here, and... There!... Well, who cares! Let's just watch TV! So what are we gonna marathon tonight? Blood Crushers 3? Hell Busters? Invasion of the Cat Petters? Heh, maybe ICE-E The Movie's more your speed, huh, Kris? HAHAHAHA!!! HAHAHAHA!!! Hahahaha... haha... ha..."
-*(Kris and Susie watch TV.)*
-Susie: "It's been a good day, huh, Kris? You, Ralsei, Lancer, everyone... It's... just cool hanging out together, right? ... that's why, y'know... Don't you think we should... Try to have them come to OUR world?"
-Susie: "Now THIS is something we can MARATHON! Are you READY Kris? For 12 hours of building-bashing, car-crunching action!? 'cause we are LOCKED IN. Got it? I better not see you move until your eyes are bloodshot!"
-Susie: "Heheheh! *Now lemme just... get comfortable, here, and... There!"
+*(Kris walks over and sits down on the left side of the couch.)*
+Susie: "There, chill out for a sec!"
+Susie: "So now what?"
+Susie: "I got it!"
+*(Susie reaches down and digs between the couch cushions.)*
+Susie: "Maybe... between... the pillows... here?"
+Susie: "There! Knew I'd find the remote in there!"
+Susie: "You can always find good stuff wedged in the couch."
+Susie: "Jeez, it's dusty. When'd you last use this thing?"
+Susie: "... Well, who cares! Let's just watch TV!"
+*(Susie clicks the remote, turning on the TV to a cooking show.)*
+Susie: "So what are we gonna marathon tonight?"
+Susie: "Blood Crushers 3? Hell Busters? Invasion of the Cat Petters?"
+*(Susie flips the channel to the weather forecast and turns toward Kris, laughing.)*
+Susie: "Heh, maybe ICE-E The Movie's more your speed, huh, Kris?"
+Susie: "HAHAHAHA!!! HAHAHAHA!!!"
+Susie: "Hahahaha... haha... ha..."
+Susie: "Heh."
+Susie: "It's been a good day, huh, Kris?"
+Susie: "You, Ralsei, Lancer, everyone..."
+Susie: "It's... just cool hanging out together, right?"
+Susie: "... that's why, y'know... Don't you think we should..."
+Susie: "Try to have them come to OUR world?"
+Susie: "C'mon, think about how much better it would be!"
+Susie: "Ralsei could do our homework... Lancer could live under your bed..."
+Susie: "We could all walk to school together..."
+Susie: "It'd... be perfect, y'know?"
+Susie: "I mean, we'd be unstoppable, is what I'm saying."
+> [Choice L1: (Choose an option)]
+>> [Choice L2: Seems a little far fetched]
+>> Susie: "What?! C'mon, it'd be easy!"
+>> Susie: "Ralsei looks like your mom, right?"
+>> Susie: "Just say he's a long lost cousin! It'd be easy!"
+>> Susie: "Lancer can even make him a fake mustache!"
+>> [Choice L2: Yeah let's do it]
+>> Susie: "Yeah, that's the attitude!"
+>> Susie: "Ugh, what if Ralsei became a teacher's pet, though?"
+>> Susie: "Or, not if. Just feels like a matter of time, honestly."
+>> Susie: "Well, whatever. As long as he brings ME an apple, too."
+>> Susie: "..."
+>> Susie: "What? Apple shampoo? No, I didn't drink any of that."
+[Branches Converge]
+Susie: "... Well, whatever, let's just get back to watching."
+*(Susie changes the channel back to the cooking show and watches quietly for a while.)*
+Susie: "So the festival is coming up, right?"
+Susie: "That thing where the town becomes... a carnival."
+Susie: "Stupid, right?"
+Susie: "But say you had to, uh, take someone."
+Susie: "Noelle... or Ralsei?"
+> [Choice L1: (Choose an option)]
+>> [Choice L2: Noelle / Ralsei]
+>> Susie: "What!? Why are you saying it so confused?"
+>> Susie: "It's not like I meant anything weird."
+>> Susie: "You know what, forget it."
+>> [Choice L2: You]
+>> Susie: "H.. huh?"
+>> Susie: "Way to dodge the question, dumbass!!"
+>> Susie: "... I mean, if I went, obviously you'd be there too."
+>> Susie: "That goes without saying, right?"
+>> [Choice L2: ...]
+>> Susie: "What!? I was just joking!!"
+>> Susie: "You don't have to stare at me like a weirdo!"
+[Branches Converge]
+Susie: "... Look, let's just go back to watching TV!"
+*(Susie flips the channel to a giant monster movie.)*
+Susie: "Now this is what I'm talking about!"
+Susie: "A giant monster movie special!"
+Susie: "(Always liked them better than the giant human movies.)"
+Susie: "Now THIS is something we can MARATHON!"
+Susie: "Are you READY Kris?"
+Susie: "For 12 hours of building-bashing, car-crunching action!?"
+Susie: "'cause we are LOCKED IN. Got it?"
+Susie: "I better not see you move until your eyes are bloodshot!"
+Susie: "Heheheh!"
+Susie: "Now lemme just... get comfortable, here, and..."
+Susie: "There!"
+*(Susie settles into the couch and starts snoring.)*
 *(... Susie fell asleep.)*
-*(Toriel calling a police mid-night.)*
+*(Kris lies back and falls asleep on the couch as the living room dims.)*
+*(Later that night, Toriel speaks quietly on the kitchen phone, visibly distressed.)*
 Toriel: "Officer...? Officer...?"
 Toriel: "Thank goodness, I finally got through..."
 Toriel: "I thought I saw someone prowling around outside..."
@@ -3991,5 +4762,10 @@ Toriel: "And when I checked our car--"
 Toriel: "The tires... looked like they'd been <span class="R">slashed</span>."
 Toriel: "Officer, if you could please come over..."
 Toriel: "You will? Soon? Thank you..."
+*(Toriel walks over into the living room and looks down at Kris and Susie on the couch.)*
 Toriel: "... they're already asleep..."
-*(In the middle of the night, Kris gets up. Their body moves on its own. They walk to the center of the living room. With a single, decisive motion, they plunge their knife into the floor. A geyser of darkness erupts, consuming the room. The TV's screen flickers to life, displaying a wide, manic smile.)*
+*(Toriel returns to Chairiel to read, and eventually falls asleep in the chair as the room plunges into darkness.)*
+*(In the middle of the night, Kris sits up on the couch, tears their SOUL out of their chest, and stuffs it deep between the couch cushions.)*
+*(Moving stiffly without their SOUL, Kris creeps over to the front door and leaves it unlocked/ajar. Next, they walk over to the television and switch it on to glowing static. Passing quietly behind the sleeping Susie, Kris steps to the center of the living room, draws a knife, and plunges it straight into the floor.)*
+*(A massive geyser of darkness and smoke erupts, flashing across the sleeping faces of Susie and Toriel.)*
+*((As the dark smoke fills the room, Kris stumbles back over to the couch, pulls their SOUL back out from between the cushions, shoves it into their chest, and lies back down. Through the thickening darkness, the television screen shifts from static into a wide, sinister smile.) </Combined_Deltarune_Chapter_2_Sleepover_Susie_(ALL_Routes)>)*
