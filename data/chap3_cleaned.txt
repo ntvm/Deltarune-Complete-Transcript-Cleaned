@@ -12,10 +12,11 @@ RRG 3: "36:43"
 
 [Scene: Obj Name Entry]
 *ENTER YOUR OWN NAME.*
-[Player Choice: KRIS]
+> [Choice L1: KRIS]
+[Branches Converge]
 *THIS IS YOUR NAME.*
 *KRIS*
-[Player Choice: NO / ♥ YES]
+> [Choice L1: NO / ♥ YES]
 
 [Scene: Obj Darkworld Wakeup]
 Susie: "H..."
@@ -324,10 +325,11 @@ Mr. Tenna (viewer): "Quiz vortex! Watch out!"
 *(Kris, Susie, and Ralsei are back on the game show stage at their podiums. A question appears on the big screen.)*
 *[Quiz Screen]*
 *WHAT TIME IS IT RIGHT NOW?*
-[Player Choice: ♥ TV-THIRTY!]
-[Player Choice: TV TIME!!!]
-[Player Choice: PAST MIDNIGHT]
-[Player Choice: WEDNESDAY]
+> [Choice L1: ♥ TV-THIRTY!]
+> [Choice L1: TV TIME!!!]
+> [Choice L1: PAST MIDNIGHT]
+> [Choice L1: WEDNESDAY]
+[Branches Converge]
 Susie: "Uhhh..."
 *(The player selects "TV TIME!!!".)*
 Mr. Tenna: "THAT'S EXACTLY RIGHT FOLKS!!! Way to start this quiz with a BANG!"
@@ -335,10 +337,11 @@ Mr. Tenna: "Next question!"
 *(The next question appears on the screen with a Ralsei plush toy and a "$32" price tag.)*
 *[Quiz Screen]*
 *BRAND A VALUES THIS RALSEI AT $$! WHAT'S THE TRUE VALUE!?*
-[Player Choice: HIGHER]
-[Player Choice: LOWER]
-[Player Choice: ♥ PRICELESS]
-[Player Choice: $32.00 MSRP]
+> [Choice L1: HIGHER]
+> [Choice L1: LOWER]
+> [Choice L1: ♥ PRICELESS]
+> [Choice L1: $32.00 MSRP]
+[Branches Converge]
 Susie: "Free if you steal it."
 Ralsei: "My... value...?"
 *(The player selects "PRICELESS".)*
@@ -346,10 +349,11 @@ Mr. Tenna: "That's right! This little guy costs $32!"
 Mr. Tenna: "Next question!"
 *[Quiz Screen]*
 *WHAT'S KRIS'S FAVORITE FOOD?*
-[Player Choice: CHOCOLATE]
-[Player Choice: ♥ PIE]
-[Player Choice: SALSA]
-[Player Choice: JAM]
+> [Choice L1: CHOCOLATE]
+> [Choice L1: ♥ PIE]
+> [Choice L1: SALSA]
+> [Choice L1: JAM]
+[Branches Converge]
 SYSTEM: [NOTE: On the Normal Route, Kris deliberately coughs to hint at the correct answer ("PIE") to the player. On the Weird Route (Snowgrave), Kris stays completely silent and refuses to give any hint.]
 Susie: "Uhh..."
 Susie: "Uhh, well, you'd know."
@@ -362,7 +366,7 @@ Mr. Tenna: "Right in front of the TV!! Right in front of ME!!"
 Mr. Tenna: "Anyway, onto the results!!"
 *[Results Screen]*
 *Results*
-*Score tally: Kris and Ralsei get points, Susie does not.*
+*(Score tally: Kris and Ralsei get points, Susie does not.)*
 *BONUS +150*
 *DECENT!!!*
 *(The scene returns to the 8-bit game.)*
@@ -394,8 +398,8 @@ Mr. Tenna: "For best "results", take no damage, win fast, and get gobs of TP!!!"
 Mr. Tenna: "It's a battle scene! Win hard and fast for extra points!"
 *[Battle Text]*
 *Shadowguy appeared!*
-*[ACT Menu]** Check / Boogie / Sharpshoot / Useless analysis / Light 'em up*
-*Dance, don't get hit!*
+*[ACT Menu] Check / Boogie / Sharpshoot / Useless analysis / Light 'em up*
+*(Dance, don't get hit!)*
 *Kris uses ACT -> Boogie.*
 *Kris boogies past bullets!*
 *SHADOWGUY gains mercy until you get hit!*
@@ -404,7 +408,7 @@ Mr. Tenna: "Boo boo for bozos!"
 *What will our heroes do next!?*
 *Kris uses ACT -> Sharpshoot.*
 *Everyone gets ready to knock the enemies' socks off!*
-*[Minigame]** Aim with arrows and Fire with [Y]! AMMO 30x*
+*[Minigame] Aim with arrows and Fire with [Y]! AMMO 30x*
 *The player shoots down all enemies.*
 *Shadowguy attacks. Kris dodges.*
 Mr. Tenna: "Wow!! Our heroes are grazing like goats!!!"
@@ -417,7 +421,7 @@ Mr. Tenna: "Wow!! A spare!!!"
 *What will our heroes do next!?*
 *Kris uses ACT -> Sharpshoot.*
 *Everyone gets ready to knock the enemies' hats off!*
-*[Minigame]** Aim with arrows and Fire with [Y]! AMMO 30x*
+*[Minigame] Aim with arrows and Fire with [Y]! AMMO 30x*
 *The player shoots the hats off all enemies.*
 *Enemies attack. Kris dodges.*
 Mr. Tenna: "Don't adjust your set!! This battle is real, folks!!"
@@ -428,7 +432,7 @@ Mr. Tenna: "Don't adjust your set!! Kris is BLUE, AND FIGHTING AGAIN!"
 *Ralsei spared Shadowguy!*
 *You Won!*
 *Got 0 EXP and 300 D$.*
-*RECRUIT 5/25*
+*(RECRUIT 5/25)*
 
 [Scene: Obj Tvworld Desert Game 2]
 *(The scene returns to the 8-bit game. The battle results appear on screen.)*
@@ -527,28 +531,31 @@ Sphinx: "WITH THE SUNNY MOON REFLECTED IN THE WATER"
 Sphinx: "THIS IS THE PERFECT FORECAST FOR LOVE!"
 *(A quiz begins.)*
 Mr. Tenna: "WHAT TIME IS IT RIGHT NOW?"
-[Player Choice: TV-THIRTY!!]
-[Player Choice: ♥ TV-TIME!!!]
-[Player Choice: PAST MIDNIGHT]
-[Player Choice: WEDNESDAY]
+> [Choice L1: TV-THIRTY!!]
+> [Choice L1: ♥ TV-TIME!!!]
+> [Choice L1: PAST MIDNIGHT]
+> [Choice L1: WEDNESDAY]
+[Branches Converge]
 Mr. Tenna: "THAT'S EXACTLY RIGHT FOLKS!!! Way to start this quiz with a BANG!"
 Mr. Tenna: "Next question!"
 Mr. Tenna: "BRAND A VALUES THIS RALSEI AT $$! WHAT'S THE TRUE VALUE!?"
 Susie (viewer): "Free if you steal it."
 Ralsei (viewer): "My... value...?"
-[Player Choice: HIGHER]
-[Player Choice: LOWER]
-[Player Choice: ♥ PRICELESS]
-[Player Choice: $32.00 MSRP]
+> [Choice L1: HIGHER]
+> [Choice L1: LOWER]
+> [Choice L1: ♥ PRICELESS]
+> [Choice L1: $32.00 MSRP]
+[Branches Converge]
 Mr. Tenna: "That's right! This little guy costs $32!"
 Mr. Tenna: "Next question!"
 Mr. Tenna: "WHAT'S KRIS'S FAVORITE FOOD?"
 Susie (viewer): "Uhh..."
 Susie (viewer): "Uhh, well, you'd know."
-[Player Choice: ♥ CHOCOLATE]
-[Player Choice: PIE]
-[Player Choice: SALSA]
-[Player Choice: JAM]
+> [Choice L1: ♥ CHOCOLATE]
+> [Choice L1: PIE]
+> [Choice L1: SALSA]
+> [Choice L1: JAM]
+[Branches Converge]
 Susie (viewer): "Heh, how'd you mess THAT up?"
 Ralsei (viewer): "... Kris? Haha... Kris, you know that's not right!"
 Mr. Tenna: "Pie! You loved pie, didn't you? With the family!"
@@ -672,21 +679,24 @@ Sphinx: "IT'S A QUIZ TO THE DEATH!"
 Mr. Tenna: "APPARENTLY YOU MADE THIS AWFUL THING. EXCEPT FOR.. WHAT?"
 *(A picture of the Thrash Machine from Chapter 1 is shown.)*
 Susie (viewer): "I dunno. I didn't make this."
-[Player Choice: ♥ HEAD]
-[Player Choice: BODY]
-[Player Choice: LEGS]
-[Player Choice: IT'S ACCURATE]
+> [Choice L1: ♥ HEAD]
+> [Choice L1: BODY]
+> [Choice L1: LEGS]
+> [Choice L1: IT'S ACCURATE]
+[Branches Converge]
 Mr. Tenna: "WHAT'S THE NAME OF THIS AWFUL GUY?"
 *(A picture of a Pippin is shown.)*
-[Player Choice: PIPPS]
-[Player Choice: DICER]
-[Player Choice: TOYLET]
-[Player Choice: ♥ PIPPINS]
+> [Choice L1: PIPPS]
+> [Choice L1: DICER]
+> [Choice L1: TOYLET]
+> [Choice L1: ♥ PIPPINS]
+[Branches Converge]
 Mr. Tenna: "WHAT WAS ASRIEL'S FAVORITE CHARACTER IN SMASHING FIGHTERS?"
-[Player Choice: ♥ SWORD MAGICIAN]
-[Player Choice: BIG PENGUIN]
-[Player Choice: PURPLE DRAGON]
-[Player Choice: GREEN LIZARD]
+> [Choice L1: ♥ SWORD MAGICIAN]
+> [Choice L1: BIG PENGUIN]
+> [Choice L1: PURPLE DRAGON]
+> [Choice L1: GREEN LIZARD]
+[Branches Converge]
 Mr. Tenna: "That's right, Kris!"
 Mr. Tenna: "He got embarrassed about liking the green dinosaur..."
 Mr. Tenna: "...and switched to being a big fan of the fiery magician girl!"
@@ -833,7 +843,8 @@ Mr. Tenna (viewer): "Behold... The door to... the physical challenge!!!"
 Pink TV Guy: "BEYOND THIS DOOR LIES THE PHYSICAL CHALLENGE."
 Pink TV Guy: "A GRUELING ENCOUNTER THAT WILL TEST ALL OF YOUR SKILLS."
 Pink TV Guy: "ARE YOU PREPARED... FOR THE WORST?"
-[Player Choice: ♥ YES / LET ME THINK]
+> [Choice L1: ♥ YES / LET ME THINK]
+[Branches Converge]
 Mr. Tenna (viewer): "And so, our contestants... have spoken..."
 Mr. Tenna (viewer): "What may be their final words!!?"
 Mr. Tenna (viewer): "Kids, cover your parents' eyes!!"
@@ -855,7 +866,8 @@ Mr. Tenna: ""Darn!! I overcooked the water!!""
 Mr. Tenna: ""Oops!! No!! I keep breaking the eggs!! Oops!!""
 Mr. Tenna: "AHAHAHA!! Hahaha!! That sure was FUN, wasn't it?"
 Mr. Tenna: "Now, are you ready or what!?"
-[Player Choice: ♥ Instructions please / Let's go]
+> [Choice L1: ♥ Instructions please / Let's go]
+[Branches Converge]
 Mr. Tenna: "THAT's what I like to hear!"
 Mr. Tenna: "Now get those pans over easy, or these eggs are gonna be TOUGH!"
 Mr. Tenna: "IT'S!! TV!! TIME!!!"
@@ -867,7 +879,7 @@ Mr. Tenna: "IT'S!! TV!! TIME!!!"
 SCORE: "0"
 POPULARITY: "★★★★★"
 TIME: "97"
-(A): "Throw (B): Jump"
+*((A): Throw (B): Jump)*
 *(Kris successfully catches milk, eggs, bowls.)*
 *[On-screen text]*
 *SPECIAL GUEST!*
@@ -963,7 +975,8 @@ BLUE LV 3 13: "03:03"
 Susie: "Wanna play, Ralsei? It's got racin"
 Ralsei: "M... me? No, I'd rather just watch you two!"
 Susie: "Fine. Kris, let's go!"
-[Player Choice: ♥ Play / Don't play]
+> [Choice L1: ♥ Play / Don't play]
+[Branches Converge]
 *(Kris and Susie sit down to play a racing minigame.)*
 *(A racetrack appears on the screen. Kris's car (blue) and Susie's car (purple) compete. Kris loses.)*
 Susie: "Man, it's like you're not even looking at the screen."
@@ -978,7 +991,8 @@ Susie: "Nah, I'm like good."
 Susie: "Wanna play, Ralsei? It's got racin"
 Ralsei: "M... me? No, I'd rather just watch you two!"
 Susie: "Fine. Kris, let's go!"
-[Player Choice: ♥ Play / Don't play]
+> [Choice L1: ♥ Play / Don't play]
+[Branches Converge]
 *(Kris and Susie play racing again. Kris loses several more times.)*
 Susie: "Man, it's like you're not even looking at the screen."
 Susie: "Nah, I'm like good."
@@ -986,7 +1000,8 @@ Susie: "Nah, I'm like good."
 Elnina: "Why are they being so dramatic? They only got second."
 Elnina: "Oh, you three! It's me, Elnina! I've never felt more moisturized!"
 Elnina: "The single life's never felt this cool and collected! Ask me about anything!"
-[Player Choice: ♥ Lanino / Nothing]
+> [Choice L1: ♥ Lanino / Nothing]
+[Branches Converge]
 Elnina: "Oh, Lanino? Well..."
 Elnina: "My Sunshine is GONE!!! My brilliant SUNSHINE!!!"
 *(Elnina transforms into a giant crying cloud that hovers over the couch and rains on it.)*
@@ -995,7 +1010,8 @@ Elnina: "The nighttime... the DAYTIME..."
 Elnina: "I saw a big wheel of cheese and..."
 Elnina: "I THOUGHT IT WAS HIS FACE!!!"
 Elnina: "Without him to balance me, my only forecast is rain... running down my face."
-[Player Choice: You're strong and independent / ♥ Your forecast is love]
+> [Choice L1: You're strong and independent / ♥ Your forecast is love]
+[Branches Converge]
 Elnina: "That's... that's right! Weather girls are the wave... aren't they!?"
 Elnina: "A cool cloud never stays alone in the sky for long! Heheh!"
 Elnina: "Thanks, Kris! You're a real cucumber, you know? Umm, not a cool one, but..."
@@ -1003,13 +1019,15 @@ Elnina: "Thanks, Kris! You're a real cucumber, you know? Umm, not a cool one, bu
 Ramb: "Oi, Kris, luv! It's me, Ramb! You and your brother took me home from the Library, remember?"
 Ramb: "How're they all? Queen still bossy? Swatch still got a mohawk? And that salesman..."
 Ramb: "Right, the store, the store! If you want anything, just use your POINTS!"
-[Player Choice: ♥ Nothing else / Buy something / Talk more]
+> [Choice L1: ♥ Nothing else / Buy something / Talk more]
+[Branches Converge]
 Ramb: "Time flies... Seems like just yesterday you and that girl had everyone here lined up."
 Ramb: "Queen on her side, King on your side, Tenna in back... Oh, it was chaos, CHAOS!"
 Ramb: "Heh, only kids like you two would take a laptop home just to play make believe."
 Ramb: "... how is she, Kris? Are you two...? Well, it's alright. Everyone changes. 'cept us."
 Ramb: "Kris, luv! If you've got POINTS, we've got ITEMS!"
-[Player Choice: ♥ Buy something / Nothing else / Talk more]
+> [Choice L1: ♥ Buy something / Nothing else / Talk more]
+[Branches Converge]
 Ramb: "You want to buy something using your POINTS? That's lovely, Kris."
 Ramb: "Gotta use that vending machine though. Tenna doesn't like us... touching the POINTS."
 *(Kris approaches the vending machine.)*
@@ -1019,17 +1037,18 @@ Ramb: "You wanna talk more? Shh! Let's do it in the dressing room."
 *(Kris interacts with the vending machine.)*
 *POINTS to ITEMS!*
 *Use the vending machine?*
-[Player Choice: ♥ Buy / Don't Buy]
+> [Choice L1: ♥ Buy / Don't Buy]
+[Branches Converge]
 *It's a vending machine.*
 *The vending machine did not respond.*
 Susie: "You don't get money for sticking stuff in the machine, dumbass!"
 Susie: "That's like the first thing ANYONE tries."
 *It's a vending machine.*
 *[Vending Machine - Buy Menu]*
-*TVDinner** (60 PTs) - ITEM. Even non-TVs can eat it. HP+100*
-*DeluxeDinner** (120 PTs) - ITEM. Classy meal for big shots. HP+140*
-*LodeStone** (60 PTs) - ARMOR. Gain more TP from bullets.*
-*GingerGuard** (111 PTs) - ARMOR. Fragrant armor.*
+*TVDinner (60 PTs) - ITEM. Even non-TVs can eat it. HP+100*
+*DeluxeDinner (120 PTs) - ITEM. Classy meal for big shots. HP+140*
+*LodeStone (60 PTs) - ARMOR. Gain more TP from bullets.*
+*GingerGuard (111 PTs) - ARMOR. Fragrant armor.*
 *Exit*
 *(The player buys a TVDinner and a DeluxeDinner.)*
 *(Item placed in STORAGE.)*
@@ -1055,10 +1074,10 @@ Pippin: "Hey Kris, remember the Flying Aces? ... Well, me neither..."
 *It's a vending machine.*
 *There's a black and white animation cel of Tenna on it.*
 *[Vending Machine - Buy Menu]*
-*ToxicAxe** (80 PTs) - WEAPON. Smelly weapon.*
-*SaberScarf** (80 PTs) - WEAPON. Tsun-type armaments.*
-*FlexScarf** (80 PTs) - WEAPON. Weaklings can flex too.*
-*TVSlop** (30 PTs) - ITEM. Full of nutrient. HP+80*
+*ToxicAxe (80 PTs) - WEAPON. Smelly weapon.*
+*SaberScarf (80 PTs) - WEAPON. Tsun-type armaments.*
+*FlexScarf (80 PTs) - WEAPON. Weaklings can flex too.*
+*TVSlop (30 PTs) - ITEM. Full of nutrient. HP+80*
 *Exit*
 *(Kris exits the menu. The team moves on and enters the rewards room.)*
 
@@ -1110,7 +1129,8 @@ Susie: "Anyway, let's go!"
 Ralsei: "W-wait."
 Ralsei: "Kris, maybe we should let Susie go..."
 Ralsei: "And just watch from here...?"
-[Player Choice: ♥ See what Susie's doing / Let's just chill dude]
+> [Choice L1: ♥ See what Susie's doing / Let's just chill dude]
+[Branches Converge]
 Ralsei: "Then, let's close our eyes and think about what she's doing now..."
 *(The screen darkens. The scene shifts to the stage where Susie is talking to Mr. Tenna.)*
 Mr. Tenna: "... located... in the purple cliffs? Perfect! Don't waste any time."
@@ -1151,11 +1171,13 @@ Mr. Tenna: "It was GREAT talking to you, Susie!! Good luck out there!!"
 Susie: "Uhh, yeah! Later!"
 *(The scene returns to Kris and Ralsei. Susie joins them. The "GAME" sign above the door becomes multicolored.)*
 Susie: "So what the hell were you two doing?"
-[Player Choice: Talking / ♥ Trying to close eyes and think about Susie]
+> [Choice L1: Talking / ♥ Trying to close eyes and think about Susie]
+[Branches Converge]
 Susie: "... uh, okay. Weirdos."
 Susie: "You know, I thought he was a weirdo at first, but..."
 Susie: "Tenna's not such a bad guy, y'know, Kris...? Just kinda lonely."
-[Player Choice: ♥ He's fun / He sucks]
+> [Choice L1: ♥ He's fun / He sucks]
+[Branches Converge]
 Susie: "(Right? I knew you were actually having fun, too.)"
 *(Kris approaches Rouxls.)*
 Rouxls Kaard: "Who be-eth, who be-eth?"
@@ -1199,12 +1221,14 @@ Ramb: "Freedom's just a thing for big shots."
 *The controllers and system are all locked up dentist-office-style.*
 *(Kris approaches a controller that has fallen on the floor.)*
 *...? Seems there's a controller fallen on the ground.*
-[Player Choice: ♥ Pick it up / Don't pick it up]
+> [Choice L1: ♥ Pick it up / Don't pick it up]
+[Branches Converge]
 *ODDCONTROLLER was added to your KEY ITEMS.*
 *(Kris uses the ODDCONTROLLER on the game system.)*
 *Looks like a game console.*
 *Play it?*
-[Player Choice: ♥ Yes / No]
+> [Choice L1: ♥ Yes / No]
+[Branches Converge]
 *(The TV screen turns on. The "Mantle!" title card appears, then a blue screen with "NO CONTROLLER", then static. A red heart appears.)*
 *(An 8-bit minigame in the style of The Legend of Zelda - Mantle begins.)*
 *(The player controls a blue sprite of Kris, which has just layered over a red SOUL. At first, the player is helpless, wandering the map in search of a sword and eventually stumbling upon a hatch. The sword is found. First, Kris destroys purple ghosts, reaching level two, then lime-green ones (which throw arrow projectiles) and another pair of purple ones, finally beating the only Fish on the map and leveling up to LV3. Now the player can chop down cacti. Then he enters an ice zone, where he fights enemies and reaches LV4. (The player can even destroy trees). After that, the player looks for a place on the map where there are trees instead of a wall and enters a pseudo-infinite forest. The player must chop down trees and move to 'Adjacent cells' until they find a red chest containing the Ice-key.)*
@@ -1226,7 +1250,8 @@ Ramb: "All I wanna do is make sure you can play the games you want, Kris."
 [Scene: Obj Game Lobby Final]
 Ralsei: "Umm, welcome back, Kris!"
 Susie: "What the hell took you so long?"
-[Player Choice: Playing games / ♥ Nothing]
+> [Choice L1: Playing games / ♥ Nothing]
+[Branches Converge]
 Susie: "Really? Hey, maybe we should play too, next time."
 Ralsei: "Th-that's okay, I'm not... really good at games."
 Susie: "Anyway, let's hurry up and get the hell out of here."
@@ -1236,12 +1261,14 @@ Susie: "Anyway, let's hurry up and get the hell out of here."
 *(The room is filled with various items and characters. A "Board 1 S-RANK" scoreboard hangs on the wall.)*
 Attendant: "Welcome to the ABC-Rank rewards room."
 Attendant: "How may we assist you today?"
-[Player Choice: ♥ My rank, my rewards? / Don't / What's in each door?]
+> [Choice L1: ♥ My rank, my rewards? / Don't / What's in each door?]
+[Branches Converge]
 Attendant: "On the previous BOARD, you earned S. You're a STAR!"
 Attendant: "This means you can use door A, B, and C!"
 Attendant: "We also recommend checking out our Star Changing Room."
 Attendant: "Look in the "S" Door in the Green Room below. Enjoy!"
-[Player Choice: What's in each door?]
+> [Choice L1: What's in each door?]
+[Branches Converge]
 Attendant: "A-Door is for ARCADE. You can replay a PHYSICAL CHALLENGE for fun."
 Attendant: "B-Door is for BALL MACHINE. Spend points to earn random prizes!"
 Attendant: "C-Door is for COOLER. Feel free to have a drink."
@@ -1259,7 +1286,8 @@ Attendant: "C-Door is for COOLER. Feel free to have a drink."
 *(Kris approaches Lanino, who is standing in the corner.)*
 Lanino: "Oh, you three! It is I, Lanino. The Green Room was, BUSY, so I'm in here."
 Lanino: "Need any, ahem, assistance from a brave and independent moon?"
-[Player Choice: ♥ Weather report / Nothing]
+> [Choice L1: ♥ Weather report / Nothing]
+[Branches Converge]
 Lanino: "Certainly. Tomorrow's forecast will be SUN, followed by a light..."
 Lanino: "... a light drizzle..."
 Lanino: "Oh, ELNINA! MY SWEETEST CLOUD! She would have LOVED a light drizzle..."
@@ -1267,7 +1295,8 @@ Lanino: "Everything reminds me of her! EVERYTHING!"
 Lanino: "The water cooler... the water warmer... I tried counting sheep for a nap..."
 Lanino: "And all I could imagine was her face!"
 Lanino: "Without her moisture, my heart and skin have become so... so, dry."
-[Player Choice: ♥ You're strong and independent / Your forecast is love]
+> [Choice L1: ♥ You're strong and independent / Your forecast is love]
+[Branches Converge]
 Lanino: "Th... that's right! I'm the most popular circle in the sky!"
 Lanino: "Everyone knows GUYS WITH PAULDRONS are HOT STUFF! I've got this!"
 Lanino: "Thanks, Kris! You shone a little light on my life"
@@ -1275,16 +1304,19 @@ Lanino: "Thanks, Kris! You shone a little light on my life"
 [Scene: Obj Rewards Room Ball Machine]
 *(The team enters the door with the letter "B". Inside is a giant machine with capsule balls.)*
 *The sign says "BALL MACHINE User's Guide. Read it?"*
-[Player Choice: Yes / ♥ No]
+> [Choice L1: Yes / ♥ No]
+[Branches Converge]
 *The sign says "You didn't choose to read the User's Guide. Avert eyes!"*
 *INSERT 100+ POINTS TO PLAY.*
-[Player Choice: ♥ INSERT POINTS / Don't]
+> [Choice L1: ♥ INSERT POINTS / Don't]
+[Branches Converge]
 *(The player starts inserting points into the machine, gradually increasing the chance for a gold prize. The chance reaches 51%, but the player decides to stop.)*
 Susie: "Kris, gimme your feet. I'm shoving you up there."
 Ralsei: "(I think we use that machine on the right...?)"
 *(Kris approaches the sign again.)*
 *The sign says "BALL MACHINE User's Guide. Read it?"*
-[Player Choice: ♥ Yes / No]
+> [Choice L1: ♥ Yes / No]
+[Branches Converge]
 *"Welcome to BALL MACHINE. Insert points to gain PRIZES."*
 *"The minimum is 100 POINTS. MORE POINTS increase GOLD CHANCE."*
 *"Even if you miss GOLD PRIZE, next time GOLD CHANCE increases faster!"*
@@ -1300,7 +1332,8 @@ Ralsei: "(I think we use that machine on the right...?)"
 Ralsei: "Wonder what we'll end up playing...?"
 Susie: "Guess a game about a giant question mark..."
 *It's the door to the COOKING SHOW! Play it!?*
-[Player Choice: ♥ Play COOKING SHOW / Quit]
+> [Choice L1: ♥ Play COOKING SHOW / Quit]
+[Branches Converge]
 *(The cooking minigame replays. The process is identical to the previous one: Kris catches ingredients thrown by Susie and Ralsei and serves the finished dishes. Lanino and Elnina appear again as special guests. After completion, the player receives an S-RANK on the results screen.)*
 *[CHEF RESULTS Screen]*
 *CHEF RESULTS*
@@ -1312,7 +1345,8 @@ TOTAL SCORE: "470"
 *(The team returns to the hallway. A character in the shape of a die with a jester's hat appears in front of the locked door.)*
 Pippin: "Hey, hey! This here's an extra special game... It's LOCKED, you know!"
 Pippin: "That is... unless you pay 500 POINTS."
-[Player Choice: ♥ Pay 500 points / Don't]
+> [Choice L1: ♥ Pay 500 points / Don't]
+[Branches Converge]
 *You handed over 500 POINTS.*
 Pippin: "Alright, alright! Now that we've got those..."
 *Lock opening noise... Lock opening noise...*
@@ -1321,7 +1355,7 @@ Pippin: "Not a trace! You'd hardly believe it was ever there at all!"
 Pippin: "Well, see ya! ... no refunds!"
 *(The character disappears. The "COMING SOON" door opens, and the sign above it lights up with "NOW PLAYING...".)*
 *It's the door to the MYSTERY GAME! Play it!?*
-[Player Choice: ♥ Play MYSTERY GAME / Quit]
+> [Choice L1: ♥ Play MYSTERY GAME / Quit]
 
 [Scene: Obj Final Challenge Intro]
 *(The screen goes black. Mr. Tenna appears.)*
@@ -1351,7 +1385,8 @@ Mr. Tenna: "No. Uhh, no. SUSIEZILLA had a change in her TV-loving heart."
 Mr. Tenna: "She may wreck the city, but she'll protect me, TV statue, with her life."
 Mr. Tenna: "For if the bad guys take me down... There's no more TV!!!"
 Mr. Tenna: "Need any other instructions, or should we start the FINAL MATCH!?"
-[Player Choice: Explain please / ♥ Let's go!]
+> [Choice L1: Explain please / ♥ Let's go!]
+[Branches Converge]
 Mr. Tenna: "Now, all READY!? Tail on tight!? Taken your radioactive breath mints!?"
 Mr. Tenna: "IT'S!! TV!! TIME!!!"
 
@@ -1411,7 +1446,8 @@ TOTAL SCORE: "610"
 
 [Scene: Obj Pre Stage 2 Start]
 Ralsei: "Kris, are we all ready to start Round 2?"
-[Player Choice: Still not ready / ♥ Ready]
+> [Choice L1: Still not ready / ♥ Ready]
+[Branches Converge]
 *(Mr. Tenna appears.)*
 Mr. Tenna: "TV-tastic!!! Then let's rock and roll, folks!!!"
 *(The scene shifts back to the game show. Kris, Susie, and Ralsei are at their podiums again.)*
@@ -1440,19 +1476,19 @@ Mr. Tenna: "IT'S!! TV!! TIME!!!"
 
 [Scene: Obj Tvworld Game Island]
 *(The game switches back to 8-bit mode. The team appears on a tropical island.)*
-[In-game text]: "Welcome to Kidakoda ISLAND!"
+*[In-game text]: * Welcome to Kidakoda ISLAND!*
 Susie (viewer): "Alright Ralsei, turn into a surfboard."
 Ralsei (viewer): "I can only be a block..."
-[In-game text]: "WELCOME TO THE ISLAND BOARD!"
-[In-game text]: "ATLANTIS AWAITS IN THE NORTH."
-[In-game text]: "BUT, YOU WILL NEED 2 LOVERS TO UNVEIL THE RAINBOW BRIDGE."
+*[In-game text]: * WELCOME TO THE ISLAND BOARD!*
+*[In-game text]: * ATLANTIS AWAITS IN THE NORTH.*
+*[In-game text]: * BUT, YOU WILL NEED 2 LOVERS TO UNVEIL THE RAINBOW BRIDGE.*
 *(The team enters a shrine.)*
-[In-game text]: "Welcome to Kidakoda SHRINE!"
-[In-game text]: "A PODIUM FOR HOLDING A PHOTOGRAPH. A PHOTIUM."
+*[In-game text]: * Welcome to Kidakoda SHRINE!*
+*[In-game text]: * A PODIUM FOR HOLDING A PHOTOGRAPH. A PHOTIUM.*
 Ralsei (viewer): "Oh, a camera!"
 *(Kris in the game picks up a camera.)*
-[In-game text]: "YOU GOT THE CAMERA!"
-[In-game text]: "PRESS [A] TO TAKE A PICTURE!"
+*[In-game text]: * YOU GOT THE CAMERA!*
+*[In-game text]: * PRESS [A] TO TAKE A PICTURE!*
 Ralsei (viewer): "Kris! Take a photo!"
 *(Kris takes a picture of Ralsei.)*
 Ralsei (viewer): "A-ahh! Hahaha! That's me!"
@@ -1461,7 +1497,7 @@ Susie (viewer): "Heh, guess it's OK if it's in a game."
 Ralsei (viewer): "Cute selfie, Kris!"
 Susie (viewer): "Pff. Can't you even pose?"
 *(Kris takes a selfie.)*
-[In-game text]: "TAKE 3 GRAND PHOTOS TO REACH THE OCEAN."
+*[In-game text]: * TAKE 3 GRAND PHOTOS TO REACH THE OCEAN.*
 *(The team goes outside and encounters enemies.)*
 
 [Scene: Obj Pippins Battle 1]
@@ -1516,36 +1552,36 @@ Ralsei (viewer): "Uh, nothing..."
 Rouxls Kaard (in-game): "Look, Guyse. I'm loste. I didn't mean to make a shop."
 Rouxls Kaard (in-game): "Yon Crud, I didn't mean to sell that!! Don't take my blocks! I needst those!"
 *(Kris approaches the shop.)*
-[In-game text]: "GOOD DEALS GOOD DEALS, HEH HEH HEH"
+*[In-game text]: * GOOD DEALS GOOD DEALS, HEH HEH HEH*
 *KEY 100*
 *TVDINNER 400*
 *(Kris buys a key.)*
-[In-game text]: "YOU GOT KEY x1"
+*[In-game text]: * YOU GOT KEY x1*
 Ralsei (viewer): "Wait, there aren't any keys this time..."
 Rouxls Kaard (in-game): "OOPS! GUESS I MADE AN INNOCENT MISTAKE."
 *(The key disappears. A free TVDinner appears in its place.)*
-[In-game text]: "YOU BOUGHT TVDINNER! FEEL FREE TO USE IT IN BATTLE!!"
+*[In-game text]: * YOU BOUGHT TVDINNER! FEEL FREE TO USE IT IN BATTLE!!*
 *(Kris approaches a character resembling Lancer, who is standing nearby.)*
-[Pippin: In-game text]: "PLEASE BUY THIS BOY! HE'S MAKING ME LOSE MY MARBLES!"
+*[Pippin: In-game text]: * PLEASE BUY THIS BOY! HE'S MAKING ME LOSE MY MARBLES!*
 *(Price: 999 points.)*
 Lancer (viewer): "Lancer!!!"
 *(Kris tries to buy Lancer but doesn't have enough points. The player abuses the camera mechanic, and the price becomes '9'.)*
 *(The team returns to the shop and buys Lancer.)*
-[In-game text]: "YOU GOT LANCER!"
+*[In-game text]: * YOU GOT LANCER!*
 Lancer (in-game): "HO HO! FRIENDSHIP SHOULDN'T BE BOUGHT..."
 Lancer (in-game): "BUT IF YOU HAVE TO, GOOD YOU DID IT DIRT CHEAP!"
 Lancer (in-game): "I'LL BE WAITING IN YOUR ITEMS FOR SOME CHEAP DIRT OF MY OWN."
 Lancer (in-game): "DIG, DIG!"
 Pippin (in-game): "HUH? I FEEL LIKE I EARNED LESS THAN I THOUGHT."
 *(The team finds a green puddle.)*
-[In-game text]: "IS THAT A GREEN BATH!? LEAVE IT TO ME TO GET IT FREE!"
+*[In-game text]: * IS THAT A GREEN BATH!? LEAVE IT TO ME TO GET IT FREE!*
 Lancer (in-game): "DIG, DIG, DIG!"
 *(Lancer digs up a geyser.)*
-[In-game text]: "LOOKS LIKE I STRUCK GREEN GOLD! TAKE A PICTURE FOR THE AGES!"
+*[In-game text]: * LOOKS LIKE I STRUCK GREEN GOLD! TAKE A PICTURE FOR THE AGES!*
 Susie (viewer): "Man, I'm drinking it!"
 Ralsei (viewer): "You're not drinking it!"
 *(Kris takes a picture.)*
-[In-game text]: "ANOTHER SPECIAL PHOTO! Just 1 more!!!"
+*[In-game text]: * ANOTHER SPECIAL PHOTO! Just 1 more!!!*
 Susie (viewer): "Man, I'm drinking it!"
 Ralsei (viewer): "You're not drinking it!"
 *(You go through the hole that formed in the map, going beyond the accessible boundary.)*
@@ -1574,14 +1610,14 @@ Susie (viewer): "Susie!! That was amazing!!"
 Ralsei (viewer): "You doubted my geniusness?"
 Susie (viewer): "Oh! Nice solve, Kris!"
 *(The team finds another customization item.)*
-[In-game text]: "TOUCH THE ITEM TO WEAR IT!"
+*[In-game text]: * TOUCH THE ITEM TO WEAR IT!*
 *RIBBON*
 *PIZZA DEODORANT (FOR NERDS)*
 Susie (viewer): "Haha, PIZZA DEODORANT (FOR NERDS)."
 Susie (viewer): "Hey, Ralsei. Looks like Kris is trying to tell you something."
 Ralsei (viewer): "HEY! WHAT THE... K... Kris? You think I need, um..."
 *(Kris puts the ribbon on Susie's character while controlling her.)*
-[In-game text]: "SMELLS LIKE PEBBERONI"
+*[In-game text]: * SMELLS LIKE PEBBERONI*
 Susie (viewer): "Kris, you dumbass! Why'd you make me wear that!?"
 Ralsei (viewer): "M... make you?"
 Susie (viewer): "Ugh, take it off!!"
@@ -1623,7 +1659,8 @@ Ralsei (viewer): "S-Susie! Change me back!!"
 Susie (viewer): "C'mon, just for a bit. It'll be fun."
 Ralsei (viewer): "..."
 Ralsei (viewer): "Umm, Kris, don't you want your controller back?"
-[Player Choice: You can have a turn / ♥ Let's all go back to normal]
+> [Choice L1: You can have a turn / ♥ Let's all go back to normal]
+[Branches Converge]
 Ralsei (viewer): "Well, if Kris says it's okay..."
 Ralsei (viewer): "So... um..."
 Ralsei (viewer): "K-Kris, which way should I..."
@@ -1632,7 +1669,7 @@ Ralsei (viewer): "This way... seems nice."
 Ralsei (viewer): "Oh! A flower cut in half! This is a photo spot!"
 Ralsei (viewer): "Umm, how do you take a photo?"
 *(Kris takes a picture.)*
-[In-game text]: "YOU FOUND THE TROPIC OF LOVE!"
+*[In-game text]: * YOU FOUND THE TROPIC OF LOVE!*
 *(All the palm trees on the island become multicolored.)*
 Mr. Tenna (viewer): "So uh... the Tropic of Love..."
 Mr. Tenna (viewer): "Anyone else think that was cool? Haha..."
@@ -1650,7 +1687,7 @@ Mr. Tenna (viewer): "Phew! Sorry folks, our contestants got a little lost"
 *(The scene continues in the 8-bit game on the TV screen. The team is sailing on the sea.)*
 Mr. Tenna (viewer): "Phew! Sorry folks, our contestants got a little lost"
 *(The game resumes. The path to the north is now blocked by a rock. The team sails south.)*
-[In-game text]: "LOVER'S PEAK"
+*[In-game text]: * LOVER'S PEAK*
 Mr. Tenna (viewer): "The end is close! Back to LOVER'S PEAK!"
 *(The team docks at Lover's Peak. Lanino is standing there alone.)*
 Lanino (in-game): "WITHOUT THE SHINE OF LOVE TO GUIDE ME..."
@@ -1660,7 +1697,7 @@ Lanino (in-game): "WHAT? YOU HAVE SOMEONE TO SHOW ME...?"
 Mr. Tenna (viewer): "Yes! Close your eyes!"
 Lanino (in-game): "OKAY, I'LL TRY ANYTHING ONCE."
 *(The player uses the "Elnina" item from the inventory.)*
-[In-game text]: "YOU GOT ELNINA"
+*[In-game text]: * YOU GOT ELNINA*
 *(Elnina appears.)*
 Mr. Tenna (viewer): "Alright, this is it folks!"
 Mr. Tenna (viewer): "Come out, you two!"
@@ -1677,10 +1714,10 @@ Mr. Tenna (viewer): "(I'll give them a little alone time...)"
 Elnina (in-game): "I can't wait! I'm going to the next room!"
 Lanino (in-game): "Oh, Elnina, I--"
 *(Lanino and Elnina leave together. A rainbow bridge appears.)*
-[In-game text]: "THE RAINBOW BRIDGE APPEARED!"
+*[In-game text]: * THE RAINBOW BRIDGE APPEARED!*
 *(The team goes to the shrine to take the final photo.)*
-[In-game text]: "THE FINAL PHOTO"
-[In-game text]: "THE THREE HEROES"
+*[In-game text]: * THE FINAL PHOTO*
+*[In-game text]: * THE THREE HEROES*
 *(Kris arranges the characters for the photo. Suddenly, a new character, Shuttah, appears.)*
 Shuttah: "FABULOUS! A MUGSHOT OF YOU THREE CRIMINALS!"
 Shuttah: "YOU TOOK MY CAMERA, TOOK THE MOON AND EVEN TOOK THE CLOUDS."
@@ -1758,8 +1795,9 @@ TP: "100 S! PERFECT!"
 *(The game returns to the island map.)*
 Mr. Tenna (viewer): "The end is close! Back to LOVER'S PEAK!"
 *(The team returns to Lover's Peak. There is a pair of binoculars there.)*
-[In-game text]: "BINOCULARS. LOOK INSIDE?"
-[Player Choice: ♥ VIEW / DO NOT]
+*[In-game text]: * BINOCULARS. LOOK INSIDE?*
+> [Choice L1: ♥ VIEW / DO NOT]
+[Branches Converge]
 *(Kris looks through the binoculars. Only the sea is visible.)*
 Susie (viewer): "... dunno what I expected."
 *(The team finds a clothes rack and takes it to the peak. A dog appears. Kris takes a picture of them together.)*
@@ -1773,7 +1811,8 @@ Ralsei (viewer): "Huh? It seems pretty dark--"
 *(The scene changes abruptly. The team finds themselves on a dark concert stage with a neon sign "LIGHTNERS LIVE". Hands of an audience appear from below. Kris, Susie, and Ralsei (in rocker outfits) appear on stage.)*
 Susie: "Are you ready to ROCK HARD!?"
 Ralsei: "Umm... c-can we rock soft?"
-[Player Choice: ♥ Strike a cool pose / Strike a glamorous pose]
+> [Choice L1: ♥ Strike a cool pose / Strike a glamorous pose]
+[Branches Converge]
 *(Kris strikes a cool pose. Mr. Tenna appears.)*
 Mr. Tenna: "That's right! Get out your lighters for the LIGHTNERS, ladies and germs!"
 Mr. Tenna: "Because it's time for a crashing, banging, booming, crooning..."
@@ -1786,7 +1825,8 @@ Mr. Tenna: "Dess, rocking her guitar and singing along with those nasty, nasty s
 Mr. Tenna: "Didn't you all think she was just so... COOL?"
 Mr. Tenna: "HECK! Maybe you could get her to come back and watch again sometime!?"
 Mr. Tenna: "Haha! Just kidding! Anyway, are you ready to ROCK!?"
-[Player Choice: ♥ Need instructions / Don't need instructions to rock]
+> [Choice L1: ♥ Need instructions / Don't need instructions to rock]
+[Branches Converge]
 Mr. Tenna: "No worries! It's so SIMPLE, a FAX MACHINE could do it!"
 Mr. Tenna: "When the MUSIC starts, notes will flow from the top like HONEY."
 Mr. Tenna: "When the NOTES hit the MARK, press with good timing to PLAY them!"
@@ -1816,7 +1856,7 @@ Mr. Tenna: "IT'S!! TV!! TIME!!!"
 *And its future's lost its rights*
 *Raise up your bat and face the fright*
 *Let's knock em dead into the night*
-*Long instrumental break*
+*(Long instrumental break)*
 *Come follow me into the dark*
 *With your heart as the ark*
 *Which shall shine you the way.*
@@ -1902,7 +1942,8 @@ Ramb: "Kris! Bang-up job getting S-rank, luv! For that, a little prize..."
 *White Ribbon was added to your ARMORS.*
 *(Lancer is lying on the floor.)*
 Lancer: "Susie! Blue Kris! I'm doing my Hurricane Attack. Want to help!?"
-[Player Choice: ♥ Help or Don't Help / No response / Pick him up]
+> [Choice L1: ♥ Help or Don't Help / No response / Pick him up]
+[Branches Converge]
 Susie: "Obviously."
 *(Kris picks up Lancer.)*
 Lancer: "Ooh, carry me! Carry me!"
@@ -1924,7 +1965,8 @@ Elnina: "And, um... Lanino sees a lot in him, so..."
 Rouxls Kaard: "They're sayingeth, I'm Hotte."
 *(Kris approaches Susie.)*
 Susie: "Y'know if you lick old screens it makes rainbows?"
-[Player Choice: ♥ Obviously / No thanks]
+> [Choice L1: ♥ Obviously / No thanks]
+[Branches Converge]
 Susie: "Heh, 'course you would know that... weirdo."
 *(The team leaves the rewards room and returns to the green room. The lights go out, and they go through the "Stage" door.)*
 
@@ -1947,7 +1989,8 @@ Projector-eyes: "Of course, that was in the days of the black-and-white."
 
 [Scene: Obj Green Room S Rank]
 *Exclusive changing room for S-Rank players only!*
-[Player Choice: ♥ Enter / Do not]
+> [Choice L1: ♥ Enter / Do not]
+[Branches Converge]
 *(Kris enters the door with the letter "S". He finds himself in a long hallway that leads to a dressing room.)*
 Pippin: "Oh, it's you... Let me check if you're on the guest list."
 Pippin: "..."
@@ -1961,7 +2004,8 @@ Ramb: "... though, it could. If you ever wanted it to."
 *(Kris approaches the game console in the secret room backstage.)*
 *Looks like a game console.*
 *Play it?*
-[Player Choice: ♥ Yes / No]
+> [Choice L1: ♥ Yes / No]
+[Branches Converge]
 *(The TV screen turns on. After a series of glitches and title cards, the 8-bit game "Mantle" begins.)*
 
 [Scene: Obj Mantle Game Sword Route]
@@ -2033,19 +2077,21 @@ Susie: "Yeah, just walking around and not fighting anything."
 Ralsei: "S-Sorry! We can get going now."
 *(The team heads towards the "Stage" door. Kris approaches the vending machine.)*
 *POINTS to ITEMS!*
-[Player Choice: ♥ Buy / Don't Buy]
+> [Choice L1: ♥ Buy / Don't Buy]
+[Branches Converge]
 *It's a vending machine.*
 *[Vending Machine - Buy Menu]*
-*TVDinner** (60 PTs)*
-*DeluxeDinner** (120 PTs)*
-*LodeStone** (60 PTs)*
-*GingerGuard** (111 PTs)*
+*TVDinner (60 PTs)*
+*DeluxeDinner (120 PTs)*
+*LodeStone (60 PTs)*
+*GingerGuard (111 PTs)*
 *Exit*
 *(The player buys a GingerGuard, a DeluxeDinner, and a LodeStone. Then buys another GingerGuard.)*
 *(The team exits into the hallway with the double doors. The guard Zipper is still blocking the path to the door with two stars.)*
 Zipper: "No one gets inside. Mr. Tenna's orders."
 Ralsei: "Seems pretty suspicious to me..."
-[Player Choice: Don't do anything / Fight him / ♥ Press his buttons]
+> [Choice L1: Don't do anything / Fight him / ♥ Press his buttons]
+[Branches Converge]
 *(Kris presses Zipper's "buttons" (chest).)*
 *You played his chest like the bongos.*
 Zipper: "HEY, HANDS OFF THE MOICHANDISE!!"
@@ -2055,7 +2101,8 @@ Zipper: "No one gets inside. Mr. Tenna's orders."
 Zipper: "Mr. Tenna said if anyone wants to fight, don't fight 'em."
 Zipper: "You an' me are pals... got it? Now smile."
 Zipper: "No one gets inside. Mr. Tenna's orders."
-[Player Choice: Fight him / ♥ Press his buttons]
+> [Choice L1: Fight him / ♥ Press his buttons]
+[Branches Converge]
 *(Kris presses Zipper again.)*
 Zipper: "Alright, alright, I give, I give! I'm ticklish!"
 Zipper: "Just be outta there quick, got it?"
@@ -2065,137 +2112,138 @@ Zipper: "Just be outta there quick, got it?"
 *(Susie walks ahead toward the right side of the room while Kris and Ralsei lag behind. Ralsei looks down, speaking quietly so Susie won't hear.)*
 Ralsei: "(Umm... Kris... Since now seems like a good moment...)"
 Ralsei: "(.. We haven't really been able to... discuss much for a while.)"
-*Choose an option*
-[Player Choice: Ask Susie how she's doing]
-*(Ralsei looks down as Kris walks over to Susie on the right.)*
-Susie: "... what?"
-Susie: "You wanna say something?"
-Susie: ""Ask Susie how she's doing?""
-*(Susie looks up, thinking.)*
-Susie: "... uh, good, I guess."
-Susie: "(Honestly? Playing with Ralsei and you has been great. Just...)"
-*(Susie looks down.)*
-Susie: "(We kinda... skipped over the whole, Dark World's not real thing.)"
-Susie: "(I mean, I kind of knew it... couldn't be, you know.)"
-Susie: "(Like, going on adventures, making friends...)"
-Susie: "(It... it already all sounds like a dream.)"
-Susie: "(So the fact that it kind of is...)"
-*Choose an option*
-[Player Choice: I'm not a dream]
-*(Susie looks surprised for a moment, then bursts out laughing.)*
-Susie: "Hahahaha!"
-Susie: "The stupid, creepy way you said that... pretty good."
-Susie: "Arright, Kris. If Ralsei can't come to the Light World..."
-Susie: "Then YOU'RE gonna wear doggy ears and do my homework."
-Susie: "... stop howling! Man, you're such a pain in the ass. Heh."
-[Player Choice: ♥ Your friendships are real]
-*(Susie looks surprised for a moment, then bursts out laughing.)*
-Susie: "Hahahaha!"
-Susie: "The stupid, fake-heroic way you said that... pretty good."
-Susie: "Arright, Kris. If Ralsei can't come to the Light World..."
-Susie: "Then YOU'RE gonna wear doggy ears and do my homework."
-Susie: "... stop howling! Man, you're such a pain in the ass. Heh."
-[Player Choice: Sucks to be you]
-Susie: "Haha, like you're one to talk, idiot!"
-Susie: "You got so few friends..."
-Susie: "Your mom was even happy you, heh..."
-Susie: "... uh, made friends with me, I guess."
-Susie: "..."
-*(Susie looks aside with a small smile.)*
-Susie: "... man, we could've been friends way before."
-Susie: "Isn't that stupid...?"
-Susie: "... But yeah, maybe it's not real. The dark world."
-*(Susie looks down.)*
-Susie: "(I just wish Ralsei would realize...)"
-Susie: "(That doesn't matter to me so much.)"
-*(Kris and Susie walk back over toward Ralsei.)*
-Ralsei: "(Seems like everything went alright...?)"
-[Player Choice: ♥ Ask Ralsei how he's doing]
-*(Ralsei blushes in surprise.)*
-Ralsei: "Huh? How I'm doing? Umm..."
-Ralsei: "Those games were a lot of fun, weren't they?"
-Ralsei: "I've never played such a game before... I kind of..."
-*(Ralsei looks down sadly.)*
-Ralsei: "I kind of got so wrapped up..."
-*Choose an option*
-[Player Choice: It's okay / Glad you had fun]
-Ralsei: "(Blushing) Haha! Kris, you're always so kind..."
-[Player Choice: You got carried away]
-Ralsei: "(Looking down) E-Exactly! I knew I got a little too carried away!"
-Ralsei: "... um... Anyway, those games were fun, but..."
-Ralsei: "... I'm not sure they could replace the festival..."
-Ralsei: "..."
-Ralsei: "Kris, can... I ask something selfish?"
-Ralsei: "On the day of the festival..."
-Ralsei: "Perhaps... if you could purchase some ice cream or something..."
-*Choose an option*
-[Player Choice: Who should I go with?]
-*(Ralsei looks surprised.)*
-*Choose an option*
-[Player Choice: ♥ Noelle]
-[Player Choice: ♥ *(Normal Route)]
-Ralsei: "Noelle...?"
-Ralsei: "Umm, I'm sure if Susie was with you, too..."
-Ralsei: "Noelle would probably really appreciate it!"
-Ralsei: "I'm sure the three of you would have a lot of fun!"
-Ralsei: "Umm, if it's... the three of you."
-*(Weird / Snowgrave Route)*
-Ralsei: "N... Noelle?"
-Ralsei: "Kris, I..."
-Ralsei: "I think that's..."
-Ralsei: "..."
-Ralsei: "A bad choice."
-Ralsei: "I mean, I'm sorry! A bad choice to, make alone."
-Ralsei: "Noelle, might want to go with Susie..."
-Ralsei: "I hope you can... figure out a nice solution!"
-[Player Choice: You (Ralsei)]
-Ralsei: "(Blushing) K-Kris! Y-You know I can't go..."
-Ralsei: "(Hiding face) Umm, maybe I should ask Susie to get YOU an ice cream?"
-Ralsei: "(Peeking out) And, um... ride the ferris wheel with you for me...?"
-Ralsei: "W-wait! Just... Make sure Susie has a good time!"
-Ralsei: "Make sure she's not lonely... is all I'm asking."
-[Player Choice: Berdly]
-Ralsei: "..."
-Ralsei: "Berdly?"
-Ralsei: "..."
-Ralsei: "Umm, you don't have to repeat yourself so loudly, Kris."
-Ralsei: "I - you don't have to repeat yourself, Kris."
-Ralsei: "If, it's what you really want, Kris!"
-Ralsei: "I'm sure Susie would be happy to see you, um, spread your wings..."
-[Player Choice: Nobody / Stay in Castle Town]
-Ralsei: "You mean... maybe..."
-Ralsei: "You and Susie could just go to the Castle Town together?"
-Ralsei: "And spend time with... all of us instead...?"
-Ralsei: "Kris... That would be really sweet."
-Ralsei: "(Umm, I hope that's what you meant...)"
-[Player Choice: With whose money?]
-Ralsei: "O-Of course, Kris! I mean, it'd be your money!"
-Ralsei: "And it's not like... I would've contributed anything, anyway."
-Ralsei: "I realized, you know..."
-Ralsei: "Being friends is... a responsibility."
-Ralsei: "A responsibility... I can't... fully complete."
-Ralsei: "The cakes I bake, the cotton candy we eat, it might be yummy."
-Ralsei: "... But, when you return to the Light World, you won't be full."
-Ralsei: "Kris, at least as long as you're there..."
-Ralsei: "I can know she won't be lonely, or hungry."
-Ralsei: "... Thank you, Kris."
-[Player Choice: Sure / Okay]
-Ralsei: "Thank you, Kris!"
-Ralsei: "I realized... being friends is... a responsibility."
-Ralsei: "A responsibility... I can't... fully complete."
-Ralsei: "The cakes I bake, the cotton candy we eat, it might be yummy."
-Ralsei: "... But, when you return to the Light World, you won't be full."
-Ralsei: "Kris, at least as long as you're there..."
-Ralsei: "I can know she won't be lonely, or hungry."
-Ralsei: "... Thank you, Kris."
-*(Susie walks back in from the right.)*
-Susie: "Hey, are you guys going to hang around talking all day or what?"
-Susie: "Let's go."
-[Player Choice: Don't]
-Ralsei: "(Umm, okay...!)"
-*(Susie walks back in from the right.)*
-Susie: "Hey, are you guys going to hang around talking all day or what?"
-Susie: "Let's go."
+> [Choice L1: (Choose an option)]
+>> [Choice L2: Ask Susie how she's doing]
+>> *(Ralsei looks down as Kris walks over to Susie on the right.)*
+>> Susie: "... what?"
+>> Susie: "You wanna say something?"
+>> Susie: ""Ask Susie how she's doing?""
+>> *(Susie looks up, thinking.)*
+>> Susie: "... uh, good, I guess."
+>> Susie: "(Honestly? Playing with Ralsei and you has been great. Just...)"
+>> *(Susie looks down.)*
+>> Susie: "(We kinda... skipped over the whole, Dark World's not real thing.)"
+>> Susie: "(I mean, I kind of knew it... couldn't be, you know.)"
+>> Susie: "(Like, going on adventures, making friends...)"
+>> Susie: "(It... it already all sounds like a dream.)"
+>> Susie: "(So the fact that it kind of is...)"
+>>> [Choice L3: (Choose an option)]
+>>>> [Choice L4: I'm not a dream]
+>>>> *(Susie looks surprised for a moment, then bursts out laughing.)*
+>>>> Susie: "Hahahaha!"
+>>>> Susie: "The stupid, creepy way you said that... pretty good."
+>>>> Susie: "Arright, Kris. If Ralsei can't come to the Light World..."
+>>>> Susie: "Then YOU'RE gonna wear doggy ears and do my homework."
+>>>> Susie: "... stop howling! Man, you're such a pain in the ass. Heh."
+>>>> [Choice L4: ♥ Your friendships are real]
+>>>> *(Susie looks surprised for a moment, then bursts out laughing.)*
+>>>> Susie: "Hahahaha!"
+>>>> Susie: "The stupid, fake-heroic way you said that... pretty good."
+>>>> Susie: "Arright, Kris. If Ralsei can't come to the Light World..."
+>>>> Susie: "Then YOU'RE gonna wear doggy ears and do my homework."
+>>>> Susie: "... stop howling! Man, you're such a pain in the ass. Heh."
+>>>> [Choice L4: Sucks to be you]
+>>>> Susie: "Haha, like you're one to talk, idiot!"
+>>>> Susie: "You got so few friends..."
+>>>> Susie: "Your mom was even happy you, heh..."
+>>>> Susie: "... uh, made friends with me, I guess."
+>>>> Susie: "..."
+>>>> *(Susie looks aside with a small smile.)*
+>>>> Susie: "... man, we could've been friends way before."
+>>>> Susie: "Isn't that stupid...?"
+>> Susie: "... But yeah, maybe it's not real. The dark world."
+>> *(Susie looks down.)*
+>> Susie: "(I just wish Ralsei would realize...)"
+>> Susie: "(That doesn't matter to me so much.)"
+>> *(Kris and Susie walk back over toward Ralsei.)*
+>> Ralsei: "(Seems like everything went alright...?)"
+>> [Choice L2: ♥ Ask Ralsei how he's doing]
+>> *(Ralsei blushes in surprise.)*
+>> Ralsei: "Huh? How I'm doing? Umm..."
+>> Ralsei: "Those games were a lot of fun, weren't they?"
+>> Ralsei: "I've never played such a game before... I kind of..."
+>> *(Ralsei looks down sadly.)*
+>> Ralsei: "I kind of got so wrapped up..."
+>>> [Choice L3: (Choose an option)]
+>>>> [Choice L4: It's okay / Glad you had fun]
+>>>> Ralsei: "(Blushing) Haha! Kris, you're always so kind..."
+>>>> [Choice L4: You got carried away]
+>>>> Ralsei: "(Looking down) E-Exactly! I knew I got a little too carried away!"
+>> Ralsei: "... um... Anyway, those games were fun, but..."
+>> Ralsei: "... I'm not sure they could replace the festival..."
+>> Ralsei: "..."
+>> Ralsei: "Kris, can... I ask something selfish?"
+>> Ralsei: "On the day of the festival..."
+>> Ralsei: "Perhaps... if you could purchase some ice cream or something..."
+>>> [Choice L3: (Choose an option)]
+>>>> [Choice L4: Who should I go with?]
+>>>> *(Ralsei looks surprised.)*
+>>>>> [Choice L5: (Choose an option)]
+>>>>>> [Choice L6: ♥ Noelle]
+>>>>>>> [Choice L7: ♥ *(Normal Route)]
+>>>>>>> Ralsei: "Noelle...?"
+>>>>>>> Ralsei: "Umm, I'm sure if Susie was with you, too..."
+>>>>>>> Ralsei: "Noelle would probably really appreciate it!"
+>>>>>>> Ralsei: "I'm sure the three of you would have a lot of fun!"
+>>>>>>> Ralsei: "Umm, if it's... the three of you."
+>>>>>>> *(Weird / Snowgrave Route)*
+>>>>>>> Ralsei: "N... Noelle?"
+>>>>>>> Ralsei: "Kris, I..."
+>>>>>>> Ralsei: "I think that's..."
+>>>>>>> Ralsei: "..."
+>>>>>>> Ralsei: "A bad choice."
+>>>>>>> Ralsei: "I mean, I'm sorry! A bad choice to, make alone."
+>>>>>>> Ralsei: "Noelle, might want to go with Susie..."
+>>>>>>> Ralsei: "I hope you can... figure out a nice solution!"
+>>>>>> [Choice L6: You (Ralsei)]
+>>>>>> Ralsei: "(Blushing) K-Kris! Y-You know I can't go..."
+>>>>>> Ralsei: "(Hiding face) Umm, maybe I should ask Susie to get YOU an ice cream?"
+>>>>>> Ralsei: "(Peeking out) And, um... ride the ferris wheel with you for me...?"
+>>>>>> Ralsei: "W-wait! Just... Make sure Susie has a good time!"
+>>>>>> Ralsei: "Make sure she's not lonely... is all I'm asking."
+>>>>>> [Choice L6: Berdly]
+>>>>>> Ralsei: "..."
+>>>>>> Ralsei: "Berdly?"
+>>>>>> Ralsei: "..."
+>>>>>> Ralsei: "Umm, you don't have to repeat yourself so loudly, Kris."
+>>>>>> Ralsei: "I - you don't have to repeat yourself, Kris."
+>>>>>> Ralsei: "If, it's what you really want, Kris!"
+>>>>>> Ralsei: "I'm sure Susie would be happy to see you, um, spread your wings..."
+>>>>>> [Choice L6: Nobody / Stay in Castle Town]
+>>>>>> Ralsei: "You mean... maybe..."
+>>>>>> Ralsei: "You and Susie could just go to the Castle Town together?"
+>>>>>> Ralsei: "And spend time with... all of us instead...?"
+>>>>>> Ralsei: "Kris... That would be really sweet."
+>>>>>> Ralsei: "(Umm, I hope that's what you meant...)"
+>>>> [Choice L4: With whose money?]
+>>>> Ralsei: "O-Of course, Kris! I mean, it'd be your money!"
+>>>> Ralsei: "And it's not like... I would've contributed anything, anyway."
+>>>> Ralsei: "I realized, you know..."
+>>>> Ralsei: "Being friends is... a responsibility."
+>>>> Ralsei: "A responsibility... I can't... fully complete."
+>>>> Ralsei: "The cakes I bake, the cotton candy we eat, it might be yummy."
+>>>> Ralsei: "... But, when you return to the Light World, you won't be full."
+>>>> Ralsei: "Kris, at least as long as you're there..."
+>>>> Ralsei: "I can know she won't be lonely, or hungry."
+>>>> Ralsei: "... Thank you, Kris."
+>>>> [Choice L4: Sure / Okay]
+>>>> Ralsei: "Thank you, Kris!"
+>>>> Ralsei: "I realized... being friends is... a responsibility."
+>>>> Ralsei: "A responsibility... I can't... fully complete."
+>>>> Ralsei: "The cakes I bake, the cotton candy we eat, it might be yummy."
+>>>> Ralsei: "... But, when you return to the Light World, you won't be full."
+>>>> Ralsei: "Kris, at least as long as you're there..."
+>>>> Ralsei: "I can know she won't be lonely, or hungry."
+>>>> Ralsei: "... Thank you, Kris."
+>> *(Susie walks back in from the right.)*
+>> Susie: "Hey, are you guys going to hang around talking all day or what?"
+>> Susie: "Let's go."
+>> [Choice L2: Don't]
+>> Ralsei: "(Umm, okay...!)"
+>> *(Susie walks back in from the right.)*
+>> Susie: "Hey, are you guys going to hang around talking all day or what?"
+>> Susie: "Let's go."
+[Branches Converge]
 *(The team moves on together. They enter the next room with six large screens.)*
 
 [Scene: Obj Censored Room]
@@ -2204,7 +2252,8 @@ Susie: "Let's go."
 *It won't turn on...*
 *(Kris approaches the door.)*
 *It's a door with a PARENTAL LOCK system to prevent the viewing of R-RATED MOVIES.*
-[Player Choice: Enter Code / ♥ Do Not]
+> [Choice L1: Enter Code / ♥ Do Not]
+[Branches Converge]
 *(Kris tries to enter the code 000.)*
 *... wrong combination!*
 *(Strange animations appear on the screens: circles on the first, yellow grass on the second, a blue ball on the third.)*
@@ -2218,7 +2267,8 @@ Susie: "Let's go."
 Susie: "W... where'd you get the sword? That's badass."
 *(Kris approaches the next locked door.)*
 *It's a door with a PARENTAL LOCK system to prevent the viewing of MUSIC VIDEOS.*
-[Player Choice: Enter Code / ♥ Do Not]
+> [Choice L1: Enter Code / ♥ Do Not]
+[Branches Converge]
 *(Kris solves the puzzle on the screens, which shows that the code must be assembled from pieces (1225). He enters the code.)*
 *You entered the numbers knowingly.*
 *(The door opens, and the team goes outside.)*
@@ -2295,10 +2345,11 @@ Mr. Tenna: "Maybe a quiz will help you answer!!!"
 [Scene: Obj Quiz 2 Fight]
 *(A quiz begins.)*
 Mr. Tenna: "AREN'T YOU HAVING SO MUCH FUN?"
-[Player Choice: OF COURSE!]
-[Player Choice: OF COURSE!]
-[Player Choice: OF COURSE!]
-[Player Choice: OF COURSE!]
+> [Choice L1: OF COURSE!]
+> [Choice L1: OF COURSE!]
+> [Choice L1: OF COURSE!]
+> [Choice L1: OF COURSE!]
+[Branches Converge]
 *(Kris doesn't have time to choose an answer, and Tenna strikes him with lightning.)*
 Mr. Tenna: "OUT OF TIME! WRONG! WRONG! WRONG!"
 *(Tenna damages all the heroes.)*
@@ -2364,12 +2415,13 @@ Mr. Tenna: "Let's wake up those noggins with a little QUIZ!!!"
 *(The second filler QUIZ begins.)*
 
 [Scene: Obj Filler Quiz 2]
-*(The question appears on the screen: "WHAT'S ANOTHER WORD FOR, "TELEVISION"?" (sic)*
+*(The question appears on the screen: "WHAT'S ANOTHER WORD FOR, "TELEVISION"?" (sic))*
 Mr. Tenna: "I know what you're thinking!!! YOU'RE WRONG!!!"
-[Player Choice: MAN'S BEST FRIEND]
-[Player Choice: THE GOOD STUFF]
-[Player Choice: BETTER THAN EMAIL]
-[Player Choice: NEVER THROWN AWAY]
+> [Choice L1: MAN'S BEST FRIEND]
+> [Choice L1: THE GOOD STUFF]
+> [Choice L1: BETTER THAN EMAIL]
+> [Choice L1: NEVER THROWN AWAY]
+[Branches Converge]
 *(The selection remains on the first option. No one presses a single button.)*
 Mr. Tenna: "WRONG! WRONG! WRONG!!!"
 *(Tenna attacks.)*
@@ -2409,10 +2461,11 @@ Mr. Tenna: "I wonder what's next! Looks like a quiz!"
 [Scene: Obj Filler Quiz 3]
 Mr. Tenna: "WHAT'S THIS BUTTON ON THE TELEVISION DO?"
 *(A picture of an "OFF" button is shown.)*
-[Player Choice: NEVER PRESS IT]
-[Player Choice: I DON'T KNOW]
-[Player Choice: UNUSED]
-[Player Choice: I'M SORRY, I'M SORRY]
+> [Choice L1: NEVER PRESS IT]
+> [Choice L1: I DON'T KNOW]
+> [Choice L1: UNUSED]
+> [Choice L1: I'M SORRY, I'M SORRY]
+[Branches Converge]
 *(Kris selects "I'M SORRY, I'M SORRY".)*
 Mr. Tenna: "I KNOW WHAT YOU'RE THINKING!!! YOU'RE WRONG!!!"
 *(Tenna damages the heroes.)*
@@ -2475,7 +2528,7 @@ Ralsei: "Umm, sure, just..."
 *(Susie and Kris jump onto Ralsei, who transforms into a green horse.)*
 Ralsei: "Why do I have to be the horse...!?"
 *(A "rail shooter" style minigame begins. The team gallops alongside a train, shooting at enemies (Shadowguys) that appear in the windows. Kris successfully completes the round, earning points.)*
-[In-game text]: "ROUND CLEAR"
+*[In-game text]: * ROUND CLEAR*
 *(The minigame ends. The team returns to the stage, now behind the train.)*
 
 [Scene: Obj Dance Hall]
@@ -2506,7 +2559,8 @@ Ralsei: "Why do I have to be the horse...!?"
 *[GAMEOVER Screen]*
 *This is not you*
 *Please, don't give up!*
-[Player Choice: ♥ CONTINUE / GIVE UP]
+> [Choice L1: ♥ CONTINUE / GIVE UP]
+[Branches Converge]
 *(The battle starts over.)*
 *[Battle Text]*
 *Kris uses a TVDinner on the whole team. Susie uses Rude Buster. Ralsei uses Pacify.*
@@ -2598,7 +2652,8 @@ Ribbick: "Guruuuu---"
 *(The team approaches the cage.)*
 *It's a cage with flimsy chains.*
 *Remove them?*
-[Player Choice: ♥ Yes / No]
+> [Choice L1: ♥ Yes / No]
+[Branches Converge]
 *You removed the flimsy chains.*
 *(The Pippin that was in the cage is freed and runs away.)*
 *(The team enters the next room, which looks like a backstage area.)*
@@ -2727,7 +2782,8 @@ Rouxls Kaard: "Now begone!"
 Lanino: "Each moment with Rouxlsy, is... um, so informative."
 Lanino: "See, he has us write everything on these cards..."
 Rouxls Kaard: "The Rouxls Kaard Relationshipe Systeme..."
-[Player Choice: ♥ Hear more / No more]
+> [Choice L1: ♥ Hear more / No more]
+[Branches Converge]
 Rouxls Kaard: "Seest, thou writeth everything thou feelst on a Card."
 Rouxls Kaard: "Then, when it's timeth to communicathe."
 Rouxls Kaard: "Thou just... throwest them all awai."
@@ -2743,7 +2799,8 @@ Lanino: "It's like Rouxls..."
 Rouxls Kaard: "Rouxlsypoo."
 Lanino: "It's like Rouxlsypoo says, a relationship, is about."
 Elnina: "Umm, not being alone. And with two partners, you are umm, less alone."
-[Player Choice: ♥ Hear more / Enough]
+> [Choice L1: ♥ Hear more / Enough]
+[Branches Converge]
 Elnina: "And, the higher your collective, err... stat total, umm.. becomes."
 Elnina: "And the, umm, stronger your, combo attacks, become."
 Lanino: "All I know is, each shining moment I spend with Rouxlsypoo..."
@@ -2751,7 +2808,8 @@ Lanino: "Makes each drop of Elnina's presence, that much more precious."
 Rouxls Kaard: "Fear not. I haveth givenst up the path of Violense."
 Rouxls Kaard: "Never against shallst we Cross Swordes."
 Rouxls Kaard: "For I hath found... Love. Loverse."
-[Player Choice: ♥ Hear more / Please no more]
+> [Choice L1: ♥ Hear more / Please no more]
+[Branches Converge]
 Rouxls Kaard: "Thosest, who shouldst Adoreth me. And changeth my socks."
 Rouxls Kaard: "And changeth, my Worms. And changeth, my Cereale."
 Rouxls Kaard: "And watcheth, little Lancer. And moisten, his eyes."
@@ -2910,10 +2968,12 @@ Mr. Tenna: "MIKE!! NO!! ANYONE BUT YOU!! ANYONE!!"
 *(Zipper approaches the edge of the platform, where a large purple egg is visible below.)*
 *(Suddenly, Zipper jumps from above and lands right in front of Kris.)*
 Zipper: "You's a cheater, ain't ya."
-[Player Choice: ♥ Cheater / Not Really]
+> [Choice L1: ♥ Cheater / Not Really]
+[Branches Converge]
 Zipper: "Now, honesty, that'll take you somewhere."
 Zipper: "Where you headed?"
-[Player Choice: Where I came from / ♥ Nowhere / Here]
+> [Choice L1: Where I came from / ♥ Nowhere / Here]
+[Branches Converge]
 Zipper: "You's was already heading that way, weren't ya, Kris?"
 *(The screen flashes white. Kris finds himself alone in a dark, empty room resembling a backstage area. Zipper stands nearby.)*
 
@@ -3019,19 +3079,22 @@ Man: "SPRING CHANGED TO SUMMER, AND SUMMER CHANGED TO COLD,"
 Man: "AND SURE ENOUGH,"
 Man: "I AM THE FORGOTTEN MAN."
 Man: "WILL YOU FORGET ME, TOO?"
-[Player Choice: YES / ♥ NO]
+> [Choice L1: YES / ♥ NO]
+[Branches Converge]
 Man: "ARE YOU SURE? YOU HAVE FORGOTTEN ME MANY TIMES BEFORE."
 Man: "EVEN IF YOU MEET ME, I WILL BE FORGOTTEN THEREAFTER."
 Man: "SOMETIMES I EVEN FORGET MYSELF..."
 Man: "I ASK AGAIN. WILL YOU FORGET ME?"
-[Player Choice: YES / ♥ NO]
+> [Choice L1: YES / ♥ NO]
+[Branches Converge]
 Man: "YOU'LL REMEMBER ME?"
 Man: "WELL. IN THAT CASE, FORGET ABOUT IT."
 Man: "I AM JUST A MAN."
 Man: "LISTEN WELL TO MY STORY."
 Man: "ONCE UPON A TIME, THE WHOLE WORLD LOOKED LIKE THIS."
 Man: "DO YOU THINK SO?"
-[Player Choice: ♥ YES / NO]
+> [Choice L1: ♥ YES / NO]
+[Branches Converge]
 Man: "REALLY? YOU BELIEVE SOMETHING SO ABSURD?"
 Man: "I'M HAPPY TO HEAR IT. LET ME CONTINUE..."
 Man: "WELL, THE WORLD CHANGED. SOCIETY WAS DEVELOPED."
@@ -3039,12 +3102,14 @@ Man: "THE EARTH WAS COVERED IN WATER, DINOSAURS APPEARED, AN ICE AGE,"
 Man: "HM... ACTUALLY, THERE ARE STILL DINOSAURS... IS IT MIXED UP?"
 Man: "IN ANY CASE, THIS ISLAND IS THE ONLY PLACE LEFT I CAN TALK."
 Man: "DO YOU UNDERSTAND WHAT I'M SAYING?"
-[Player Choice: ♥ YES / NO]
+> [Choice L1: ♥ YES / NO]
+[Branches Converge]
 Man: "FUNNY, I HAVEN'T THE FAINTEST CLUE WHAT IT ALL MEANS."
 Man: "BUT ONE DAY, THIS ISLAND WILL DISAPPEAR, TOO."
 Man: "WE MAY NOT MEET AGAIN IN THAT CASE."
 Man: "DID YOU WANT TO MEET AGAIN?"
-[Player Choice: ♥ YES / NO]
+> [Choice L1: ♥ YES / NO]
+[Branches Converge]
 Man: "OH, JOY."
 Man: "I'LL TELL YOU MY SCHEDULE. LISTEN CAREFULLY."
 Man: "ON THURSDAY, I GO TO SELL THE DONUTS."
@@ -3053,14 +3118,16 @@ Man: "ON SATURDAY, I LET IT COOL ON THE WINDOWSILL."
 Man: "ON SUNDAY, I HARVEST THE WHEAT."
 Man: "HOLD YOUR BREATH, HEAD TO THE LEFT, AND COUNT BACKWARDS TO 100..."
 Man: "DID YOU REMEMBER TO WRITE THAT DOWN?"
-[Player Choice: ♥ YES / NO]
+> [Choice L1: ♥ YES / NO]
+[Branches Converge]
 Man: "HOW VERY KIND OF YOU."
 Man: "PLEASE TAKE THIS TO REMEMBER ME."
 *KRIS RECEIVED THE EGG.*
 Man: "ALTHOUGH, YOU MAY LOSE IT IN ANOTHER DAY."
 Man: "SO BE SURE TO PUT IT SOME WHERE."
 Man: "THERE'S NO SHAME IN AN EGG."
-[Player Choice: YES / ♥ NO]
+> [Choice L1: YES / ♥ NO]
+[Branches Converge]
 Man: "YOU ARE VERY OPINIONATED."
 Man: "I LIKE YOU!"
 Man: "YOU MAY FORGET ME, I MAY FORGET MYSELF,"
@@ -3074,13 +3141,15 @@ Man: "SO TAKE YOUR TIME, WASH YOUR FACE, AND GET DRESSED!"
 [Scene: Obj Nowhere Exit]
 *(Kris exits the "Nowhere" room. Zipper is waiting for him outside.)*
 Zipper: "Kris, all done?"
-[Player Choice: Yes / ♥ Not Yet]
+> [Choice L1: Yes / ♥ Not Yet]
+[Branches Converge]
 Zipper: "Kris, what's that TICKET?"
 Zipper: "Nevermind, hurry or Mr. Tenna's gonna get mad."
 *(The screen flashes white. Kris rejoins Susie and Ralsei on the platform.)*
 Susie: "Kris! Where the hell did you go?"
 Ralsei: "We were so worried!"
-[Player Choice: ♥ I got an egg / I went nowhere]
+> [Choice L1: ♥ I got an egg / I went nowhere]
+[Branches Converge]
 Susie: "An... egg?"
 Ralsei: "Oh! How... interesting!"
 *(You showed them the EGG. It is an egg.)*
@@ -3118,12 +3187,13 @@ Pippin: "Kris, you should really hurry up and seal the fountain!"
 *This machine now only accepts DARK DOLLARS.*
 *We apologize for the convenience.*
 *It's a vending machine.*
-[Player Choice: ♥ Buy / Sell / Talk / Exit]
+> [Choice L1: ♥ Buy / Sell / Talk / Exit]
+[Branches Converge]
 *[Vending Machine - Buy Menu]*
-*TVDinner** ($200)*
-*DeluxeDinner** ($600)*
-*LodeStone** ($220)*
-*GingerGuard** ($862)*
+*TVDinner ($200)*
+*DeluxeDinner ($600)*
+*LodeStone ($220)*
+*GingerGuard ($862)*
 *Exit*
 *(The player buys several DeluxeDinners.)*
 *(The team enters the door with the letter "S".)*
@@ -3163,7 +3233,7 @@ Ramb: "... mum's the word, innit. Fair play, fair play."
 *(Ramb disappears. Kris approaches the last, previously empty TV.)*
 *Looks like a game console.*
 *Play it?*
-[Player Choice: ♥ Yes / No]
+> [Choice L1: ♥ Yes / No]
 
 [Scene: Obj Mantle Game Sword Route Final]
 *(The TV screen turns on. After a series of glitches and title cards, the final session of the 8-bit game "Mantle" begins. A red heart appears on a black background, over which THE HERO is layered again.)*
@@ -3234,7 +3304,8 @@ Susie: "Hey Kris!"
 Susie: "What the hell are you doing?"
 Susie: "Being a tryhard all by yourself?"
 Susie: "You seriously enjoy this?"
-[Player Choice: ♥ Of course. Games are fun. / No]
+> [Choice L1: ♥ Of course. Games are fun. / No]
+[Branches Converge]
 Susie: "..."
 Susie: "If you get all sweaty playing games alone..."
 Susie: "You're gonna end up like Berdly, right?"
@@ -3261,7 +3332,8 @@ Susie: "Let's go."
 [Scene: Obj Goulden Sam Shop]
 *(The team exits the Green Room and heads to the dungeon ("Goulden Sam"). They approach the wagon where a Pippin is sitting.)*
 Pippin: "TV Dinner?"
-[Player Choice: Buy 1 for $300 / ♥ Buy 3 for $800 / Nope]
+> [Choice L1: Buy 1 for $300 / ♥ Buy 3 for $800 / Nope]
+[Branches Converge]
 *You bought 3 TVDinners.*
 *TVDinner x3 was added to your STORAGE.*
 
@@ -3347,12 +3419,12 @@ Mr. Tenna: "That's right folks! One last challenge! 1000 points or bust! Can you
 *(A series of minigames begins, which are Tenna's attacks. The team must score points to win.)*
 Mr. Tenna: "But don't think it's gonna be easy!! Because today..."
 Mr. Tenna: "We've got an all-star cast!"
-*(Attack 1: Stars.** Kris dodges falling stars, collecting them for points.)*
+*(Attack 1: Stars. Kris dodges falling stars, collecting them for points.)*
 Mr. Tenna: "COWABUNGA-DERO! THAT'S THE SMOOTH TASTE OF TV TIME!"
-*(Attack 2: Lightning.** Tenna attacks with lightning. The team dodges.)*
+*(Attack 2: Lightning. Tenna attacks with lightning. The team dodges.)*
 Mr. Tenna: "Haha, no way we can use that take! CUT!!"
 Mr. Tenna: "Cut, I said! CUT! SMASH CUT!"
-*(Attack 3: Minigames.** Tenna switches channels, launching short, chaotic versions of previous minigames: "DODGE FIRE", "SHOOT THE TARGETS", "PROTECT RALSEI", "BOUNCE THE BALL", "LIGHTNERS LIVE".)*
+*(Attack 3: Minigames. Tenna switches channels, launching short, chaotic versions of previous minigames: "DODGE FIRE", "SHOOT THE TARGETS", "PROTECT RALSEI", "BOUNCE THE BALL", "LIGHTNERS LIVE".)*
 *(During the attacks, Tenna continues to commentate.)*
 Mr. Tenna: "HEAR THAT WHINE!? THAT'S THE SOUND OF A HAPPY CUSTOMER!"
 Mr. Tenna: "SICK OF THE CLASSICS!?"

@@ -85,34 +85,163 @@ No one can choose who they are in this world.
 
 Your name is
 
-###**obj_krisroom**
-
+###**room_krisroom (Kris's Room)**
+*(obj_krisroom & obj_readable_room1)*
 **Toriel:** * Kris...!
 **Toriel:** * Wake up!
 **Toriel:** * KRIS...!
 **Toriel:** * Kris, if you do not wake up, we will be late for school!
 **Toriel:** * I will wait outside for you, alright?
 
-###**obj_carcutscene**
+<----->
 
+*(Inspecting objects in Kris's room:)*
+*(Under the bed:)*
+    *(There are CDs under the bed.)*
+*(Classical, jazz, religious ska...)*
+*(There's also a game console.)*
+*(It has one normal controller, and one knock-off one.)*
+*(Computer desk:)*
+    *(It's a computer desk.)*
+*(There are many boxes under it filled with old books.)*
+*(Drawer — Save File 0:)*
+    *(The drawer is mostly empty, except for...)*
+*(A school cross country shirt with a tear in it.)*
+*(Drawer — Save File 1:)*
+    *(The drawer is mostly empty, except for...)*
+*(A very old school ID with an embarrassing haircut.)*
+*(Drawer — Save File 2:)*
+    *(The drawer is mostly empty, except for...)*
+    *(A coupon book.)*
+    *(Every coupon is for half-off a large pizza.)*
+    *(All the coupons expired before the book's print date.)*
+*(Drawer on repeat:)*
+    *(There's nothing useful in the drawer.)*
+*(Window:)*
+    *(It's a beautiful day outside.)*
+*(Clothes drawer:)*
+    *(Clothes drawer.)*
+*(Bed:)*
+    *(Your bed.)*
+*(Floor stain:)*
+    *(It's stained.)*
+
+###**room_krishallway (Upstairs Hallway)**
+*(obj_readable_room1)*
+
+*(Inspecting objects in the hallway:)*
+*(Asriel's door:)*
+    *(The door is locked.)*
+*(Mirror:)*
+    *(It's only you.)*
+*(Drawer:)*
+    *(There are crayons in the drawer. Their labels have long faded, and there's no green.)*
+*(Cactus:)*
+    *(A cactus.)*
+*(There's not much to say about it.)*
+*(Bookshelf:)*
+    *(There are many books.)*
+*(Tales of Snails - A Story Book.)*
+*(Snails Do Not Have Tails - A Scientific Refutation.)*
+*(Can Snails Help Your Garden? Um, Not Really.)*
+*(And a signed copy of The History of Humans and Monsters, by Gerson Boom.)*
+*(On repeat:)*
+*(There's no time to read anything right now.)*
+
+###**room_torhouse & room_torbathroom (Downstairs & Bathroom)**
+*(obj_readable_room1)*
+
+*(Inspecting objects downstairs:)*
+*(Fridge:)*
+    *(There's a photo on the fridge. It's of you, your mother, and your brother.)*
+*(Kitchen sink:)*
+    *(There is some white fur stuck in the drain.)*
+*(Stovetop:)*
+    *(There's some cinnamony batter caked on the stovetop.)*
+*(Kitchen counter:)*
+    *(Cookie cutters for gingerbread monsters and gingerbread humans.)*
+*(Trash can:)*
+    *(It's a trashcan.)*
+*(Somehow, it's emitting a pleasant floral scent.)*
+*(Phone:)*
+    *(It's a landline phone.)*
+*(But you already have a cell phone.)*
+*(TV:)*
+    *(It's the TV.)*
+*(Doesn't seem to even be plugged in anymore.)*
+*(Bookcase:)*
+    *(It's a book of hymns.)*
+
+<----->
+
+*(Inspecting objects in the bathroom:)*
+*(Shower ledge:)*
+    *(On the shower ledge, there's a small container of apple-scented shampoo.)*
+*(... and a gallon-sized container of pet shampoo.)*
+*(Sink cupboard:)*
+    *(You looked inside the sink cupboard.)*
+*(There's...)*
+*(A can of Ice-E's Cool Boys Body Spray "Spray For The Boys," Flamin' Hot Pizza Flavor.)*
+*(It seems to be almost entirely full.)*
+###**room_town_krisyard -> room_town_mid (Drive to School)**
+*(obj_carcutscene & obj_npc_sign)*
+
+*(Inspecting objects in the yard:)*
+*(Toriel's van:)*
+    *(It's your mom's van.)*
+
+<----->
+
+*(Toriel drives Kris to school.)*
 **Toriel:** * Kris... It is a beautiful day today, is it not?
 **Toriel:** * I hope it stays this way when ASRIEL visits next week.
 **Toriel:** * But I wonder...
 **Toriel:** * After the excitement of university...
 **Toriel:** * Will he still enjoy coming home to this little town...?
 
-###**obj_classscene**
+###**room_schoollobby (School Lobby — Before Class)**
+*(obj_readable_room1)*
 
+*(Inspecting objects in the school lobby:)*
+*(Left lockers:)*
+    *(The locker is locked. / The locker's lock is locked. / The lock's locker is locked. / The locker's lock's locker is locked.)*
+*(Jockington's locker:)*
+    *(The locker is covered in Jockington memorabilia.)*
+*(Sadie Hawkman's poster:)*
+    *(Are you ready for the Sadie Hawkman's dance?)*
+*(At this dance, all the chaperones wear giant hawk heads...)*
+*(... and screech at any students that make contact while dancing.)*
+*(Water fountain:)*
+    *(You drank from the water fountain.)*
+**Susie:** * Heheh, people put their mouth on that, ya know.
+*(On repeat:)*
+**Susie:** * That wasn't ENCOURAGEMENT, dumbass!
+*(Cross Country poster:)*
+    *(Do you like, breathing? Moving fast, with or without, legs?)*
+*(But usually, with legs?)*
+*(Join the Cross Country Team with Jockington, and Noelle!)*
+*(Right lockers:)*
+    *(Locker. It's locked.)*
+*(Asriel's old locker:)*
+    *(This used to be your brother's locker.)*
+*(Kris's locker:)*
+    *(It's your locker.)*
+*(It's empty.)*
+
+###**room_alphysclass (Alphys's Classroom)**
+*(obj_classscene & obj_readable_room1)*
 **Alphys:** * So, does everyone have a...
 **Alphys:** * Oh... K-Kris...!
 **Alphys:** * We thought you weren't coming today!
 **Alphys:** * We're doing group projects this month...
 **Alphys:** * Uhhhh... so, walk around and find a partner, ok?
 
+*(Alphys if spoken to again:)*
+**Alphys:** * Um, Kris, the hope is that you... ... choose someone in the class?
+
 <----->
 
 *(Kris approaches Noelle.)*
-
 **Noelle:** * Hey, Kris! What's up?
 **Noelle:** * Didja lose your pencil again?
 **Noelle:** * Here, you want the candy-cane one or the one with lights on it?
@@ -139,7 +268,6 @@ Your name is
 <----->
 
 *(Susie enters the classroom.)*
-
 **Alphys:** * H...
 **Alphys:** * Hi, SUSIE.
 
@@ -179,8 +307,10 @@ Your name is
 **Alphys:** * Thanks Kris!
 **Alphys:** * See you later!
 
-###**obj_schoollobbycutscene**
+###**room_schoollobby & room_schooldoor (Susie & Supply Closet)**
+*(obj_schoollobbycutscene, obj_readable_room1, obj_insideclosetcutscene)*
 
+*(Kris steps into the lobby and catches Susie eating chalk.)*
 **Susie:** * ... Kris.
 **Susie:** * ... Didn't see you there.
 **Susie:** * ... hey.
@@ -216,7 +346,6 @@ Your name is
 <----->
 
 *(Susie slams Kris against the lockers.)*
-
 **Susie:** * Nah.
 **Susie:** * Kris.
 **Susie:** * You've got a good mother.
@@ -226,8 +355,13 @@ Your name is
 **Susie:** * Your choices don't matter.
 **Susie:** * Let's go, freak.
 
-###**obj_insideclosetcutscene**
+<----->
 
+*(Inspecting the supply closet door before entering:)*
+*(Closet door:)*
+    *(The door is locked.)*
+
+*(Kris and Susie enter the supply closet.)*
 **Susie:** * See?
 **Susie:** * Why are you so scared?
 **Susie:** * There's nothing in here but old papers.
@@ -251,7 +385,6 @@ Your name is
 <----->
 
 *(The door slams shut.)*
-
 **Susie:** * Wh-what the...!?
 **Susie:** * Hey, this isn't funny!
 **Susie:** * LET US OUT!
@@ -260,246 +393,416 @@ Your name is
 **Susie:** * ...?
 **Susie:** * The floor, it's...!
 
-**[obj_dustpile_susie]**
+*(Everyone falls down.)*
 
+<----->
+
+*(obj_dustpile_susie & obj_readable_room1)*
+
+*(Kris wakes up in a strange, dark land and finds Susie.)*
 **Susie:** * H-hey! B... back off! Come any closer and I'll...!!
-... K... Kris!? Phew... ... Hey, don't scare me like that, dumbass! Unless you WANT to get clocked in the face, heh. ... anyway, enough screwing around. We gotta find a way outta here.
+**Susie:** * ... K... Kris!? Phew...
+**Susie:** * ...
+**Susie:** * Hey, don't scare me like that, dumbass!
+**Susie:** * Unless you WANT to get clocked in the face, heh.
+**Susie:** * ... anyway, enough screwing around.
+**Susie:** * We gotta find a way outta here.
 **Kris:** * ...
 **Susie:** * Ummm... Where is "here," anyway...?
 **Kris:** * ...
-**Susie:** * It doesn't matter! YOU got us into this mess, YOU get us out! Lead the way, Kris!
+**Susie:** * It doesn't matter!
+**Susie:** * YOU got us into this mess, YOU get us out!
+**Susie:** * Lead the way, Kris!
 
-**[obj_darkcastle_event & obj_legend]**
+<----->
 
-**Susie:** * A castle...? Why the hell is there a castle inside a supply closet...?
+*(Inspecting objects in the dark areas:)*
+*(Dark rooms:)*
+    *(It's too dark to see anything.)*
+*(Eye puzzle:)*
+    *(In this land, only eyes blinded by darkness can see the way...)*
+
+###**room_castle_town & room_castle_front (Castle Town)**
+*(obj_darkcastle_event, obj_legend, obj_lancerboss, obj_dummyenemy, obj_readable_room1)*
+
+*(Inspecting objects in Castle Town:)*
+*(Locked shop door:)*
+    *(It looks like a shop, but the door is locked, and no one's inside...)*
+*(On repeat:)* 
+*(It's locked.)*
+*(Outskirts — before Susie leaves:)*
+**Ralsei:** * Hey, Kris, I really think we should catch up with Susie.
+**Ralsei:** * We can come back here after our adventure is over..?
+**Ralsei:** * ... and then I can bake you a yummy cake?
+*(On repeat:)*
+**Ralsei:** **(Kris, perhaps we should save the world first...?)*
+**Ralsei:** * *(It seems a bit important.)*
+
+<----->
+
+*(Kris and Susie enter the empty town and approach the castle.)*
+**Susie:** * A castle...?
+**Susie:** * Why the hell is there a castle inside a supply closet...?
 **Ralsei:** * Welcome, heroes...!
 **Susie:** * Who's there!?
-**Ralsei:** * Do not be alarmed... I am not your enemy. Please come forward, both of you...
-**Ralsei:** * Welcome. I am the Prince of this Kingdom... The KINGDOM OF DARKNESS. Kris, Susie... There is a LEGEND in this land. A LEGEND that one day, two HEROES of LIGHT will arrive, And fulfill the ancient prophecy, foretold by time and space. Please, Heroes... Listen to my tale...
-**Ralsei:** * Kris, Susie... Thank you for listening to my long tale. I deeply believe you two are the HEROES of the LEGEND. That despite whatever enemies you may face... ... You two have the COURAGE to SAVE THE WORLD. DELTA WARRIORS! Please, won't you accept your destiny...?
+**Ralsei:** * Do not be alarmed...
+**Ralsei:** * I am not your enemy.
+**Ralsei:** * Please come forward, both of you...
+**Ralsei:** * Welcome.
+**Ralsei:** * I am the Prince of this Kingdom...
+**Ralsei:** * The KINGDOM OF DARKNESS.
+**Ralsei:** * Kris, Susie... There is a LEGEND in this land.
+**Ralsei:** * A LEGEND that one day, two HEROES of LIGHT will arrive, And fulfill the ancient prophecy, foretold by time and space.
+**Ralsei:** * Please, Heroes... Listen to my tale...
+**Ralsei:** * Kris, Susie... Thank you for listening to my long tale.
+**Ralsei:** * I deeply believe you two are the HEROES of the LEGEND.
+**Ralsei:** * That despite whatever enemies you may face...
+**Ralsei:** * ...
+**Ralsei:** * You two have the COURAGE to SAVE THE WORLD.
+**Ralsei:** * DELTA WARRIORS! Please, won't you accept your destiny...?
 **Susie:** * Uhhh... Nah.
 **Ralsei:** * W... what?
-**Susie:** * Me? Some kind of hero or something...? You've got the wrong person.
+**Susie:** * Me?
+**Susie:** * Some kind of hero or something...?
+**Susie:** * You've got the wrong person.
 **Ralsei:** * B-but Susie, without you, the... The world will...
-**Susie:** * So what? If the world gets destroyed... It's none of my damn business. Might even be kind of fun, honestly. ... Anyway, Kris... If YOU wanna play pretend with this weirdo... Stick around. I'M going to find a way out of here.
+**Susie:** * So what?
+**Susie:** * If the world gets destroyed...
+**Susie:** * It's none of my damn business.
+**Susie:** * Might even be kind of fun, honestly.
+**Susie:** * ...
+**Susie:** * Anyway, Kris...
+**Susie:** * If YOU wanna play pretend with this weirdo...
+**Susie:** * Stick around.
+**Susie:** * I'M going to find a way out of here.
 **Ralsei:** * Susie... Wait!
 
-*(Lancer appears. Kicking out Ralsei from the Field)*
+<----->
 
-**Lancer:** * Ho ho ho! The heroes are already running away... And they didn't even know I was here. My dad's gonna make me Son of the Month!
+*(Lancer charges in on his flaming bicycle, sending Ralsei flying offscreen.)*
+**Lancer:** * Ho ho ho!
+**Lancer:** * The heroes are already running away...
+**Lancer:** * And they didn't even know I was here.
+**Lancer:** * My dad's gonna make me Son of the Month!
 **Susie:** * Who the hell are you!?
-**Lancer:** * I'm...! The bad guy. You CLOWNS want to seal our DARK FOUNTAIN, huh!? And - STILL picturing you guys as CLOWNS - Save the world from ETERNAL DARKNESS, huh!?
+**Lancer:** * I'm...!
+**Lancer:** * The bad guy.
+**Lancer:** * You CLOWNS want to seal our DARK FOUNTAIN, huh!?
+**Lancer:** * And - STILL picturing you guys as CLOWNS - Save the world from ETERNAL DARKNESS, huh!?
 **Susie:** * Eh.
-**Lancer:** * Don't try to deny it...! We both know you'll go EAST! It's your only way home! But, I, LANCER, won't let you go there! And I've got a flawless two step plan to ensure it. Step one. I thrash you. Step two. You lose!
+**Lancer:** * Don't try to deny it...!
+**Lancer:** * We both know you'll go EAST!
+**Lancer:** * It's your only way home!
+**Lancer:** * But, I, LANCER, won't let you go there!
+**Lancer:** * And I've got a flawless two step plan to ensure it.
+**Lancer:** * Step one. I thrash you. Step two. You lose!
 **Susie:** * Hmm. Nice plan, kid.
 **Lancer:** * R-really...?
 **Susie:** * Yeah, actually... Mind if we use it on you instead?
 
+*(A brief battle with Lancer ensues until his bike runs out of fuel.)*
+**Lancer:** * Wait! Wait a second! My bike's running out of fuel...!
+**Lancer:** * Alright, you punk-a-roos!
+**Lancer:** * You had the luck of the draw this time, but...
+**Lancer:** * Next time, the losers will be YOU!!!
+**Lancer:** * Hahaha!!! Bye, losers!! I gotta get home before dinner!!!
+
 <----->
 
-*(A battle with Lancer begins and ends quickly.)*
-
-**obj_lancerboss**
-
-**Lancer:** * Wait! Wait a second! My bike's running out of fuel...! Alright, you punk-a-roos! You had the luck of the draw this time, but... Next time, the losers will be YOU!!! Hahaha!!! Bye, losers!! I gotta get home before dinner!!!
-
-<----->
-
-**Ralsei:** * Are you two OK...? Um, allow me to introduce myself more properly, I am...
-**Susie:** * Jeez, can you take off that hood? I can barely hear you under there.
+*(Ralsei returns and takes off his hood.)*
+**Ralsei:** * Are you two OK...?
+**Ralsei:** * Um, allow me to introduce myself more properly, I am...
+**Susie:** * Jeez, can you take off that hood?
+**Susie:** * I can barely hear you under there.
 **Ralsei:** * U-ummm, alright...
-Hello everyone. I'm Ralsei. Kris, Susie... It's ever so wonderful to meet you! I'm certain we're going to become great friends, and,
+**Ralsei:** * Hello everyone.
+**Ralsei:** * I'm Ralsei.
+**Ralsei:** * Kris, Susie...
+**Ralsei:** * It's ever so wonderful to meet you!
 **Susie:** * Best way to leave is East, right?
 **Ralsei:** * Yes! That's where we'll...
 **Susie:** * Got it. See ya at school, Kris.
-**Ralsei:** * Umm... I suppose it's just the two of us, then... Kris, I'm a PRINCE, but... I, um, currently don't have any subjects. I've been waiting alone here... Um... My whole life for you two to arrive. So... I'm really happy to meet you. I hope we can be good friends, Kris. Let's try to find Susie. She must be to the southeast. You can lead the way, Kris!
-**Ralsei:** * I suppose it's just the two of us, then...
+
+*(Susie walks off to the east.)*
+**Ralsei:** * Umm... I suppose it's just the two of us, then...
 **Ralsei:** * Kris, I'm a PRINCE, but...
 **Ralsei:** * I, um, currently don't have any subjects.
 **Ralsei:** * I've been waiting alone here...
 **Ralsei:** * Um... My whole life for you two to arrive.
-**Ralsei:** * So...
-**Ralsei:** * I'm really happy to meet you.
+**Ralsei:** * So... I'm really happy to meet you.
 **Ralsei:** * I hope we can be good friends, Kris.
+**Ralsei:** * Let's try to find Susie.
+**Ralsei:** * She must be to the southeast.
+**Ralsei:** * You can lead the way, Kris!
 
-###**obj_dummyenemy**
+<----->
 
-**Ralsei:** * Oh, Kris! It's the training dummy I made! Now seems like a great chance to prepare for the enemy. Would you like me to teach you how to fight?
+*(Ralsei offers a combat tutorial using a training dummy.)*
+**Ralsei:** * Oh, Kris!
+**Ralsei:** * It's the training dummy I made!
+**Ralsei:** * Now seems like a great chance to prepare for the enemy.
+**Ralsei:** * Would you like me to teach you how to fight?
 > Yes
 
-**[obj_dummyenemy]**
-
 **Ralsei:** * OK! Get ready, Kris!
-**Ralsei:** * See that HEART, Kris? That's your SOUL, the culmination of your being! Within, it holds your WILL... your COMPASSION... ... and the FATE of the world. If it gets hit, you and your friends will lose HP. If everyone's HP reaches 0, we'll lose the battle. So, please take care to avoid the enemy's attack. Ready? Let's try dodging!
-
-**Ralsei:** * Great job, Kris! Now that you've gathered TP - How about spending that TP on one of my SPELLs? Because you hit the enemy enough, it got TIRED. Now, if I use my PACIFY spell on it... It'll fall asleep, and we'll win peacefully!
-
-**Ralsei:** * Great, Kris! We would have won the battle by now! Remember when you HUGGED the dummy by ACTing on it? Because of that, its name turned YELLOW! Now by using the SPARE command, you can win!
-
-**Ralsei:** * Great job, Kris! That'd be the end in a real battle! I'm really happy I had the chance to teach you, Kris!
-
-**Ralsei:** * Oh, that was fun! You're a wonderful student, Kris! ... and, er, in case you ever need a refresher, I... Here! I wrote a Manual for you and Susie!
+**Ralsei:** * See that HEART, Kris?
+**Ralsei:** * That's your SOUL, the culmination of your being!
+**Ralsei:** * Within, it holds your WILL... your COMPASSION... ... and the FATE of the world.
+**Ralsei:** * Great job, Kris!
+**Ralsei:** * Now that you've gathered TP - How about spending that TP on one of my SPELLs?
+**Ralsei:** * Because you hit the enemy enough, it got TIRED.
+**Ralsei:** * Now, if I use my PACIFY spell on it... It'll fall asleep, and we'll win peacefully!
+**Ralsei:** * Great, Kris!
+**Ralsei:** * We would have won the battle by now!
+**Ralsei:** * Remember when you HUGGED the dummy by ACTing on it?
+**Ralsei:** * Because of that, its name turned YELLOW!
+**Ralsei:** * Now by using the SPARE command, you can win!
+**Ralsei:** * Oh, that was fun!
+**Ralsei:** * You're a wonderful student, Kris! ... and, er, in case you ever need a refresher, I... Here!
+**Ralsei:** * I wrote a Manual for you and Susie!
 *(You got the Manual.)*
 
-###**obj_getsusieevent**
+*(Inspecting the cliff on the outskirts:)*
+*(Cliff where Lancer stood:)*
+**Ralsei:** * Come to think of it, how did Lancer get up there...?
+**Ralsei:** * I suppose he rode his bike up the side of the cliff...?
 
-**[obj_getsusieevent]**
+###**room_field1 — room_field_maze (Field of Hopes and Dreams)**
+*(obj_npc_sign, obj_getsusieevent, obj_smallcheckers_enemy, obj_scarelancerevent, obj_readable_room1)*
 
+*(Inspecting Lancer's signs across the Field:)*
+*(room_field1 (Left sign))*
+(Enemies ahead! You're gonna die!)*
+*(SIGNED, LANCER)*
+*(room_field1 (Right sign))*
+(If you're reading this... I guess you're dead.)*
+*(SIGNED, LANCER)*
+*(room_field2 (Sign))*
+(Hey, don't read this sign! It's a work in progress!)*
+*(SIGNED, LANCER)*
+*(room_field2A (Sign))*
+(These types of trees DON'T contain an item that can heal you.)*
+*(Whatever you do, DON'T check the tree and use [Menu] to open your menu!)*
+*(You got it!?)*
+*(SIGNED, LANCER)*
+*(room_field_puzzle1 (Sign))*
+(Check the clock. In order to solve this puzzle, you'll have to hurry.)*
+*(room_field_shop1 (Seam's Seap sign))*
+(Store to the left.)*
+*(Come on in and buy something...)*
+*(Or don't.)*
+
+<----->
+
+*(Kris and Ralsei find Susie stuck behind a locked gate.)*
 **Susie:** * Ugh, open up you stupid door!
 **Susie:** * Oh, great. It's YOU GUYS.
-
-**Ralsei:** * Susie! We were ever so worried about you! ... um, how'd you get past those spikes before?
-
+**Ralsei:** * Susie!
+**Ralsei:** * We were ever so worried about you! ... um, how'd you get past those spikes before?
 **Susie:** * Walked through 'em. But this door... Sucks.
-
-**Ralsei:** * Aww, don't worry, Susie! It'll open after we solve the puzzle over there!
+**Ralsei:** * Aww, don't worry, Susie!
+**Ralsei:** * It'll open after we solve the puzzle over there!
 **Susie:** * Nice. Tell me when you finish it.
-**Ralsei:** * Uh, Susie. We need YOU to finish it. Sometimes, proceeding will take all 3 of us. Furthermore, only Kris can seal the DARK FOUNTAIN... So if you don't accompany us, you won't make it home!
-
+**Ralsei:** * Uh, Susie.
+**Ralsei:** * We need YOU to finish it.
+**Ralsei:** * Sometimes, proceeding will take all 3 of us.
+**Ralsei:** * Furthermore, only Kris can seal the DARK FOUNTAIN...
+**Ralsei:** * So if you don't accompany us, you won't make it home!
 **Susie:** * ... So you're saying I HAVE to stick with you guys.
-
 **Ralsei:** * Yep!
-
 **Susie:** * ... Let's just get this over with.
 
+*(After solving the puzzle, Susie reluctantly joins the party—walking far behind them.)*
 **Ralsei:** * Yahoo! Susie's back on the team! Cue the fanfare!
 *(Susie joined the party!)*
 *(Susie follows at a distance such that no one can tell she's associated!)*
 
-###**obj_smallcheckers_enemy**
+*(Inspecting Lancer's sign nearby:)*
+*(room_field_getsusie (Sign))*
+(Heheheheh!!! I sneaked by and made a sign!!)*
+*(SIGNED, LANCER)*
 
-*(The party encounters C.Round.)*
+<----->
 
-**Ralsei:** * Aww, look, Susie! It seems harmless! If you act nice, we might win without hurting it!
+*(The party encounters C. Round.)*
+**Ralsei:** * Aww, look, Susie!
+**Ralsei:** * It seems harmless!
+**Ralsei:** * If you act nice, we might win without hurting it!
+**Susie:** * ... okay, okay.
+**Susie:** * Hey, little guy.
+**Susie:** * I really like the ax in your face.
 
-**Susie:** * ... okay, okay. Hey, little guy. I really like the ax in your face.
+*(Susie's "compliment" fails, and she defeats C. Round by force.)*
 
-*(Susie's compliment fails, and the battle continues until Uncrowned C.Round is defeated.)*
+<----->
 
-
-###**obj_scarelancerevent**
-**Lancer:** * Well, flip my flapjacks! The CLOWN are back in TOWN! Well, bad news! Since you last saw me several minutes ago... I've created a brand new fighting team ready to stop you!
-**Lancer:** * Not even the purple girl can stop me now!! Ho ho ho!!! Are you ready to be... 
-
-**Susie:** * Stop.
-**Susie:** * Stop talking.
-
-**Susie:** * 'Ho ho ho?' What is that. Why are you saying that. 
-
-**Lancer:** * 'Ho ho ho?'
-**Lancer:** * It's my evil laugh! 
-**Lancer:** * Scary, right!? 
-
+*(Lancer ambushes the party again.)*
+**Lancer:** * Well, flip my flapjacks!
+**Lancer:** * The CLOWNS are back in TOWN!
+**Lancer:** * Well, bad news!
+**Lancer:** * Since you last saw me several minutes ago...
+**Lancer:** * I've created a brand new fighting team ready to stop you!
+**Lancer:** * Not even the purple girl can stop me now!!
+**Lancer:** * Ho ho ho!!!
+**Lancer:** * Are you ready to be...
+**Susie:** * Stop. Stop talking.
+**Susie:** * 'Ho ho ho?' What is that. Why are you saying that.
+**Lancer:** * 'Ho ho ho?' It's my evil laugh! Scary, right!?
 **Susie:** * You sound like baby Santa Claus.
-
 **Lancer:** * ... Uh, you mean, like, in a badass way...?
-
 **Susie:** * Shut up. You REALLY think you know how to be SCARY?
-
 **Lancer:** * W... well... I...
-
 **Susie:** * Wrong.
 **Susie:** * Man, wannabe tough guys like you REALLY piss me off.
-**Susie:** * Face it.  You wouldn't know SCARY...
+**Susie:** * Face it.
+**Susie:** * You wouldn't know SCARY...
 **Susie:** * If it picked you up and bit your face off.
-
 **Lancer:** * Th-that's not true...
-
 **Susie:** * Oh, really?
 **Susie:** * Then why don't we PROVE IT?
 **Susie:** * We'll start with the part...
 **Susie:** * Where your face gets bit off.
-
 **Susie:** * AHHHHH HA HA HA HA HA HA HA HA!!!!
-
 **Lancer:** * Ohhhhh, OK. I get it! Thank you, purple girl!
-
 **Susie:** * ... What?
-
-**Lancer:** * Thanks! It was kind of you! 
+**Lancer:** * Thanks!
+**Lancer:** * It was kind of you!
 **Lancer:** * To teach me how to be scary!
 **Lancer:** * With an evil laugh!
-
 **Susie:** * Hey, I wasn't...
-
-**Lancer:** * And now...! You're going to be thrashed! AHHHHH HA HA HA HA HA HA HA HA!!!! 
+**Lancer:** * And now...!
+**Lancer:** * You're going to be thrashed!
+**Lancer:** * AHHHHH HA HA HA HA HA HA HA HA!!!!
 **Lancer:** * Merry Christmas!
-
 **Susie:** * (I guess that's KIND OF an improvement...)
 
-###**obj_lancerscare2**
+<----->
 
-**Lancer:** * Well, flip my flapjacks! The CLOWNS are back in TOWN! Well, bad news! Since you last saw me several minutes ago... I've created a brand new fighting team ready to stop you! Not even the purple girl can stop me now!! Ho ho ho!!! Are you ready to be...
+*(Inspecting signs in `room_field_maze`, `room_field3`, `room_field_puzzletutorial` & `room_field_secret1`:)*
+*(room_field_maze (Sign 1))*
+(Behold, the Maze of Death! Prepare to GET LOST, clowns!!!)*
+*(SIGNED, LANCER)*
+*(room_field_maze (Sign 2))*
+(Feeling lost yet!? You must be UTTERLY HELPLESS among these twists and turns!)*
+*(Your sense of direction won't save you now!)*
+*(SIGNED, LANCER)*
+*(room_field_maze (Sign 3))*
+(Hey, wait!! Where am I!? Help! Somebody help! I'm lost!!)*
+*(SIGNED, LANCER)*
+*(room_field_maze (Sign 4))*
+(Oh, it's just this way.)*
+*(SIGNED, LANCER)*
+*(room_field_maze (Sign 5))*
+(Hey, don't look! This sign's private!)*
+*(SIGNED, LANCER)*
+*(room_field3 (Clover's sign))*
+(Hathy, in case you wanted to make us a birthday gift...)*
+*(My favorite things are trees, boys, and sports!)*
+*(SIGNED, CLOVER)*
+*(room_field_puzzletutorial (Sign))*
+*"Hole Goals"* *$1 - Monthly tutorial, weekly. $10 - Weekly tutorial, monthly. $100 - Stop making tutorials.*
+*(room_field_secret1 (Sign))*
+(From the bottom, the order of our rooms in Card Castle.)*
+*(Of course, if you haven't been there, you won't know it.)*
+*(On repeat: Really emphasizing that it's impossible if you haven't been there...)*
 
-**Susie:** * Stop. Stop talking. "Ho ho ho?" What is that. Why are you saying that. You sound like baby Santa Claus.
+###**room_field_checkers1 — room_field_checkers6 (Great Board)**
+*(obj_lancerscare2, obj_checker_animtest, obj_susieandlancer_event, obj_readable_room1)*
 
-**Lancer:** * Ha ha ha... So you've begun to cross the GREAT BOARD... The halfway point to our castle. Hmm... impressive. So, it's a shame... You won't make it a step further!!! 'Cause my GUYS are about to smash you into blood! Lots of blood! Splooshing blood! Very gross and bad!
-Hey, purple girl, was that scarier?
+*(Inspecting objects on the Great Board:)*
+*(Light beams:)*
+    *(When you step into the light, you'll return to where you were before.)*
+*(Walls in `room_field_checkers5`:)*
+    *(Touching a wall slows your run.)*
+
+<----->
+
+*(Lancer greets the party on the Great Board and tests his new scary persona.)*
+**Lancer:** * Ha ha ha... So you've begun to cross the GREAT BOARD...
+**Lancer:** * The halfway point to our castle.
+**Lancer:** * Hmm... impressive.
+**Lancer:** * So, it's a shame...
+**Lancer:** * You won't make it a step further!!!
+**Lancer:** * 'Cause my GUYS are about to smash you into blood!
+**Lancer:** * Lots of blood!
+**Lancer:** * Splooshing blood!
+**Lancer:** * Very gross and bad!
+**Lancer:** * Hey, purple girl, was that scarier?
 **Susie:** * Why are you asking ME!?
-**Lancer:** * Because you're really cool at being terrifying! I wanna be as scary as you!
-**Susie:** * You... Want to be like ME? ... Well, that's stupid. ... But, umm, the new laugh isn't as awful. And saying you'd turn us into blood is, uh, cool. ... what the hell is up with the bucket, though?
+**Lancer:** * Because you're really cool at being terrifying!
+**Lancer:** * I wanna be as scary as you!
+**Susie:** * You...
+**Susie:** * Want to be like ME?
+**Susie:** * ...
+**Susie:** * Well, that's stupid.
+**Susie:** * ...
+**Susie:** * But, umm, the new laugh isn't as awful.
+**Susie:** * And saying you'd turn us into blood is, uh, cool. ... what the hell is up with the bucket, though?
 **Lancer:** * It's to put the blood in.
 **Susie:** * Oh.
-**Lancer:** * Yeah, I'm not, uh, supposed to make a mess. Anyway, thanks for your feedback! I'm really feeling scary!
+**Lancer:** * Yeah, I'm not, uh, supposed to make a mess.
+**Lancer:** * Anyway, thanks for your feedback!
+**Lancer:** * I'm really feeling scary!
+**Lancer:** * Hey, I've just been calling you guys CLOWNS...
+**Lancer:** * Does your team have an OFFICIAL NAME or something?
 
-**Lancer:** * Hey, I've just been calling you guys CLOWNS... Does your team have an OFFICIAL NAME or something?
-*(Kris draws a name from a bucket.)*
+*(Kris draws a slip of paper from Lancer's bucket.)*
 **Lancer:** * OK!! And your name is...! The Fun Gang!
 **Susie:** * It's perfect!!!
 **Lancer:** * Well, see ya, Fun Gang!
 
-###**obj_checker_animtest**
+<----->
 
-**Lancer:** * Hohoho... Well STEP on my BOOTS. If it isn't the Fun Gang. You boys or girls had better turn back while you can.
+*(At the end of the Great Board, a giant crown falls onto a tiny C. Round, transforming it into K. Round.)*
+**Lancer:** * Hohoho...
+**Lancer:** * Well STEP on my BOOTS.
+**Lancer:** * If it isn't the Fun Gang.
+**Lancer:** * You boys or girls had better turn back while you can.
 **Ralsei:** * Lancer!!! What is it this time!?
-**Lancer:** * Hohoho... I'm simply warning you...! Something EXTREMELY dangerous is lying ahead!
+**Lancer:** * Hohoho...
+**Lancer:** * I'm simply warning you...!
+**Lancer:** * Something EXTREMELY dangerous is lying ahead!
 **Ralsei:** * Wh... What is it!?
-*(K. Round appears)*
+
+*(K. Round appears.)*
 **Susie:** * THAT??? THAT'S what you're afraid of???
 **Lancer:** * W... Wow, purple girl! You aren't scared!?
 **Susie:** * Heh, why would I be? What's it gonna do?
 **Lancer:** * Hmm, well, normally... It crushes people to death, I think.
 
-*(The party encounters K.Round.)*
-
-**Ralsei:** * Susie! Stop attacking it! You're making it stronger!
-
-**Susie:** * Pssh, and let it think I'm AFRAID? No way!
-
-*(Kris and Ralsei bow to K.Round, Thoughtlessly attacking Self-regenerating K.Round )*
-
-**Ralsei:** * That's it, Kris! If we can get its crown off... It should turn back into a little guy...! Susie! Help us bow at it!
-
-**Susie:** * Nah, its crown'll come off... When I smash this guy to the GROUND!
-
-*(They tricking K.Round to bow, untill the crown off and ending the battle.)*
-
-###**obj_susieandlancer_event**
-
+*(Battle with K. Round begins. Susie refuses to stop attacking while Kris and Ralsei bow to loosen its crown until it falls off.)*
 **Ralsei:** * We... We did it!?
-**Lancer:** * Wow!! You clowns really ARE heroes!! You saved the next twenty minutes of my life!!
-
+**Lancer:** * Wow!!
+**Lancer:** * You clowns really ARE heroes!!
+**Lancer:** * You saved the next twenty minutes of my life!!
 **Susie:** * Yeah, yeah, I am pretty great, huh...?
-
-**Ralsei:** * Ummm, Susie...? Not to downplay your contributions, but... You... didn't actually help at all. You only made everything WORSE by attacking it. If you had just acted nice to it in the first place... We could have avoided that entire battle.
-
-**Susie:** * Huh? Are you FOR REAL? That thing was BLOODTHIRSTY!!! The only thing keeping it at bay was MY AX!
-**Ralsei:** * And, earlier, you terrorized those troops...
-
-**Susie:** * Those guys were ENEMIES. They're FOR terrorizing.
-
-**Ralsei:** * And before that, you ate an innocent person's cake...
-
-**Susie:** * Cakes... are also my enemy.
-
-**Ralsei:** * ... Susie... Whether you like it or not... You're a hero. One with the power to bring peace to the future. Could you please start... acting like one?
-
-**Susie:** * Yeah, when you lay it out like that... I've been a pretty bad hero, haven't I? ... Alright, Ralsei. You got it. I'll change my ways. From now on, I won't be such a rotten hero anymore. I'll just be one of the BAD GUYS instead!
+**Ralsei:** * Ummm, Susie...?
+**Ralsei:** * Not to downplay your contributions, but...
+**Ralsei:** * You... didn't actually help at all.
+**Ralsei:** * You only made everything WORSE by attacking it.
+**Ralsei:** * If you had just acted nice to it in the first place...
+**Ralsei:** * We could have avoided that entire battle.
+**Susie:** * Huh?
+**Susie:** * Are you FOR REAL?
+**Susie:** * That thing was BLOODTHIRSTY!!!
+**Susie:** * The only thing keeping it at bay was MY AX!
+**Ralsei:** * ...
+**Ralsei:** * Susie...
+**Ralsei:** * Whether you like it or not...
+**Ralsei:** * You're a hero.
+**Ralsei:** * One with the power to bring peace to the future.
+**Ralsei:** * Could you please start... acting like one?
+**Susie:** * Yeah, when you lay it out like that...
+**Susie:** * I've been a pretty bad hero, haven't I?
+**Susie:** * ...
+**Susie:** * Alright, Ralsei.
+**Susie:** * You got it.
+**Susie:** * I'll change my ways.
+**Susie:** * From now on, I won't be such a rotten hero anymore.
+**Susie:** * I'll just be one of the BAD GUYS instead!
 **Lancer:** * R... Really!? You're going to be on MY team?
 **Susie:** * Yeah, sounds way easier, honestly.
-
 **Ralsei:** * Susie, you can't just -
-
 **Lancer:** * Quiet, Toothpaste Boy! Susie is MY comrade now!
 **Susie:** * Hahaha, yeah, Toothpaste Boy!
 **Lancer:** * We're going to have monogrammed track jackets!
@@ -508,41 +811,45 @@ Hey, purple girl, was that scarier?
 **Susie:** * Ummm, yeah? Anyway, uhh, see you guys never.
 **Lancer:** * Haha!! If you can even last that long!
 
-*(Susie joins Lancer's team.)*
+*(Susie leaves the party and joins Lancer.)*
 
-###**obj_susiebadguy_event**
+###**room_forest_area1 — room_forest_area5 (Scarlet Forest)**
+*(obj_susiebadguy_event, Salsa_Scene, obj_suitspuzzle_event, obj_cloverpuzzle_event, obj_clubsenemy, obj_readable_room1)*
 
+*(Susie and Lancer unveil their new villainous team.)*
 **Ralsei:** * Susie...! Lancer...!
-
 **Lancer:** * Heheheh...
-
-**Susie:** * Well if it isn't the so-called Heroes...! Are you finally ready to see what happens... When you try to act soft... Against a team that crushes ANYONE in their way?
-
+**Susie:** * Well if it isn't the so-called Heroes...!
+**Susie:** * Are you finally ready to see what happens...
+**Susie:** * When you try to act soft...
+**Susie:** * Against a team that crushes ANYONE in their way?
 **Lancer:** * Dark Jack Lancer!
 **Susie:** * Violent Ax Susie!
 **Lancer:** * Together we are...
 **Susie & Lancer:** * The DARK Fun Gang!
-
 **Ralsei:** * Um... So what's your, um, evil plan?
-
-**Susie:** * Huh? Dude, we JUST formed our team. We haven't done anything past our intro yet.
-
+**Susie:** * Huh?
+**Susie:** * Dude, we JUST formed our team.
+**Susie:** * We haven't done anything past our intro yet.
 **Lancer:** * Have a little patience, please...
-
 **Ralsei:** * Oh, um, sorry... We're, um, looking forward to the rest!
-
-**Susie:** * Heh, well, you won't have to look forward for long. Starting now... We're going to work CEASELESSLY... Unstoppably... To make an evil plan to THRASH you clowns. Watch your backs.
-
+**Susie:** * Heh, well, you won't have to look forward for long.
+**Susie:** * Starting now...
+**Susie:** * We're going to work CEASELESSLY...
+**Susie:** * Unstoppably...
+**Susie:** * To make an evil plan to THRASH you clowns.
+**Susie:** * Watch your backs.
 **Lancer:** * And your fronts!
 
+<----->
 
-###**scr_text-1455-1528->Salsa_Scene**
+*(Kris and Ralsei find Susie and Lancer snacking out of a tree stump.)*
 **Ralsei:** * How's the evil scheming going?
 **Ralsei:** * Huh? Oh, that?
-**Susie:** * We, uh, got bored.
-**Susie:** * So we're having a snack.
+**Susie:** * We, uh, got bored. So we're having a snack.
 **Ralsei:** * ... I see.
-**Susie:** * C'mon! All I ate for breakfast was chalk!
+**Susie:** * C'mon!
+**Susie:** * All I ate for breakfast was chalk!
 **Susie:** * And I didn't eat anything!
 **Ralsei:** * Sorry. What are you two having, exactly...?
 **Lancer:** * Just a daily treasure I hid in this stump's orifice.
@@ -551,114 +858,114 @@ Hey, purple girl, was that scarier?
 **Ralsei:** * Kris, do you want to, um, try it?
 >**(Choose an option)**
 >
-> >**Ralsei will try it**
+> >**Ralsei will try it:**
 > >
-> >**Ralsei:** * Oh, there's a...
-> >**Ralsei:** * Honeypot? Inside?
-> >**Ralsei:** * ... It's full of salsa.
+> >**Ralsei:** * Oh, there's a... Honeypot? Inside? ... It's full of salsa.
 > >**Lancer:** * Bingo, you sweet little pumpkin!
 > >**Lancer:** * It's my secret stash.
 > >**Lancer:** * A little snackeroo from me to you...
-> >**Ralsei:** * ...
-> >**Ralsei:** * Mmmm. Yummy. It's delicious...
+> >**Ralsei:** * ... Mmmm. Yummy. It's delicious...
 > >**Susie:** * C'mon, you're just pretending to eat it!
 > >**Lancer:** * Haha, yeah! That's what I do, too!
 > >**Susie:** * ?????
 >
-> >**Kris will try it**
+> >**Kris will try it:**
 > >
-> >**(There was a honeypot of salsa inside the stump.)**
-> >**(You ate some salsa.)**
-> >**(It recovered... something.)**
-> >**(Not HP.)**
-> >**(Just... something.)**
-> >**Ralsei:** * Mmm...
-> >**Ralsei:** * Hey, what's in this?
+> >*(There was a honeypot of salsa inside the stump.)*
+> >*(You ate some salsa.)*
+> >*(It recovered... something.)*
+> >*(Not HP.)*
+> >*(Just... something.)*
+> >**Ralsei:** * Mmm... Hey, what's in this?
 > >**Lancer:** * I don't know!
 >
-> >**Decline**
+> >**Decline:**
 > >
 > >**Susie:** * Look, if no one else will eat it, I'll try it!
-> >**Susie:** * ... there's a jar of... Blood...?
-> >**Susie:** * In here.
-> >**Lancer:** * No, no.
-> >**Lancer:** * It's merely a pot of free-range salsa.
+> >**Susie:** * ... there's a jar of... Blood...? In here.
+> >**Lancer:** * No, no. It's merely a pot of free-range salsa.
 > >**Susie:** * Thanks, that's actually more gross somehow.
 > >**Lancer:** * Any time
 
-###**obj_suitspuzzle_event**
+*(Inspecting the stump afterwards:)*
+*(room_forest_area1)*
+(It's a stump with some kind of dinner hole in it.)*
 
+<----->
+
+*(Suits puzzle in `room_forest_puzzle1` & `room_forest_area3`:)*
+*(room_forest_puzzle1 (Sign))*
+(Enter the password!)*
+*(Note: Due to everyone forgetting the password, it's written at the top.)*
 **Lancer:** * Then add a mustache over there...
 **Susie:** * Hee hee, like this?
 **Lancer:** * Haha! Yeah! Like that!
-
 **Ralsei:** * How's the scheming coming along, you two?
-
 **Susie:** * Hey, don't LOOK! We aren't done yet!
 **Lancer:** * You're going to spoil it for yourselves!
-
-**Ralsei:** * Sorry! Sorry. ... I notice there is a puzzle here. Would you two... like to... do it...?
-
-**Susie:** * Uh, no. That's for heroes. We're bad guys. We don't have to do anything.
-
+**Ralsei:** * Sorry!
+**Ralsei:** * Sorry.
+**Ralsei:** * ...
+**Ralsei:** * I notice there is a puzzle here.
+**Ralsei:** * Would you two... like to... do it...?
+**Susie:** * Uh, no.
+**Susie:** * That's for heroes.
+**Susie:** * We're bad guys.
+**Susie:** * We don't have to do anything.
 **Lancer:** * Except scheme.
-
 **Susie:** * Yeah. Except scheme. So have fun, we'll be here.
-
 **Ralsei:** * ...? Just do the puzzle, Kris.
 
 *(Kris and Ralsei solve the puzzle.)*
-
 **Susie:** * Heh, thanks for doing the puzzle for us, losers!
-
 **Lancer:** * Hahaha! Thank you so much, losers! We were having trouble!
 
-###**obj_cloverpuzzle_event**
+<----->
 
-(It looks like it's supposed to be the solution to a puzzle...)
-(But, it's been vandalized with a calligraphy pen.)
-(Looks like the order of symbols was RED-BLACK-RED.)
-
-**Smart Mouth:** * RK came by... What a hunk! He vandalized the puzzle to stop the Lightners... But WE know the answers!
-**Smart Mouth:** * Oh, you wanna get through!? Of course we'll tell you!!!
-**Smart Mouth:** * Ummm... The first symbol is a HEART! Haha, just like LOVE! Does that help!?
-
-**Nice Mouth:** * Um, symbol puzzle...? All the symbols were different... I think.
+*(Vandalized puzzle & Clover in `room_forest_area3`:)*
+*(Sign:)*
+    *(It looks like it's supposed to be the solution to a puzzle...)*
+*(But, it's been vandalized with a calligraphy pen.)*
+*(Looks like the order of symbols was RED-BLACK-RED.)*
+**Smart Mouth:** * RK came by... What a hunk!
+**Smart Mouth:** * He vandalized the puzzle to stop the Lightners...
+**Smart Mouth:** * But WE know the answers!
+**Smart Mouth:** * Oh, you wanna get through!?
+**Smart Mouth:** * Of course we'll tell you!!!
+**Smart Mouth:** * Ummm...
+**Smart Mouth:** * The first symbol is a HEART!
+**Smart Mouth:** * Haha, just like LOVE!
+**Smart Mouth:** * Does that help!?
+**Nice Mouth:** * Um, symbol puzzle...?
+**Nice Mouth:** * All the symbols were different...
+**Nice Mouth:** * I think.
 **Nice Mouth:** * You can, um... still see the colors they were, too...
 **Nice Mouth:** * Sorry I can't be any more help...
-
-**Anger Mouth:** * Huh!? Symbol puzzle...!? Why should --WE-- care!?
+**Anger Mouth:** * Huh!?
+**Anger Mouth:** * Symbol puzzle...!?
+**Anger Mouth:** * Why should --WE-- care!?
 **Anger Mouth:** * NONE of the symbols are CLUBs!
 **Anger Mouth:** * ARRRGH, it's downright insulting!
 
----(AFTER_PUZZLE)---
-
+*(After solving the puzzle — if you talked to Clover first:)*
 **Smart Mouth:** * Heyy~! It's my birthday today~!
 **Anger Mouth:** * And you didn't even SAY HELLO!?
 **Nice Mouth:** * That's fine, actually...
-
-**Smart Mouth:** * Stop and say hi, folks~!
-**Anger Mouth:** * Shut up! They don't DESERVE us!
-**Nice Mouth:** * H-hey, calm down, you two.
-
 **Smart Mouth:** * Let's celebrate my birthday~!
 **Anger Mouth:** * Yeah, get ready to HURT!
 **Nice Mouth:** * Oh, I'm s-sorry about this...!
 
-<----->
-(IF SOLVED PUZZLE WITHOUT CLOVER'S HEADS HELP)
+*(After solving the puzzle — if solved without Clover's help:)*
 **Smart Mouth:** * Oh, you don't know the day?
 **Anger Mouth:** * You mean you FORGOT!?
 **Nice Mouth:** * That's OK, you don't know us.
-
 **Smart Mouth:** * It's our birthday~! Yayyyy~!
 **Anger Mouth:** * And you're gonna REGRET IT!
 **Nice Mouth:** * Oh, I'm sorry about this...
 
-###**obj_clubsenemy & obj_clubsenemy_old**
+###**obj_clubsenemy & obj_clubsenemy_old (Clover Battle)**
 
 *(Battle Dialogue)*
-
 **Smart Mouth:** * Nice to meet you!
 **Anger Mouth:** * Die! Die! Die!
 **Nice Mouth:** * Please ignore them.
@@ -687,7 +994,6 @@ Hey, purple girl, was that scarier?
 **Anger Mouth:** * WHAT!? NO! It's MY birthday!
 **Nice Mouth:** * We're triplets...
 
-
 *(Flavor Text)*
 
 * *Clover flashes a trio of terrible smiles.*
@@ -703,109 +1009,87 @@ Hey, purple girl, was that scarier?
 
 *(Check Text)*
 
-**CLOVER - AT 8 DF 2*
-*   *Two heads are better than one!*
-**Three... maybe not.*
+**CLOVER - AT 8 DF 2**
+* *Two heads are better than one!*
+* *Three... maybe not.*
 
 *(ACT Options & Results)*
 
 *(Birthday Dialogue)*
-```
 **Ralsei:** * Ummm, what would you like for your birthday?
 **Smart Mouth:** * Let's just have a nice chat~
 **Anger Mouth:** * You IDIOT! Ask for a GIFT!!!
 **Nice Mouth:** * (Just discuss our likes.)
-```
-*   *You brought up the topic of POLITICS. CLOVER started to argue.*
-```
+
+* *You brought up the topic of POLITICS. CLOVER started to argue.*
 **Smart Mouth:** * The King is great!
 **Anger Mouth:** * He's TERRIBLE!
 **Nice Mouth:** * Please stop, you two...
-```
-*   *You brought up the topic of RELIGION. CLOVER started to argue.*
-```
+
+* *You brought up the topic of RELIGION. CLOVER started to argue.*
 **Smart Mouth:** * An angel is watching us.
 **Anger Mouth:** * You BELIEVE that garbage?
 **Nice Mouth:** * Please stop, you two...
-```
-*   *You brought up the topic of KINDNESS. CLOVER started to argue.*
-```
+
+* *You brought up the topic of KINDNESS. CLOVER started to argue.*
 **Smart Mouth:** * Lightners deserve respect.
 **Anger Mouth:** * Hell no! They can all die!
 **Nice Mouth:** * Please stop, you two...
-```
-*   *You brought up the topic of GUNCONTROL. CLOVER started to argue.*
-```
+
+* *You brought up the topic of GUNCONTROL. CLOVER started to argue.*
 **Smart Mouth:** * I use a gamepad to aim!
 **Anger Mouth:** * IDIOT! Mouse and keyboard!
 **Nice Mouth:** * Please stop, you two...
-```
-*   *You brought up the topic of GHOSTS. CLOVER started to argue.*
-```
+
+* *You brought up the topic of GHOSTS. CLOVER started to argue.*
 **Smart Mouth:** * A ghost told me I was stupid.
 **Anger Mouth:** * That was me, you idiot!
 **Nice Mouth:** * Please stop, you two...
-```
-*    *You brought up the topic of GAMES. CLOVER started to argue.*
-```
+
+* *You brought up the topic of GAMES. CLOVER started to argue.*
 **Smart Mouth:** * Our favorite video game is...
 **Anger Mouth:** * Shut up!! They'll make fun of us!!!
 **Nice Mouth:** * Please stop, you two...
-```
-*    *You brought up the topic of Animals. Clover didn't seem to care...*
-```
+
+* *You brought up the topic of Animals. Clover didn't seem to care...*
 **Smart Mouth:** * Animals are kind of nasty.
 **Anger Mouth:** * Just AWFUL in concept.
 **Nice Mouth:** * (Never seen one, but...)
-```
+
 *(If you talk about Sports)*
-```
 * *You brought up the topic of SPORTS. CLOVER seems relieved.*
-
 **Ralsei:** * Do you like, um... Sports?
-
 **Smart Mouth:** * I wanna eat a football.
 **Anger Mouth:** * Sports! My favorite food!
 **Nice Mouth:** * Oh! I love you two!
-
 **Smart Mouth:** * Spaghetti and tennis balls.
 **Anger Mouth:** * That's GENIUS!
 **Nice Mouth:** * We really agree on it.
-**(Seems like Clover enjoyed talking about that...)*
+**(Seems like Clover enjoyed talking about that...)**
 
-```
-* *You brought up the topic of CUTEBOYS. CLOVER seems excited.*
-```
 *(If you talk about Boys)*
-
+* *You brought up the topic of CUTEBOYS. CLOVER seems excited.*
 **Ralsei:** * Ummm... What kind of "Boys" do you like?
-
 **Smart Mouth:** * Cute ones! Hmm hmm~
 **Anger Mouth:** * NICE ONES, like I AM!
 **Nice Mouth:** * None... Um, I mean, all.
-
 **Smart Mouth:** * Oh, oh! That boy is ever so cute!
 **Anger Mouth:** * So fluffy! I want to pet him!
 **Nice Mouth:** * HIM??? ... err, sure.
-
 **Smart Mouth:** * Oh, oh! I want a sweet boy.
 **Anger Mouth:** * Someone NICE, like me!
 **Nice Mouth:** * ... Sure, I guess.
-
 **Smart Mouth:** * Glasses are cute, I think...
 **Anger Mouth:** * Fluffy! Glasses! That's it!
 **Nice Mouth:** * HIM??? ... err, sure.
+**(Seems like Clover enjoyed talking about that...)**
 
-*   *(Seems like Clover enjoyed talking about that...)*
-```
-**You brought up the topic of TREES. CLOVER seems relieved / happy...*
-```
+* *You brought up the topic of TREES. CLOVER seems relieved / happy...*
 **Smart Mouth:** * I love the smell of trees.
 **Anger Mouth:** * Oh! Me too!
 **Nice Mouth:** * Pollen makes me... Uh, sure!
-```
-UNIDENTIFIED
-```
+
+*(Other ACT reactions)*
 **Smart Mouth:** * Aww, he MADE that!? So caring!
 **Anger Mouth:** * It's SOOO cute! I want it!
 **Nice Mouth:** * (Isn't it a bit... boring? / childish?)
@@ -813,551 +1097,697 @@ UNIDENTIFIED
 **Smart Mouth:** * Ouchy! That hurts!
 **Anger Mouth:** * Suck it up, idiot!
 **Nice Mouth:** * (We're fighting again!?)
-```
-*   *You and Ralsei warned Clover/the enemies about Susie. The enemy/Everyone went on guard.*
+
+* *You and Ralsei warned Clover/the enemies about Susie. The enemy/Everyone went on guard.*
 
 *(If you talk about something they dislike)*
-```
-**(Seems like you should talk about something else...)*
-```
+**(Seems like you should talk about something else...)**
 
-###**obj_thrashmaker_event**
 
-**Lancer:** * Oh, woe! Woe is me...! Rows and rows of woes and woes! If only a hero would help...
+* *You brought up the topic of TREES. CLOVER seems relieved / happy...*
+**Smart Mouth:** * I love the smell of trees.
+**Anger Mouth:** * Oh! Me too!
+**Nice Mouth:** * Pollen makes me... Uh, sure!
 
+*(Unused Manual ACT reactions)*
+**Smart Mouth:** * Aww, he MADE that!? So caring!
+**Anger Mouth:** * It's SOOO cute! I want it!
+**Nice Mouth:** * (Isn't it a bit... boring? / childish?)
+
+**Smart Mouth:** * Ouchy! That hurts!
+**Anger Mouth:** * Suck it up, idiot!
+**Nice Mouth:** * (We're fighting again!?)
+
+* *You and Ralsei warned Clover/the enemies about Susie. The enemy/Everyone went on guard.*
+
+*(If you talk about something they dislike)*
+**(Seems like you should talk about something else...)**
+
+*(After talking about all three of Clover's favorite topics — Sports, Cute Boys, and Trees — her name turns yellow.)*
+*(SPARED)*
+
+
+*(Inspecting the hole in `room_forest_area3` afterwards:)*
+*(Hole:)*
+    *(Just a regular hole...)*
+
+<----->
+
+*(Inspecting `room_forest_area5`:)*
+*(Sign:)*
+    *(Revolve around the center, and look carefully.)*
+*(The darker it gets, the more you can see.)*
+*(Hidden tree switch:)*
+    *(..!)*
+*(Though hard to see, there was a switch in the tree...!)*
+**Ralsei:** * ...?
+**Ralsei:** * How'd you know that was there, Kris?
+**Ralsei:** * You're really amazing, you know that, Kris...?
+*(On repeat)*: *(Doesn't seem to be anything else interesting in the tree.)*
+*(Blocking tree:)*
+    *(There's a tree blocking the way.)*
+*(Might look like you can walk around it, but that's definitely not the case.)*
+
+###**room_forest_starwalker & room_man (Secret Rooms)**
+*(obj_readable_room1)*
+
+*(room_forest_starwalker (Starwalker's room))*
+  *(First interaction:)*
+    *(Got $40 from Starwalker's ambient luster.)*
+  *(On repeat:)*
+    *(Can't get any more.)*
+*(room_man (Mystery Man behind the tree))*
+  *(Before getting the Egg:)*
+    *(He is behind the tree.)*
+  *(After getting the Egg:)*
+    *(It is a tree.)*
+*(Well, there is not a man here.)*
+
+
+
+###**room_forest_thrashmaker, room_forest_maze & room_forest_battle**
+*(obj_thrashmaker_event, obj_susie_lancer_chillout, obj_the_maze, obj_lancerbattle2_event, obj_thrashafter_event, obj_thrashafter_follow)*
+
+*(Lancer in a fake mustache tricks Kris and Ralsei into designing his "evil plan".)*
+**Lancer:** * Oh, woe!
+**Lancer:** * Woe is me...!
+**Lancer:** * Rows and rows of woes and woes!
+**Lancer:** * If only a hero would help...
 **Ralsei:** * Lancer...? Is everything alright...?
-
 **Lancer:** * Oh, I'm not Lancer! I'm just a sweet little boy!
 **Ralsei:** * Why does a sweet little boy have a mustache.
-
 **Lancer:** * As a disguise.
-
 **Ralsei:** * ... so what kind of help do you need?
+**Lancer:** * See, I have this EVIL PLAN that I need to make...
+**Lancer:** * To impress my cool friend Susie!!!
+**Ralsei:** * (Kris, if it's for friendship...) Well then, we'll gladly help.
+**Ralsei:** * What shall we do?
+**Lancer:** * It's all on the paper, you delicious little apple!
+**Lancer:** * Just fill it with the most evil thing you can imagine!
+**Lancer:** * Ho ho ho!
+**Lancer:** * Let the Clown-Generated-Content begin!
 
-**Lancer:** * See, I have this EVIL PLAN that I need to make... To impress my cool friend Susie!!!
-
-**Ralsei:** * (Kris, if it's for friendship...) Well then, we'll gladly help. What shall we do?
-**Lancer:** * It's all on the paper, you delicious little apple! Just fill it with the most evil thing you can imagine! Ho ho ho! Let the Clown-Generated-Content begin!
-*(Kris designs the Thrash Machine)*
-
+*(Kris designs the Thrash Machine.)*
 **Lancer:** * Wow!! Looks nasty! Are you sure you aren't evil!?
 **Ralsei:** * Err, no, I suppose we just have a knack for it.
+**Susie:** * Haha, tricked you, idiots!
+**Susie:** * NEVER do something someone else can do FOR you!
 
-**Susie:** * Haha, tricked you, idiots! NEVER do something someone else can do FOR you!
-*(Kris and Ralsei design a "Thrash Machine.")*
+*(Inspecting the cardboard hideout after Susie & Lancer leave:)*
+*(Without Susie:)*
+**Ralsei:** * It's nice Susie finally found a place she fits in... ... and she's getting along with Lancer, too!
+*(With Susie in party:)*
+**Susie:** * Hey, you two didn't mess with my hideout, did ya?
+**Ralsei:** * I wonder if "hideout" might be overselling it a bit?
+**Susie:** * Nah, I took a nap in there so it's basically my house now.
 
-###**obj_susie_lancer_chillout**
+<----->
 
-*(The party enters a small, shadowy clearing in the forest. Susie is lounging on a large, dark box, her arms behind her head, looking supremely bored. A nervous Rudinn stands behind her, diligently fanning her with a giant leaf. Nearby, Lancer is doing the same, though his Rudinn seems significantly less enthusiastic.)*
+*(In the clearing, Susie and Lancer relax while Rudinns fan them with leaves.)*
 
-*(Kris approaches the observing Rudinn)*
+*(Observing Rudinn:)*
+**Rudinn:** * S-somehow, Prince Lancer's made REAL friends with a Lightner...
+**Rudinn:** * S-somebody should tell the King, immediately...!
+**Rudinn:** * ...
+**Rudinn:** * But, it's definitely not going to be me.
+**Rudinn:** * Whoever breaks the news is gonna get wrecked!
+*(Susie's Rudinn:)*
+**Rudinn:** * L... Lightners!
+**Rudinn:** * This girl's with you, r-right!?
+**Rudinn:** * Sh-She's forcing me to fan her...!
+**Rudinn:** * Please get her under control!
+**Susie:** * Nah, they're MY enemies, actually.
+**Susie:** * We split up 'cause I was too EVIL for 'em.
+**Rudinn:** * H-Huh!? Help!!! Help me!!! I don't wanna fan forever!!
+*(Lancer's Rudinn:)*
+**Rudinn:** * Urrrghhh, why does the King make us take care of his son?
+**Rudinn:** * He's not a bad kid, but he's so weird, and it's so... obligatory...
+**Rudinn:** * It's no wonder nobody REALLY likes him.
+**Rudinn:** * B-but, at the same time, because no one wanted to be his friend...
+**Rudinn:** * He ended up becoming REAL friends with a Lightner...
+**Rudinn:** * A MEAN one...
+**Rudinn:** * We probably should have been a better influence, huh!
 
-**Rudin:** * "S-somehow, Prince Lancer's made REAL friends with a Lightner... S-somebody should tell the King, immediately...!"
-**Rudin:** * "... But, it's definitely not going to be me. Whoever breaks the news is gonna get wrecked!"
+**Ralsei:** * So, er... ready to be a good guy again, Susie?
+**Susie:** * Nah.
+**Susie:** * Gotta say being a bad guy is pretty sweet.
+**Susie:** * Not only is it WAY more fun than being "good," But MY teammate's PROUD of what I do.
+**Lancer:** * Earlier, Susie ate a pinecone off the floor.
+**Lancer:** * It gave her a terrible stomach-ache.
+**Lancer:** * It was VERY brave and cool.
+**Susie:** * SEE??? Finally, some RESPECT!!!
+**Ralsei:** * How's the thrash machine we designed going?
+**Lancer:** * The WHAT machine?
+**Susie:** * Oh, that. Yeah, we'll make it at the last minute.
+**Ralsei:** * You two should REALLY start working on it earlier...
+**Lancer:** * WHAT'S with the lecture? I didn't come here for a second dad!
+**Susie:** * Heheh, yeah, you tell him!
+**Lancer:** * By the way, beware yourselves of the forest maze.
+**Lancer:** * You'll probly get COMPLETELY lost...
+**Lancer:** * Without someone who knows the way through, that is.
+**Lancer:** * Yeah!
+**Lancer:** * I know the forest like the back of my head!
 
-*(Kris approaches the Rudinn behind Susie.)*
+<----->
 
-**Rudin:** * "L... Lightners! This girl's with you, r-right!? Sh-She's forcing me to fan her...! Please get her under control!"
-**Susie:** * "Nah, they're MY enemies, actually. We split up 'cause I was too EVIL for 'em."
-**Rudin:** * "H-Huh!? Help!!! Help me!!! I don't wanna fan forever!!"
+*(Inside the Forest Maze.)*
+**Lancer:** * So which way are we going next???
+**Ralsei:** * We... were following you.
+**Lancer:** * Oh... why? I have no idea where I'm going!
+**Ralsei:** * (... Kris, let's just go wherever Lancer... DOESN'T go???)
 
-*(Kris approaches the Rudinn behind Lancer.)*
+*(Kris and Ralsei find Susie waiting at the exit of the maze.)*
+**Susie:** * Hey, losers! Wait a sec. Where's Lancer?
+**Ralsei:** * Err, well, he wasn't going the right way, so...
+**Susie:** * You let him wander off BY HIMSELF!?
+**Susie:** * You KNOW he's bad at mazes, right!?
+**Susie:** * He's probably lost and confused right now!
+**Lancer:** *(Echoing from the maze)* Ho ho ho!!! I'm lost and confused!!!
+**Ralsei:** * Sorry Susie... We didn't mean to make you worry about him.
+**Susie:** * Huh...?
+**Susie:** * Look, I'm not, uh, worried about him!
+**Susie:** * Bad guys gotta look out for each other, is all.
+**Susie:** * Anyway, get out of my way!
+**Susie:** * I'm gonna find him!
+**Ralsei:** * (Seems she doesn't know the right way either, Kris...)
 
-**Rudin:** * "Urrrghhh, why does the King make us take care of his son? He's not a bad kid, but he's so weird, and it's so... obligatory... It's no wonder nobody REALLY likes him. B-but, at the same time, because no one wanted to be his friend... He ended up becoming REAL friends with a Lightner... A MEAN one... We probably should have been a better influence, huh!"
+<----->
 
-<---->
-
-*(Ralsei approaches Susie.)*
-
-**Ralsei:** * "So, er... ready to be a good guy again, Susie?"
-
-**Susie:** * "Nah. Gotta say being a bad guy is pretty sweet. Not only is it WAY more fun than being "good," But MY teammate's PROUD of what I do."
-
-**Lancer:** * "Earlier, Susie ate a pinecone off the floor. It gave her a terrible stomach-ache. It was VERY brave and cool."
-
-**Susie:** * "SEE??? Finally, some RESPECT!!!"
-
-<---->
-
-*(Ralsei approaches Lancer.)*
-
-**Ralsei:** * "How's the thrash machine we designed going?"
-
-**Lancer:** * "The WHAT machine?"
-
-**Ralsei:** * "The machine...? We had a whole sequence about it...?"
-
-**Susie:** * "Oh, that. Yeah, we'll make it at the last minute."
-
-**Ralsei:** * "You two should REALLY start working on it earlier..."
-
-**Lancer:** * "WHAT'S with the lecture? I didn't come here for a second dad!"
-
-**Susie:** * "Heheh, yeah, you tell him!"
-
-<---->
-
-*(As the party turns to leave the area.)*
-
-**Lancer:** * "By the way, beware yourselves of the forest maze. You'll probly get COMPLETELY lost... Without someone who knows the way through, that is. Yeah! I know the forest like the back of my head!"
-
-###**obj_the_maze**
-
-*(Lancer confidently points down a dark, winding path.)*
-
-**Lancer:** * "So which way are we going next???"
-
-**Ralsei:** * "We... were following you."
-
-**Lancer:** * "Oh... why? I have no idea where I'm going!"
-
-**Ralsei:** * "(... Kris, let's just go wherever Lancer... DOESN'T go???)"
-
-*(The party takes the opposite path, leaving Lancer to wander off on his own.)*
-
-<---->
-
-*(The party enters the next part of the maze. Susie is waiting for them, tapping her foot impatiently.)*
-
-**Susie:** * "Hey, losers! Wait a sec. Where's Lancer?"
-
-**Ralsei:** * "Err, well, he wasn't going the right way, so..."
-
-**Susie:** * "You let him wander off BY HIMSELF!? You KNOW he's bad at mazes, right!? He's probably lost and confused right now!"
-
-**Lancer:** * *(His voice echoes from somewhere deep in the maze)*"Ho ho ho!!! I'm lost and confused!!!"
-
-**Ralsei:** * "Sorry Susie... We didn't mean to make you worry about him."
-
-**Susie:** * "Huh...? Look, I'm not, uh, worried about him! Bad guys gotta look out for each other, is all. Anyway, get out of my way! I'm gonna find him!"
-
-*(Susie runs off into the maze.)*
-
-**Ralsei:** * "(Seems she doesn't know the right way either, Kris...)"
-
-###**obj_lancerbattle2_event**
-
-**Ralsei:** * K... Kris! Isn't that the machine we designed...!? Alright! This will be tough, but let's try our best!
-
+*(Susie and Lancer confront Kris and Ralsei before Card Castle. Their Thrash Machine immediately explodes.)*
+**Ralsei:** * K... Kris!
+**Ralsei:** * Isn't that the machine we designed...!?
+**Ralsei:** * Alright!
+**Ralsei:** * This will be tough, but let's try our best!
 **Susie:** * Your design sucked so we blew it up.
-
 **Ralsei:** * Ah. I see.
+**Susie:** * Turns out we didn't need a plan.
+**Susie:** * Just a rule.
+**Susie:** * Anyone that gets in our way...
+**Susie:** * Gets crushed into dust.
 
-**Susie:** * Turns out we didn't need a plan. Just a rule. Anyone that gets in our way... Gets crushed into dust.
+*(Battle begins. Kris acts kindly toward Lancer until his morale breaks, or Susie protects him.)*
 
-*(The battle is unwinnable by fighting. Kris must ACT, convincing Lancer not to fight. After several turns of kindness, Lancer's morale drops.)*
-```
-**Lancer:** * I accidentally started liking the enemies...! Now seeing them just makes me feel round and soft.
-
-**Susie:** * ... Well, if you don't wanna fight, there's no point, I guess. Battle's over!
-```
-OR
-```
-**Susie:** * Hey, HEY! Enough's enough already! If you hit him any more, you might really hurt him! ... Lancer, you OK...?
-
+*(Pacifist end:)*
+**Lancer:** * I accidentally started liking the enemies...!
+**Lancer:** * Now seeing them just makes me feel round and soft.
+**Susie:** * ...
+**Susie:** * Well, if you don't wanna fight, there's no point, I guess.
+**Susie:** * Battle's over!
+*(Violent end:)*
+**Susie:** * Hey, HEY!
+**Susie:** * Enough's enough already!
+**Susie:** * If you hit him any more, you might really hurt him!
+**Susie:** * ...
+**Susie:** * Lancer, you OK...?
 **Lancer:** * I... I'm fine, Susie! My insides are just... a little mixed up.
-
 **Susie:** * Alright, fine! You guys win!
-```
-*(The battle ends.)*
 
-###**obj_thrashafter_event**
-
-**Susie:** * Alright, alright, ENOUGH already! Fine... I GUESS I'll go back to being a good guy. But DON'T expect me to do anything but FIGHT.
-
+**Susie:** * Alright, alright, ENOUGH already!
+**Susie:** * Fine...
+**Susie:** * I GUESS I'll go back to being a good guy.
+**Susie:** * But DON'T expect me to do anything but FIGHT.
 **Lancer:** * Ummm... Susie? Does this mean we... aren't a team anymore?
-
-**Susie:** * H... huh...? Umm, I mean, uhh... Of course we're still a team! You can, um... ... be part of the Fun Gang!
-
+**Susie:** * H... huh...?
+**Susie:** * Umm, I mean, uhh...
+**Susie:** * Of course we're still a team!
+**Susie:** * You can, um... ... be part of the Fun Gang!
 *(Lancer joined the party!)*
 
-###**obj_thrashafter_follow**
+<----->
 
-*(The party walks through the forest after the battle.)*
-
-**Lancer:** * Wow, this is cool!!!
-**Lancer:** * I've never been on such a big team before!!!
-**Susie:** * Don't you have a legion of... various guys?
-**Lancer:** * Yeah, but my dad forced them to listen to me.
-**Lancer:** * So they don't actually like me very much.
-**Susie:** * Heh, well you don't need those clowns anymore.
-**Susie:** * Just chill with us.
-**Lancer:** * Aye aye!
-
-<---->
-
-**Susie:** * Man, I'm STILL hungry.
-**Susie:** * It's like nothing I eat here matters.
-**Susie:** * Shoulda stolen more money for the bake sale, I guess.
-**Ralsei:** * ... I WAS thinking of baking a cake later.
-**Susie:** * Mmmmm... what's the catch.
-**Ralsei:** * ... you have to stop making fun of me, for one.
-**Susie:** * PASS!!!
-
-<---->
-
-**Ralsei:** * Look, Susie! *A candy tree!*
+*(Walking through the forest together:)*
+*(Candy tree:)*
+**Ralsei:** * Look, Susie! A candy tree!
 **Susie:** * Hell yeah!
-*(Susie takes a piece of candy from the tree.)*
-**Ralsei:** * ... so what's it taste like?
 **Lancer:** * Yumn yumn yumn! It tastes like friendship!
 **Susie:** * What's THAT taste like???
 **Lancer:** * Hahaha!! Like my teeth are disintegrating!!
 
-<---->
-
-*(The party comes to consumable item out of reach.)*
-
+*(The party comes to a consumable item out of reach.)*
 **Susie:** * ... damn, the last piece's too high to reach.
 **Ralsei:** * Worry not, Susie!
 **Ralsei:** * I have a <span class="Y">Special Transformation</span> for times like this!
 **Susie:** * R-really!?
 **Ralsei:** * Watch and learn, Team!!
 *(Ralsei puts his hands on the ground.)*
-**Ralsei:** * Look! <span class="Y">Stool Forme!</span>
+**Ralsei:** * Look! <span class="Y">Stool Forme!</span>!
 **Susie:** * ... all you did was put your hands on the ground.
 **Ralsei:** * Hey, don't act so jealous.
 
-<---->
-
-*(Susie gets the puzzle piece and the party finds a piece of Dark Candy.)*
-
-**Susie:** * Heheh, got it.
-**Ralsei:** * Ooo, tell me what it tastes like!
-**Lancer:** * Huh? You haven't had it before?
-**Ralsei:** * Oh... I mean, I've always wondered what it's like...
-**Ralsei:** * But I'm not allowed to pick it for myself...
-**Lancer:** * ...
+*(Dark Candy:)*
 **Susie:** * Well, you tell me what it tastes like.
-**Lancer:** * You're giving it to me...?
-**Lancer:** * I thought you were hungry.
+**Lancer:** * You're giving it to me...? I thought you were hungry.
 **Susie:** * ... I, uh, changed my mind.
-**Lancer:** * Hoho!!! *Candy joins the team!!*
-*(Candy joined the party!)*
+**Lancer:** * Hoho!!! Candy joins the team!! *(Candy joined the party!)*
 **Susie:** * ALRIGHT ALREADY!!!
 
-<---->
-
-**Lancer:** * Just walking along with you guys... Feels nice.
-**Lancer:** * Like I'm doing something... important.
-**Ralsei:** * That's because you're alongside the Lightners, Lancer.
-**Ralsei:** * Our purpose - Darkners' purpose - is to assist them.
-**Ralsei:** * It's the only way we can feel truly fulfilled.
-**Lancer:** * Really...?
-**Lancer:** * ... but my dad hates Lightners. He wants to...
-**Ralsei:** * Does your dad seem happy?
-**Lancer:** * ... I'm... not sure.
-
-<---->
-
-**Susie:** * Hey, uh, let's ditch the weird "purpose" talk.
-**Susie:** * You're probably just glad you ate a weird berry.
-**Lancer:** * Yeah!! I'm still boost from the juice!!!
-**Susie:** * I mean, LOOK, I'M not from here, and hanging out like this...
-**Susie:** * I also feel kinda, uh, y'know...
-**Ralsei:** * ... happy?
-**Susie:** * Psshh, nah.
-**Susie:** * ... maybe.
-
-<---->
-
-**Ralsei:** * Look, everyone! We can see the castle!
-**Lancer:** * Yes! That's where I live!
-**Lancer:** * Me and, uh...
-**Lancer:** * My... My dad.
-**Ralsei:** * What's that black thing emerging from the top...?
-**Ralsei:** * That's the FOUNTAIN, Susie! If we can get there...
-**Ralsei:** * You and Kris will finally be able to go home!
-**Susie:** * Jeez, took long enough.
-**Susie:** * Kris, Lancer, let's go!
-
-<---->
-
+*(Approaching Card Castle:)*
 **Lancer:** * ...
 **Lancer:** * Are you sure there... isn't another way home?
 **Lancer:** * The FOUNTAIN is being guarded right now.
-**Lancer:** * If you try to go there, um...
-**Lancer:** * Y... You might... get hurt. And...
-**Susie:** * What? C'mon, Lancer.
+**Lancer:** * If you try to go there, um... Y... You might... get hurt.
+**Lancer:** * And...
+**Susie:** * What?
+**Susie:** * C'mon, Lancer.
 **Susie:** * NO ONE's gonna beat a team like us!
-**Susie:** * If anyone gets in our way, all we gotta do...
-**Susie:** * ... is CRUSH them.
-**Lancer:** * ...
-**Lancer:** * ... but w-what if you had to fight...
-**Susie:** * Everybody bleeds, right? Don't worry about it.
+**Susie:** * If anyone gets in our way, all we gotta do... ... is CRUSH them.
+**Lancer:** * ... ... but w-what if you had to fight...
+**Susie:** * Everybody bleeds, right?
+**Susie:** * Don't worry about it.
 **Susie:** * Whoever it is, they'll be cold on the ground before you can blink.
-**Lancer:** * B... But Susie...
-**Susie:** * What?
-**Lancer:** * ...
-**Lancer:** * I think...
-**Lancer:** * I think I need to go.
+**Lancer:** * B... But Susie... ... I think... I think I need to go.
 **Susie:** * Huh? When're you gonna be back?
+**Lancer:** * ... Never.
+*(Lancer runs away into the castle. Darkners surround the party and throw them into the dungeon.)*
+
+###**room_cc_prison_cells, room_cc_prison2, room_cc_prisonlancer & room_cc_prison_prejoker (Dungeon)**
+*(obj_prisonevent, obj_lancerbattle2_event, obj_jokerbattleevent, obj_readable_room1, obj_npc_sign)*
+
+*(Kris and Ralsei are locked inside a dark dungeon cell.)*
+**Some_Darkner:** * Heheheh...
+**Some_Darkner:** * You poor Lightners...
+**Some_Darkner:** * We were told to keep you imprisoned for eternity... too bad!
+**Some_Darkner:** * ...
+**Some_Darkner:** * Would have loved to see you guys punished!!
+**Some_Darkner:** * Hahaha!!
+
+**Ralsei:** * O... Ow... Well this is a fine how-do-you-do, isn't it, Kris?
+**Ralsei:** * Imprisoned for eternity...
+**Ralsei:** * ...
+**Ralsei:** * That sounds like it might take a while.
+**Ralsei:** * ... ... and Susie!
+**Ralsei:** * Where's Susie!?
+**Ralsei:** * We have to find her, Kris...
+**Ralsei:** * Before she gets hurt! ... or, um, hurts someone else...
+**Ralsei:** * Maybe there's something we can escape with in here...?
+
+*(Inspecting objects in the Dungeon:)*
+*(room_cc_prison_cells (Susie's solo puzzle — with party))*
+**Ralsei:** * Susie's first solo puzzle... what a nice memory.
+**Susie:** * Stop remembering me fondly!!!
+*(room_cc_prison_cells (Crack in the wall))*
+(There's a crack in the wall...)*
+*(What could be inside...?)*
+*(... it's more wall.)*
+*(On repeat:) 
+*(Nothing here except for poor architectural engineering.)*
+*(room_cc_prison_cells (Cell door))*
+(It's a metal door.)*
+*(You rattle the bars...)*
+*(It's no use...)*
+*(After escaping: There's a conspicuous absence of a metal door here.)*
+*(room_cc_prison2 (Original Starwalker — if bell was rung))*
+**Starwalker:** * This jail is Pissing me off... I'm the original    Starwalker
+
+<----->
+
+*(Meanwhile, Susie breaks out of her own cell and confronts Lancer in the corridor.)*
+**Lancer:** * Understand?
+**Lancer:** * They have to stay in their cells.
+**Lancer:** * The Lightners can't be allowed to escape.
 **Lancer:** * ...
-**Lancer:** * Never.
-*(Lancer runs off.)*
-**Susie:** * H... Hey! Wait a second!! Lancer!!
-**Susie:** * Why are you acting so weird?!
-
-<---->
-
-**Lancer:** * ... but w-what if you had to fight...
-**Susie:** * Everybody bleeds, right? Don't worry about it. Whoever it is, they'll be cold on the ground before you can blink.
-
-**Lancer:** * B... But Susie...
-
-**Susie:** * What?
-
-**Lancer:** * ...
-**Lancer:** * I think...
-**Lancer:** * I think I need to go.
-
-**Susie:** * Huh? When're you gonna be back?
-
-**Lancer:** * ...
-**Lancer:** * Never.
-
-*Suddenly, Lancer ran away*
-
-**Susie:** * H... Hey! Wait a second!! Lancer!!
-**Susie:** * Why are you acting so weird?!
-
-**Ralsei:** * S-Susie, wait...!
-
-*(You ran not fast enough. The Castle gates was closed and party was encircled)*
-
-###**obj_prisonevent**
-
-**Some_Darkner:** * Heheheh... You poor Lightners... We were told to keep you imprisoned for eternity... too bad! ... Would have loved to see you guys punished!! Hahaha!!
-
-*The cell is cold and damp, the air thick with the smell of moss and despair. Kris and Ralsei are slumped against the back wall, the energy drained from them after their capture.*
-
-**Ralsei:** * O... Ow... Well this is a fine how-do-you-do, isn't it, Kris? Imprisoned for eternity... ... That sounds like it might take a while. ... ... and Susie! Where's Susie!? We have to find her, Kris... Before she gets hurt! ... or, um, hurts someone else... Maybe there's something we can escape with in here...?
-
-<---->
-
-###**obj_lancerbattle2_event**
-
-*Meanwhile, in another part of the dungeon, Susie paces restlessly. She'd already escaped her own cell by... persuasive means. She wanders the stone corridors, looking for a way out, until she overhears a familiar voice.*
-
-**Lancer:** * Understand? They have to stay in their cells. The Lightners can't be allowed to escape. ... Especially the purple one.
-
+**Lancer:** * Especially the purple one.
 **Susie:** * ... Lancer?
-
-*Lancer freezes, turning slowly to face her.*
-
 **Lancer:** * S... Susie? ... w-what are you doing here...?
-
 **Susie:** * ... Lancer, Kris and Ralsei are still locked up...
-
-**Lancer:** * I... I know. I... I was the one who told my troops to put you down here. To... To keep you down here. Forever.
-
-**Susie:** * L... Lancer... you... you... You wanted to get rid of us...? ... I thought we were a team.
-
+**Lancer:** * I... I know.
+**Lancer:** * I... I was the one who told my troops to put you down here.
+**Lancer:** * To... To keep you down here.
+**Lancer:** * Forever.
+**Susie:** * L... Lancer... you... you...
+**Susie:** * You wanted to get rid of us...?
+**Susie:** * ...
+**Susie:** * I thought we were a team.
 **Lancer:** * I... I can explain, Susie...
-
-**Susie:** * ... Nah. It's fine. It's fine, actually. You don't have to say anything. I... get it. I get it, y'know. Why would anyone... ... really wanna be my friend anyway?
-
+**Susie:** * ...
+**Susie:** * Nah.
+**Susie:** * It's fine.
+**Susie:** * It's fine, actually.
+**Susie:** * You don't have to say anything.
+**Susie:** * I... get it.
+**Susie:** * I get it, y'know.
+**Susie:** * Why would anyone... ... really wanna be my friend anyway?
 **Lancer:** * Susie, that's not-
-
 **Susie:** * Shut up.
-
 **Lancer:** * But -
-
 **Susie:** * SHUT UP! Get out of my way.
-
-*Lancer stands firm, blocking her path.*
-
 **Lancer:** * ... N... no.
+**Susie:** * Did you not HEAR ME...?
+**Susie:** * Man, I tried to warn you...
+**Susie:** * So, don't expect me to feel guilty... ... when they have to clean you off the floor.
 
-**Susie:** * Did you not HEAR ME...? Man, I tried to warn you... So, don't expect me to feel guilty... ... when they have to clean you off the floor.
-
-```
-**Susie:** * ...Hey, wanna see what happens to traitors?
-
-**Susie:** * They.
-**Susie:** * Get.
-**Susie:** * Crushed.
-
+*(Battle between Susie and Lancer begins. Lancer refuses to attack back.)*
+**Susie:** * ...ey, wanna see what happens to traitors? They. Get. Crushed.
 **Susie:** * If you don't get out of the way...
-
-**Susie:** * ...I'll kill you. Get it?
+**Susie:** * ...'ll kill you.
+**Susie:** * Get it?
 **Susie:** * I'll KILL you.
-
-**Susie:** * Heh... You missed, idiot!
-
-**Susie:** * ... wait, why aren't you fighting back...?
-
-**Susie:** * ... Heh, you think I CARE?
+**Susie:** * Heh...
+**Susie:** * You missed, idiot! ... wait, why aren't you fighting back...?
+**Susie:** * ...
+**Susie:** * Heh, you think I CARE?
 **Susie:** * If you just wanna lie down and die?
 **Susie:** * You're just making it easier for me!
-
 **Susie:** * ........
-
 **Susie:** * Alright, that's enough.
 **Susie:** * If you wanna die so much...
 **Susie:** * THEN DIE!
 
-```
+*(Susie intentionally misses her final strike.)*
 **Lancer:** * S... Susie...? Y... you missed...
-
 **Susie:** * I... I don't wanna kill you, man. Just move. Please.
+**Lancer:** * B... But Susie, if I let you guys go... then...
+**Lancer:** * Then you and my dad will fight, and... and...
+**Lancer:** * You'll kill each other.
+**Susie:** * ...
+**Susie:** * I won't kill him.
+**Susie:** * Promise.
+**Susie:** * Me and him, we'll just, um... Talk it out.
+**Susie:** * Peaceful-style.
+**Susie:** * Y'know.
+**Lancer:** * ...
+**Lancer:** * ...
+**Lancer:** * Yeah!
+**Lancer:** * Yeah, you're right...!
+**Lancer:** * We might as well try!
+**Lancer:** * I can help, too!
+**Lancer:** * I'll go talk to my dad!
+**Lancer:** * Ripen him up!
 
-**Lancer:** * B... But Susie, if I let you guys go... then... Then you and my dad will fight, and... and... You'll kill each other.
+*(Lancer runs off toward the upper floors.)*
 
-**Susie:** * ... I won't kill him. Promise. Me and him, we'll just, um... Talk it out. Peaceful-style. Y'know.
+<----->
 
-**Lancer:** * ... ... Yeah! Yeah, you're right...! We might as well try! I can help, too! I'll go talk to my dad! Ripen him up!
-
-*Lancer runs off, leaving Susie alone in the corridor.*
-
-<---->
-
-###**obj_prisonevent**
-
-*Susie finds her way to the main prison area, where a complex puzzle blocks the path to Kris and Ralsei's cell.*
-
+*(Susie reaches the puzzle outside Kris and Ralsei's cell.)*
 **Susie:** * Hey, idiots! Can you shut up!? I'm trying to concentrate!!
-
 **Ralsei:** * S-Susie!? Where are you!?
-
-**Susie:** * I dunno, prison? Seriously though. I'm outta my cell. Anyway, now there's a puzzle in the way.
-
+**Susie:** * I dunno, prison?
+**Susie:** * Seriously though.
+**Susie:** * I'm outta my cell.
+**Susie:** * Anyway, now there's a puzzle in the way.
 **Ralsei:** * Okay! Solve it, Susie!
-
-**Susie:** * I... um... don't do... puzzles. ... Hey, how 'bout we just sit tight and wait for Lancer? He lives in the castle, he's bound to come save us.
-
+**Susie:** * I... um... don't do... puzzles.
+**Susie:** * ...
+**Susie:** * Hey, how 'bout we just sit tight and wait for Lancer?
+**Susie:** * He lives in the castle, he's bound to come save us.
 **Ralsei:** * ... why don't Kris and I just help you solve the puzzle?
-
-**Susie:** * Look, I don't NEED your help. ... ... but, uh, if you said what to do, out loud, Y'know, I wouldn't stop you.
-
+**Susie:** * Look, I don't NEED your help.
+**Susie:** * ... ... but, uh, if you said what to do, out loud, Y'know, I wouldn't stop you.
 **Ralsei:** * (Kris, tell Susie what to do.)
 
-*Following Kris's silent directions, Susie pushes blocks and flips switches. After a few failed attempts and resets, the path finally clears.*
-
+*(Following Kris's directions, Susie solves the puzzle and unlocks their cell.)*
 **Susie:** * Yes!!! We did it!!
-
 **Ralsei:** * Great!! Now come and free us!
-
 **Susie:** * Alright, alright!
-
-*Susie unlocks their cell door. Kris and Ralsei step out, finally free.*
-
-**Ralsei:** * Susie! You came to save us...! I knew you had the heart of a hero, Susie..!
-
+**Ralsei:** * Susie!
+**Ralsei:** * You came to save us...!
+**Ralsei:** * I knew you had the heart of a hero, Susie..!
 **Susie:** * Yeah, yeah, don't push your luck.
-
 *(Kris and Ralsei joined the party!)*
 
-###**obj_elevatorcontroller**
+*(Inspecting objects in the Dungeon with the full party:)*
+*(room_cc_prison_cells (Moss in Kris's cell))*
+**Susie:** * What the hell?
+**Susie:** * Your prison cell gets MOSS!? *(If Kris ate the moss:)*
+*(Didn't even save any for me...)*
+*(room_cc_prisonlancer (Eye puzzle))*
+*Yeah, even I got arrested... And I'm just a pair of eyes! What's the world coming to!*
+*(room_cc_prisonlancer (Solved puzzle))*
+**Ralsei:** * Aww, Susie, did you solve this puzzle all by yourself?
+**Ralsei:** * You must really have wanted to save us...
+**Susie:** * Huh!? No way, I just...! I just solved it... on accident.
+**Ralsei:** * On accident?
+**Susie:** * I actually thought it was, uh, y'know, a slot machine.
+**Susie:** * But it turned out the prize was nerds. *(On repeat:)*
+**Ralsei:** * Well, I'm proud of you, Susie.
+**Susie:** * Yeah, whatever.
 
-**Ralsei:** * Alright, this lift should take us out of here. Now, it might take a while, so... Get comfy, everyone!
+<----->
 
-**Susie:** * ... Hey. Ralsei. Y'know Lancer's dad... The King?
+*(room_cc_clover (Clover's Birthday Party))*
+  *(Clover — if spared:)*
+    ?
+*
+**Smart Mouth:** * Oh! Let us take your coat!
+*
+**Anger Mouth:** * And put it in the TOILET! HA!
+*
+**Nice Mouth:** * ... which, we don't even have.
+*
+**Smart Mouth:** * Please try the baseballs~!
+*
+**Anger Mouth:** * Yeah! Eat so many you CHOKE!
+*
+**Nice Mouth:** * ... do they eat sports?
+*
+**Smart Mouth:** * Then we can all play Twister~!
+*
+**Anger Mouth:** * Just stay OUT OF OUR WAY!
+*
+**Nice Mouth:** * ... we lose even by ourselves.
+  *(Clover — if defeated violently:)*
+    ?
+*
+**Smart Mouth:** * Were you invited?
+*
+**Anger Mouth:** * YOU WEREN'T!!
+*
+**Nice Mouth:** * You DID hurt us...
+*
+**Smart Mouth:** * Awkward...
+*
+**Anger Mouth:** * You wanna REMATCH!?
+*
+**Nice Mouth:** * You'd better leave...
+  *(Rudinn — DJ:)*
+    * I'm the first party member. I'm in charge of the DPS. (Dancin' Party Soundtrack.)
+  *(Hathy — Caterer:)*
+    *(Hathy is the second party member. It's the healer.)*
+*(She was in charge of catering the party.)*
+*(Unfortunately the cake she commissioned was destroyed in a field somewhere.)*
+*(On repeat:)?
+*(That's a risk that one always runs when ordering a cake.)*
+  *(Bed:)*
+    *(It's a bed for three people, or one three-headed person.)*
+  *(Giant ball:)*
+    *(It's a giant baseball.)*
+*(For parties.)*
+*(On repeat:*)
+*(Actually, seems the giant baseball is a soccer ball that's been painted over. It would be easier to draw that way.)*
+  *(Tree:)*
+    *(It's a tree.)*
+*(For parties.)*
 
-**Susie:** * Yes...?
-**Susie:** * When we meet him... You think we'll have to... ... hurt him?
+<----->
 
-**Ralsei:** * Susie...?
-
-**Susie:** * I mean, I could EASILY smash him, but... You guys, I know that's not really your thing. You're more about, uh, grovelling like total losers.
-**Susie:** * And I was thinking... maybe... I could... do that too?
-
-**Ralsei:** * Susie!? You mean you want to try ACTing...?
-
-**Susie:** * Uh, well, Susie... We'd be happy if you ACTed with us! And don't worry, we'll be there to help you! You won't have to figure it out by yourself.
-
-**Susie:** * ... ... sure, alright. ...Hey. Ralsei.
-
-**Ralsei:** * Susie?
-
-**Susie:** * Are you... Still gonna make those, uh, cakes...?
-**Ralsei:** * Well, will you stop making fun of me?
-**Susie:** * ...Well, if I HAVE TO, I guess.
-**Ralsei:** * Then I'll bake you as many as you like, alright?
-**Susie:** * Yeah, like you can make that many, dude.
-
-**Ralsei:** * Well, this is our stop!
-
-**Susie:** * Hey, Kris. Wait a sec. Y'know, I'm starting to realize. It'll be easier for us to get out of here... 
-**Susie:** * If we all, uh, "get along" a little more.
-**Susie:** * So, next time we fight an enemy... If you tell me what to do... I'll listen to you. 
-**Susie:** * ... but, y'know, don't tell me anything STUPID, Or I'll go back to smashing heads, alright!?
-
-**Susie:** * Kris... I'm counting on you, OK?
-(Susie joined the party for real.)
-
-###**obj_rurus_event**
-
-**Rouxls Kaard:** * So the worms have decided to crawl out and play... Geh ha ha ha ha! Thoust FOOLS! I am Rouxls Kaard, thou're greatest adversary! Now, prepare thouself. For the STRONGEST puzzle of THOUST LIFE!
-
-*(Rouxls presents a simple box-pushing puzzle, which the party solves easily.)*
-
-**Rouxls Kaard:** * ... GOD. DAMN IT.
-
-###**obj_rurus_checker_event**
-
-**Rouxls Kaard:** * In COMBAT, thou shalt be scattered about! Come, knaves...! Prepareth for battle with...!
-*(Rouxls summons K.Round again.)*
-**Ralsei:** * Oh no!!! It looks like it's in pain!!
-**Rouxls Kaard:** * Yes! With my Control Crowne... I mayst control ANY disc-shaped Lifeforme!
-
-*(K. Round attacks, now more powerful. The strategy remains the same: ACTing to loosen the crown. Susie comes up with a new plan.)*
-
-**Susie:** * Kris! We gotta get that CROWN off its head! Help me throw Ralsei at it!
-
-*(Kris and Susie throw Ralsei at K. Round, knocking the crown off and ending the battle.)*
-*(The party defeats K.Round again.)*
-**Rouxls Kaard:** * Why, brilliant! Just BRILLIANT! I knew you couldst do it! Thou great heroes, thou! Thou see-eth, that was merely... A friendly TEST of thine abilities!
-
-###**obj_shop1 & obj_jokerbattleevent**
-
-*(Optional: In the dungeon, the party can find the three broken key pieces.)*
-
-**Seam:** * Eh...? What are you talking about...? A prisoner with an odd manner...? ... No, you couldn't possibly be talking about HIM...? I see. After all the trouble I went through to lock him up, you want to release him? ... Perhaps a little chaos might be fun. So then, take this.
+*(Optional Secret Boss — `room_cc_prison_prejoker`:)*
+**Seam:** * Eh...?
+**Seam:** * What are you talking about...?
+**Seam:** * A prisoner with an odd manner...?
+**Seam:** * ...
+**Seam:** * No, you couldn't possibly be talking about HIM...?
+**Seam:** * I see.
+**Seam:** * After all the trouble I went through to lock him up, you want to release him?
+**Seam:** * ...
+**Seam:** * Perhaps a little chaos might be fun.
+**Seam:** * So then, take this.
 *(BROKEN KEY A was added to your KEY ITEMS.)*
 
-*(After finding all pieces and having Malius fix them, the party can open Jevil's cell.)*
+*(After Malius fixes the three key pieces and Kris opens the cell door:)*
+**Jevil:** * UEE HEE!
+**Jevil:** * VISITORS, VISITORS!
+**Jevil:** * NOW WE CAN PLAY, PLAY!
+**Jevil:** * OH, IT'S JUST A SIMPLE NUMBERS GAME.
+**Jevil:** * WHEN YOUR HP DROPS TO 0, YOU LOSE!
 
-**Jevil:** * UEE HEE! VISITORS, VISITORS! NOW WE CAN PLAY, PLAY! OH, IT'S JUST A SIMPLE NUMBERS GAME. WHEN YOUR HP DROPS TO 0, YOU LOSE!
-
-*(The party fights and defeats Jevil.)*
-
-**Jevil:** * HA HA HA. WHAT FUN!!! YOU'RE FAST, FAST, STRONG, STRONG. BUT THERE ARE YET FASTER, YET STRONGER. THE HAND OF THE KNIGHT IS DRIFTING FORWARD. SOON, THE "QUEEN" RETURNS, AND HELL'S ROAR BUBBLES FROM THE DEPTHS... LIGHTNERS, CAN YOU STOP IT?
+*(The party defeats Jevil.)*
+**Jevil:** * HA HA HA.
+**Jevil:** * WHAT FUN!!!
+**Jevil:** * YOU'RE FAST, FAST, STRONG, STRONG.
+**Jevil:** * BUT THERE ARE YET FASTER, YET STRONGER.
+**Jevil:** * THE HAND OF THE KNIGHT IS DRIFTING FORWARD.
+**Jevil:** * SOON, THE "QUEEN" RETURNS, AND HELL'S ROAR BUBBLES FROM THE DEPTHS...
+**Jevil:** * LIGHTNERS, CAN YOU STOP IT?
 *(You got Devilsknife / Jevilstail.)*
 
-###**obj_kingcutscene & obj_king_boss**
+###**room_cc_1f — room_cc_6f (Card Castle Floors)**
+*(obj_elevatorcontroller, obj_rurus_event, obj_rurus_checker_event, obj_readable_room1)*
+
+*(Riding the elevator out of the dungeon:)*
+**Ralsei:** * Alright, this lift should take us out of here.
+**Ralsei:** * Now, it might take a while, so... Get comfy, everyone!
+**Susie:** * ... Hey. Ralsei. Y'know Lancer's dad... The King?
+**Ralsei:** * Yes...?
+**Susie:** * When we meet him... You think we'll have to... ... hurt him?
+**Ralsei:** * Susie...?
+**Susie:** * I mean, I could EASILY smash him, but...
+**Susie:** * You guys, I know that's not really your thing.
+**Susie:** * You're more about, uh, grovelling like total losers.
+**Susie:** * And I was thinking... maybe...
+**Susie:** * I could... do that too?
+**Ralsei:** * Susie!?
+**Ralsei:** * You mean you want to try ACTing...?
+**Ralsei:** * Uh, well, Susie...
+**Ralsei:** * We'd be happy if you ACTed with us!
+**Ralsei:** * And don't worry, we'll be there to help you!
+**Ralsei:** * You won't have to figure it out by yourself.
+**Susie:** * ... ... sure, alright.
+**Susie:** * ...ey.
+**Susie:** * Ralsei.
+**Susie:** * Are you...
+**Susie:** * Still gonna make those, uh, cakes...?
+**Ralsei:** * Well, will you stop making fun of me?
+**Susie:** * ...ell, if I HAVE TO, I guess.
+**Ralsei:** * Then I'll bake you as many as you like, alright?
+**Susie:** * Yeah, like you can make that many, dude.
+**Ralsei:** * Well, this is our stop!
+**Susie:** * Hey, Kris.
+**Susie:** * Wait a sec.
+**Susie:** * Y'know, I'm starting to realize.
+**Susie:** * It'll be easier for us to get out of here...
+**Susie:** * If we all, uh, "get along" a little more.
+**Susie:** * So, next time we fight an enemy...
+**Susie:** * If you tell me what to do... I'll listen to you. ... but, y'know, don't tell me anything STUPID, Or I'll go back to smashing heads, alright!?
+**Susie:** * Kris...
+**Susie:** * I'm counting on you, OK?
+*(Susie joined the party for real.)*
+
+<----->
+
+*(Inspecting the castle floors & side rooms:)*
+*(room_cc_1f)*
+(Rudinn's Room. Yes, that's a door!)* | *(Elevator to Top Floor.)* | *(Elevator to Prison. Formerly known as Elevator to Basement, Which Just Happened to Have A Lot Of Cages.)*
+*(room_cc_rudinn)*
+(Normal everyday riches, acquired from a legitimate source.)* | *(Looks like a family photograph.)*
+*(room_cc_2f)*
+(Castle Bathroom "Royal Flush" — Currently occupied.)* | *(It's the number 2. It's reputed to be a pretty good number.)*
+* **`room_cc_hathy`, `room_cc_clover` & `room_cc_lancer` (Bed Inspector Quest):**
+  *(Hathy's bed:)*
+    *(Looks like a bed. Will you rest here? ... No, you won't. It's not your bed.)*
+  *(Inspecting all 4 beds:)*
+    *(You thoroughly investigated all of the beds.)*
+*(Your rank was upgraded to "Bed Inspector.")*
+  *(Clover's room:)*
+    *(It's a bed for three people, or one three-headed person.)* | *(It's a giant baseball. For parties. / Actually, seems the giant baseball is a soccer ball that's been painted over.)* | *(It's a tree. For parties.)*
+  *(Lancer's room:)*
+    *(A bicycle is lovingly tucked into bed.)* | *(It's a hole. Presumably dug for fun.)* | *(It's some kind of digging implement.)* | *(You found 20 Rupys in the hole! Unfortunately, that's not a useful currency here...)* | *(There's salsa buried in the ground here.)*
+*(room_cc_6f)*
+(Thar she blows... / It's going off to live a better life now...)*
+
+<----->
+
+*(Rouxls Kaard's Puzzles — `room_cc_rurus1` & `room_cc_rurus2`:)*
+**Rouxls Kaard:** * So the worms have decided to crawl out and play...
+**Rouxls Kaard:** * Geh ha ha ha ha!
+**Rouxls Kaard:** * Thoust FOOLS!
+**Rouxls Kaard:** * I am Rouxls Kaard, thou're greatest adversary!
+**Rouxls Kaard:** * Now, prepare thouself.
+**Rouxls Kaard:** * For the STRONGEST puzzle of THOUST LIFE!
+
+*(The party pushes a single block onto a switch.)*
+**Rouxls Kaard:** * ... GOD. DAMN IT.
+
+*(Extra dialogue if spoken to during the puzzles:)*
+*(Room 1:)*
+**Rouxls Kaard:** * Lost...?
+**Rouxls Kaard:** * Frightened...?
+**Rouxls Kaard:** * Confused...?
+**Rouxls Kaard:** * GOOD!!
+**Rouxls Kaard:** * HA HA HA!!!
+**Rouxls Kaard:** * Toileth in despair at the Worlde's strongest puzzle...!!!
+*(Room 2:)*
+**Rouxls Kaard:** * Gehahaha...
+**Rouxls Kaard:** * Face the TRUE strongest puzzle, Worms!
+**Rouxls Kaard:** * This time, the difficulty art MAGNITUDES grander!
+**Rouxls Kaard:** * See thou in 100 years, thou feeble insects!
+
+<----->
+
+*(Rouxls Kaard summons a controlled K. Round.)*
+**Rouxls Kaard:** * In COMBAT, thou shalt be scattered about!
+**Rouxls Kaard:** * Come, knaves...!
+**Rouxls Kaard:** * Prepareth for battle with...!
+**Ralsei:** * Oh no!!! It looks like it's in pain!!
+**Rouxls Kaard:** * Yes!
+**Rouxls Kaard:** * With my Control Crowne...
+**Rouxls Kaard:** * I mayst control ANY disc-shaped Lifeforme!
+**Susie:** * Kris!
+**Susie:** * We gotta get that CROWN off its head!
+**Susie:** * Help me throw Ralsei at it!
+
+*(Kris and Susie throw Ralsei at K. Round, knocking the crown off.)*
+**Rouxls Kaard:** * Why, brilliant!
+**Rouxls Kaard:** * Just BRILLIANT!
+**Rouxls Kaard:** * I knew you couldst do it!
+**Rouxls Kaard:** * Thou great heroes, thou!
+**Rouxls Kaard:** * Thou see-eth, that was merely...
+**Rouxls Kaard:** * A friendly TEST of thine abilities!
+
+###**room_cc_throneroom & room_cc_kingbattle (Throne Room & Dark Fountain)**
+*(obj_kingcutscene, obj_king_boss, obj_fountainkris, obj_npc_sign, obj_readable_room1)*
+
+*(Inspecting the Throne Room before climbing to the roof:)*
+*(Throne:)*
+    *(It's a throne.)*
+*(It seems to have been damaged in a struggle...)*
+*(Treasure:)*
+    *(Riches and treasure. It gleams with avarice.)*
+*(Wall banners:)*
+    *(Wall banners. They seem to have been through some kind of struggle...)*
+
+<----->
+
+###**obj_kingcutscene & obj_king_boss (King Battle — Part 1)**
 
 *The party reaches the throne room. Lancer stands before his father, the King, who holds him by the scruff of his neck.*
 
-**King:** * Lancer, my son. Have you dispatched the Lightners, as I commanded?
+**King:** * Lancer, my son.
+**King:** * Have you dispatched the Lightners, as I commanded?
 
-**Lancer:** * N... No, b-but... I did even better! It turns out we don't actually have to fight them!
+**Lancer:** * N... No, b-but...
+**Lancer:** * I did even better!
+**Lancer:** * It turns out we don't actually have to fight them!
 
-**King:** * They're ALIVE? … Lancer. You have failed. They have poisoned you with their sentimentality.
+**King:** * They're ALIVE? … Lancer.
+**King:** * You have failed.
+**King:** * They have poisoned you with their sentimentality.
 
 *The King dangles Lancer menacingly over the edge of the castle parapet. The battle begins.*
 
-**King:** * How dare you come here, Lightners…? You, that left us in the shadows, stripped of meaning… You DARE return to torment us once again? Begone! We have found fresh purpose. For the KNIGHT has appeared. To my people, I am a hero… … to you? I'M THE BAD GUY!!!
+**King:** * How dare you come here, Lightners…?
+**King:** * You, that left us in the shadows, stripped of meaning… You DARE return to torment us once again?
+**King:** * Begone!
+**King:** * We have found fresh purpose.
+**King:** * For the KNIGHT has appeared.
+**King:** * To my people, I am a hero… … to you?
+**King:** * I'M THE BAD GUY!!!
 
 <----->
-```
-[Turn1]**King:** * King:How dare you come here, Lightners…? 
-[Turn2]**King:** * You, that left us in the shadows, stripped of meaning… 
-[Turn3]**King:** * You DARE return to torment us once again? 
-[Turn4]**King:** * Begone! We have found fresh purpose. 
-[Turn5]**King:** * For the KNIGHT has appeared.
+
+[Turn1]
+**King:** * How dare you come here, Lightners…?
+[Turn2]
+**King:** * You, that left us in the shadows, stripped of meaning…
+[Turn3]
+**King:** * You DARE return to torment us once again?
+[Turn4]
+**King:** * Begone! We have found fresh purpose.
+[Turn5]
+**King:** * For the KNIGHT has appeared.
 
 **Kris:** * `[ACT]` -> `[Talk]`
 *You tried to reason with the King...*
-**King:** * "Silence, Lightbringer!" *the King bellows.* "Your very existence goes against our own... By the Knight's will, I shall shatter your heart to pieces!"
+**King:** * "Silence, Lightbringer!" *the King bellows.* "Your very existence goes against our own...
+**King:** * By the Knight's will, I shall shatter your heart to pieces!"
 *Your will is changing... `TALK` became `COURAGE`!*
 
 <---->
 
 **Susie:** * `[ACT]` -> `[Talk]`
 *Susie tried to reason with the King...*
-**King:** * "Arright, listen up," *she growls.* "Lancer's my friend. So if we can get by without hurting you, then..."
-"If I perish, so be it!" *the King roars.* "Show my son the monster you REALLY are!"
+**Susie:** * "Arright, listen up," *she growls.* "Lancer's my friend.
+**Susie:** * So if we can get by without hurting you, then..."
+**King:** * "If I perish, so be it!" *the King roars.* "Show my son the monster you REALLY are!"
 **Susie:** * "..."
 **Susie:** * "Arright, you wanna see what I can do, huh?"
 *Susie's will is changing... `TALK` became `RED BUSTER`!*
@@ -1366,24 +1796,50 @@ OR
 
 **Ralsei:** * `[ACT]` -> `[Talk]`
 *Ralsei tried to reason with the King...*
-"You might not realize it, but... This is a world where you don't have to fight," *Ralsei pleads.* "I know if we try, we can all find another way..."
-**King:** * "Such simple-minded platitudes..." *the King sneers.* "A shame you will not live to realize your naivety. Now, perish with the pathetic LIGHTNERs you worship!"
+**Ralsei:** * "You might not realize it, but...
+**Ralsei:** * This is a world where you don't have to fight," *Ralsei pleads.* "I know if we try, we can all find another way..."
+**King:** * "Such simple-minded platitudes..." *the King sneers.* "A shame you will not live to realize your naivety.
+**King:** * Now, perish with the pathetic LIGHTNERs you worship!"
 **Ralsei:** * "Sorry, my friends and I aren't going anywhere!"
-
 *Ralsei's will is changing... `TALK` became `DUAL HEAL`!*
 
+<----->
+
+###**obj_kingcutscene & obj_king_boss (King Battle — Part 2)**
 
 *After a long and grueling battle, the King falls to one knee, panting heavily.*
 
-**King:** * I... I see... You are much stronger... than I envisioned... Enough... is enough... I see... I see that I cannot defeat you. I have grown exhausted from our long battle. Lightners... I... Perhaps I... I have been too cruel. The truth is... I was not always this way. There once was a time... ... where Darkners and Lightners lived in harmony. A time where Darkners could fulfill their purpose in peace... It would be a lie to say that I, too... ... do not yearn for those days. ... Perhaps... Perhaps you young ones are right. Please... let us put away our weapons. There must be a peaceful solution to all this.
+**King:** * I... I see...
+**King:** * You are much stronger... than I envisioned...
+**King:** * Enough... is enough...
+**King:** * I see...
+**King:** * I see that I cannot defeat you.
+**King:** * I have grown exhausted from our long battle.
+**King:** * Lightners...
+**King:** * I... Perhaps I... I have been too cruel.
+**King:** * The truth is... I was not always this way.
+**King:** * There once was a time... ... where Darkners and Lightners lived in harmony.
+**King:** * A time where Darkners could fulfill their purpose in peace...
+**King:** * It would be a lie to say that I, too... ... do not yearn for those days.
+**King:** * ...
+**King:** * Perhaps...
+**King:** * Perhaps you young ones are right.
+**King:** * Please... let us put away our weapons.
+**King:** * There must be a peaceful solution to all this.
 
 <----->
 
 *Ralsei, his heart filled with hope, steps forward.*
 
-**Ralsei:** * (Come now, Susie!) I'm glad you're starting to realize, Mr. King... None of us really want to fight. If you can just tell us about your worries... I'm sure we can all be friends, Mr. King!
+**Ralsei:** * (Come now, Susie!) I'm glad you're starting to realize, Mr. King...
+**Ralsei:** * None of us really want to fight.
+**Ralsei:** * If you can just tell us about your worries...
+**Ralsei:** * I'm sure we can all be friends, Mr. King!
 
-**King:** * Y-yes... "Friends..." That sounds... lovely... (C... cough) My apologies, I am... I am not used to... fighting like that... My body is... getting weak...
+**King:** * Y-yes...
+**King:** * "Friends..." That sounds... lovely...
+**King:** * (C... cough) My apologies, I am... I am not used to... fighting like that...
+**King:** * My body is... getting weak...
 
 **Ralsei:** * Oh, don't say another word!
 
@@ -1413,7 +1869,16 @@ OR
 
 *The King laughs, preparing another attack aimed at the downed Kris.*
 
-**King:** * Oh, spare me the heroics. You... You're the leader, aren't you? So, what's your plan? To laugh, as you cast us all back into obscurity? ... You can't even say...? Young one... Let me tell you a secret. Quiet people PISS ME OFF.
+**King:** * Oh, spare me the heroics.
+**King:** * You...
+**King:** * You're the leader, aren't you?
+**King:** * So, what's your plan?
+**King:** * To laugh, as you cast us all back into obscurity?
+**King:** * ...
+**King:** * You can't even say...?
+**King:** * Young one...
+**King:** * Let me tell you a secret.
+**King:** * Quiet people PISS ME OFF.
 
 *Before he can strike, Susie steps between him and Kris, her axe held ready.*
 
@@ -1421,11 +1886,21 @@ OR
 
 <----->
 
-**King:** * Heh heh heh heh... OR WHAT? Surely you must realize... How exhausted I am, Lightner. Any hit from you would kill me. Why not do it, Lightner? Kill me and show my son how much you REALLY care.
+**King:** * Heh heh heh heh...
+**King:** * OR WHAT?
+**King:** * Surely you must realize...
+**King:** * How exhausted I am, Lightner.
+**King:** * Any hit from you would kill me.
+**King:** * Why not do it, Lightner?
+**King:** * Kill me and show my son how much you REALLY care.
 
 **Susie:** * Nah.
 
-**King:** * So what's your plan, then...? To TALK me to death...? You stupid, stupid Lightner. You honestly think you have any way... To convince me NOT to kill you?
+**King:** * So what's your plan, then...?
+**King:** * To TALK me to death...?
+**King:** * You stupid, stupid Lightner.
+**King:** * You honestly think you have any way...
+**King:** * To convince me NOT to kill you?
 
 *Suddenly, the throne room doors burst open with a tremendous crash. Lancer stands there, backed by a massive crowd of Darkners.*
 
@@ -1435,9 +1910,20 @@ OR
 
 **King:** * L... Lancer!? E... Everyone!? WHAT is the meaning of this!?
 
-**Lancer:** * Sorry, Dad! You're being overthrown! When I told everyone you were fighting the Lightners... Everyone remembered how kind they were! They decided they'd rather have a king... That accepts them! Me!!! Now I'm the dad!!!
+**Lancer:** * Sorry, Dad!
+**Lancer:** * You're being overthrown!
+**Lancer:** * When I told everyone you were fighting the Lightners...
+**Lancer:** * Everyone remembered how kind they were!
+**Lancer:** * They decided they'd rather have a king...
+**Lancer:** * That accepts them!
+**Lancer:** * Me!!!
+**Lancer:** * Now I'm the dad!!!
 
-**King:** * You IDIOTS! The Lightners are your ENEMIES! FOOLS! I'LL KILL YOU! I'LL KILL ALL OF YOU!
+**King:** * You IDIOTS!
+**King:** * The Lightners are your ENEMIES!
+**King:** * FOOLS!
+**King:** * I'LL KILL YOU!
+**King:** * I'LL KILL ALL OF YOU!
 
 **Lancer:** * Yikes! I think someone needs a time out! Go to your room, Dad!!!
 
@@ -1445,168 +1931,330 @@ OR
 
 **King:** * NOOOOOOOOOOOOOOOOOO!!!!
 *(The King is peacefully removed and locked in the dungeon.)*
+
+
 <----->
 
-*With Lancer gone, the party stands in the quiet throne room.*
-
-**Ralsei:** * Kris, Susie... I'm... I'm sorry. Because I healed the KING, we almost... we almost... Susie, you were right. I... I was foolish to think we could act so soft to everyone... This isn't a world where kindness always wins, is it?
-
-**Susie:** * Eh, it's complicated. Yeah, sometimes there's people you just gotta fight. But if you NEVER let your guard down, then... You might just... hurt someone you care about.
-
+*(Saying goodbye before sealing the Dark Fountain:)*
+**Ralsei:** * Kris, Susie...
+**Ralsei:** * I'm... I'm sorry.
+**Ralsei:** * Because I healed the KING, we almost...
+**Ralsei:** * Susie, you were right.
+**Ralsei:** * I... I was foolish to think we could act so soft to everyone...
+**Ralsei:** * This isn't a world where kindness always wins, is it?
+**Susie:** * Eh, it's complicated.
+**Susie:** * Yeah, sometimes there's people you just gotta fight.
+**Susie:** * But if you NEVER let your guard down, then...
+**Susie:** * You might just... hurt someone you care about.
 **Ralsei:** * Aww, Susie... You're beginning to sound like a real hero...!
-
 **Susie:** * Eh, don't get used to it.
-
-<----->
-
 **Ralsei:** * Then, I... I suppose you and Kris should return home now.
-
 **Susie:** * Yeah, I... I guess that's right, huh. Well, uh... See ya.
-
-**Ralsei:** * Susie... Kris...? If we must say goodbye, then... Umm, I... I just wanted to say... I... I... I really enjoyed meeting you two, and...
-
-**Susie:** * Hey, can you STOP mumbling into your hat for a sec? Can barely hear ya, dude.
-
-**Ralsei:** * O-oh, I'm sorry! Um... Kris, Susie... I... I hope I can see you again soon. Next time I'll make you lots of yummy cakes, alright?
-
-**Susie:** * ?????????? Umm, yeah! Sure, dude, haha! Let's go, Kris! Y'alright, Kris?
-
-###**obj_fountainkris**
-
-*(The party reaches the Dark Fountain.)*
+**Ralsei:** * Susie...
+**Ralsei:** * Kris...?
+**Ralsei:** * If we must say goodbye, then...
+**Ralsei:** * Umm, I... I just wanted to say...
+**Ralsei:** * I... I... I really enjoyed meeting you two, and...
+**Susie:** * Hey, can you STOP mumbling into your hat for a sec?
+**Susie:** * Can barely hear ya, dude.
+**Ralsei:** * O-oh, I'm sorry!
+**Ralsei:** * Um... Kris, Susie...
+**Ralsei:** * I... I hope I can see you again soon.
+**Ralsei:** * Next time I'll make you lots of yummy cakes, alright?
+**Susie:** * ??????????
+**Susie:** * Umm, yeah!
+**Susie:** * Sure, dude, haha!
+**Susie:** * Let's go, Kris!
+**Susie:** * Y'alright, Kris?
 
 **Ralsei:** * Susie, Kris... I hope I can see you again soon.
+<----->
+
+*(At the Dark Fountain — `obj_fountainkris`:)*
+
 *(As you stood in front of the fountain, You felt something strange. It was as if Your very SOUL was glowing...)*
 
-###**obj_unusedclassevent & obj_darkdoor**
+###**room_school_unusedroom & room_schoollobby**
+*(obj_unusedclassevent & obj_darkdoor)*
 
 *(Kris and Susie awaken in the unused classroom.)*
+**Susie:** * H... Huh...?
+**Susie:** * The unused classroom...?
+**Susie:** * How'd we get here...?
+**Susie:** * ... Hey, Kris...
+**Susie:** * What... What just happened...?
+**Susie:** * Like, that wasn't a dream or anything, was it...?
+**Susie:** * ... Anyway, as I was SAYING,
+**Susie:** * Let's just tell Alphys we couldn't find any chalk.
 
-**Susie:** * H... Huh...? The unused classroom...? How'd we get here...? ... Hey, Kris... What... What just happened...? Like, that wasn't a dream or anything, was it...? ... Anyway, as I was SAYING, Let's just tell Alphys we couldn't find any chalk.
+*(Inspecting objects in the unused classroom:)*
+*(Locked door:)*
+    *(The door is locked.)*
+*(Toy:)*
+    *(It's a worn-down stuffed animal.)*
+*(Wall:)*
+    *(It's a lightswitch.)*
+*(Table:)*
+    *(It's a checkerboard.)*
+*(There are pawns strewn on it.)*
+*(Closet:)*
+    *(Playing cards spill out of a deck in the closet.)*
+*(Drawing:)*
+    *(It's a yellowed, poorly-drawn picture of a green turtle.)*
+*(It's signed 'Alvin.')*
+
+*(Inspecting objects in Alphys's classroom before leaving:)*
+*(Clock:)*
+    *(You checked the time.)*
+*(... It seems to be time for class.)*
+*(Computer:)*
+    *(The computer's wallpaper is a rotating slideshow of nature images.)*
+*(... and, rarely, an image of two buff superheroes embracing, blushing.)*
+*(Desk:)*
+    *(It's a bunch of roses.)*
+*(Wall posters:)*
+    *(Looks like motivational quotes from various literature.)* *"Try your best, Astral Wolf!" "Even in your darkest hour...!"*(... that one seems to be from a video game.)*
 
 <----->
 
-*(They exit the closet.)*
+*(They exit the closet into the school lobby.)*
+**Susie:** * Man, the sun's already setting...
+**Susie:** * Everyone else must have gone home by now.
+**Susie:** * Well, guess we should go.
+**Susie:** * ... See ya later, I guess.
+**Susie:** * ... Kris?
+**Susie:** * Let's go back there tomorrow, alright?
 
-**Susie:** * Man, the sun's already setting... Everyone else must have gone home by now. Well, guess we should go. ... See ya later, I guess. ... Kris? Let's go back there tomorrow, alright?
+*(Inspecting objects in the school lobby after school:)*
+*(Water fountain:)*
+    *(You ran the water fountain.)*
+*(It's lukewarm / tepid / refreshingly cool.)*
+*(Classroom window:)*
+    *(You look through the frosted window.)*
+*(A blurry yellow object is teaching a bunch of blurry bored-looking objects.)*
 
-###**Hometown**
-
-*(Kris walks through the town, heading home.)*
-
-**obj_town_event**
+###**room_town_south (Southern Hometown)**
+*(obj_town_event & obj_readable_room1)*
 
 *(Monster Kid runs up to Kris.)*
+**Monster Kid:** * Yo, Kris! You survived Susie, haha!
+**Monster Kid:** * I mean, I never saw her beat anyone up, but, uh, I'd be careful.
+**Monster Kid:** * Anyway, Susie sucks, Kris, haha.
 
-**Monster Kid:** * Yo, Kris! You survived Susie, haha! I mean, I never saw her beat anyone up, but, uh, I'd be careful. Anyway, Susie sucks, Kris, haha.
 *(Kris's expression darkens, and they take a slow, menacing step towards Monster Kid.)*
-**Monster Kid:** * Yo, Kris, you look kind of annoyed. Everything OK? You can calm down now, dude! Susie's not here, haha! ... Huh? You look even more annoyed...
+**Monster Kid:** * Yo, Kris, you look kind of annoyed. Everything OK?
+**Monster Kid:** * You can calm down now, dude! Susie's not here, haha!
+**Monster Kid:** * ... Huh? You look even more annoyed...
 
 <----->
 
-*(Kris encounters Undyne directing traffic... poorly.)*
+*(Inspecting objects in Southern Hometown:)*
+*(Left road barricade:)*
+    *(Police tape is blocking the way.)*
+*(The tape simply reads "NGAHHHHH!!!")*
+*(Police Station door:)*
+    *(You knocked on the door to the Police Station.)*
+*(...)*
+*(Someone's coming up to the window.)*
+*(On repeat:)*
+*(Seems like the police aren't really feelin' it right now...)*
 
-**Undyne:** * HEY, PUNK!!! GET OUT OF THE ROAD!!! YOU'RE BLOCKIN' TRAFFIC!!!! ... Oh, wait, it's just Asgore's kid. Sorry, I'm a little, uh, worked up lately. This job is SO boring. Nothing EVER happens in this town! Ngh... I just wish SOMETHING would shake things up! ... Huh? You got somethin' to report?
+###**room_town_mid (Central Hometown)**
+*(obj_town_event & obj_readable_room1)*
+
+*(Kris encounters Undyne directing traffic... poorly.)*
+**Undyne:** * HEY, PUNK!!! GET OUT OF THE ROAD!!! YOU'RE BLOCKIN' TRAFFIC!!!!
+**Undyne:** * ... Oh, wait, it's just Asgore's kid.
+**Undyne:** * Sorry, I'm a little, uh, worked up lately.
+**Undyne:** * This job is SO boring. Nothing EVER happens in this town!
+**Undyne:** * Ngh... I just wish SOMETHING would shake things up!
+**Undyne:** * ... Huh? You got somethin' to report?
 >**(Choose an option)**
 >
 > >**Alphys:**
 > >
-> >**Undyne:** * ... Alphys? Who's Alphys? No idea who you're talking about. ... Why, did they do something illegal!? Gotcha, if I see "Alphys," I'll tackle 'em!! Fuhuhuhu!! They're as good as dead!!
+> >**Undyne:** * ... Alphys? Who's Alphys? No idea who you're talking about.
+> >**Undyne:** * ... Why, did they do something illegal!?
+> >**Undyne:** * Gotcha, if I see "Alphys," I'll tackle 'em!!
+> >**Undyne:** * Fuhuhuhu!!
+> >**Undyne:** * They're as good as dead!!
 >
 > >**Dark World:**
 > >
-> >**Undyne:** * What? There's a Dark World inside the school? Uh... SURE, kid. There's no law against Dark Worlds anyway! That's a job for the school board!
+> >**Undyne:** * What? There's a Dark World inside the school?
+> >**Undyne:** * Uh... SURE, kid.
+> >**Undyne:** * There's no law against Dark Worlds anyway!
+> >**Undyne:** * That's a job for the school board!
 >
 > >**Help you:**
 > >
-> >**Undyne:** * Aww, you wanna help me? Sure, punk. Get someone to rob the bank so I can suplex them! ... wait, do we even have a bank? Hey, get someone to build a bank...!
+> >**Undyne:** * Aww, you wanna help me?
+> >**Undyne:** * Sure, punk.
+> >**Undyne:** * Get someone to rob the bank so I can suplex them!
+> >**Undyne:** * ... wait, do we even have a bank?
+> >**Undyne:** * Hey, get someone to build a bank...!
 >
 > >**Nothing:**
 > >
-> >**Undyne:** * Don't do anything illegal, you little punk~! And lemme know if you get a lead on any purple girls. There's one wanted on SEVERAL counts of Comic Mischief.
+> >**Undyne:** * Don't do anything illegal, you little punk~!
+> >**Undyne:** * And lemme know if you get a lead on any purple girls.
+> >**Undyne:** * There's one wanted on SEVERAL counts of Comic Mischief.
 
 <----->
 
-###**obj_rudy**
+*(Inspecting ICE-E'S PEZZA & knocking on houses in Central Hometown:)*
+*(ICE-E'S PEZZA sign 1:)*
+    *(Here at ICE-E'S PEZZA, You're Family.)*
+*(... Is Going to Love it!)*
+*(ICE-E'S PEZZA door:)*
+    *(The entrance is locked.)*
+*(No one's inside.)*
+*(Seems like all of the employees are outside in costume.)*
+*(ICE-E'S PEZZA sign 2:)*
+    *(Ice E's P"E"ZZA, You're number "#1" Spot for a piping hot pe"E"ce of PEZZA.)*
+*(Sans & Papyrus's house:)*
+    *(Knock knock knock...)*
+*(...)*
+*(No response...)*
+*(... but the distant trousle of bones.)*
+*(House 2:)*
+    *(Knock knock knock...)* * Ooo, are you the human that lives at the top of town? Wow, my mommy told me about you... Does it hurt to be made of blood???
+*(House 3:)*
+    *(Knock knock knock...)* * Huh... that sounds like the knock of a beginner. Come back when you've gotten better at knocking!
+*(Snowdrake's house:)*
+    *(Knock knock knock...)* * OY, Snowy, whaddid I TELL YAH about knockin' the door so hahd! Don't! Do! It! It's REALLY gonna hurt yah face! We don't have arms, yah know!
 
-*(Kris enters the hospital room, overhearing Noelle and Rudy talking.)*
+<----->
 
-**Noelle:** * Ahahaha... DAD!
+*(Kris stops by the new grocery store ('Sans's).*)*
+**Sans:** * hey, look who's walkin' around. how are ya, kid?
+>**(Choose an option)**
+>
+> >**Great to see you again:**
+> >
+> >**Sans:** * yeah, it's real nice, isn't it? especially considering i've never met you before.
+> >**Sans:** * the name's sans. sans the skeleton. i'm new in town. what's up?
+>
+> >**Who the hell are you?:**
+> >
+> >**Sans:** * hmm... y'know, good question. i'm sans. your friendly neighborhood skeleton. what's up?
+
+<----->
+
+**Sans:** * what's up?
+>**(Choose an option)**
+>
+> >**Store:**
+> >
+> >**Sans:** * behind me? yeah, that's the grocery store. unfortunately, it's closed.
+> >**Sans:** * what a pain. i really wanted to buy some milk. someone oughta complain to the guy who runs it.
+>
+> >**Friends:**
+> >
+> >**Sans:** * we just moved here, so i hardly know anyone. why, got anyone i should know better?
+> >
+> > >**My Mom:**
+> > >
+> > >**Sans:** * your mother, huh...? too late. i already "befriended" your mom last night.
+> > >**Sans:** * she's great. came to the store to buy chocolate kisses. said she's gotta lock her door to stop you from eating 'em.
+> > >**Sans:** * heheheh... you sound like a fun kid, huh?
+> > >
+> > >**My Teacher:**
+> > >
+> > >**Sans:** * alphys. yeah. i know about her. came into the store with a suitcase and sunglasses. thought she was part of the mob.
+> > >**Sans:** * she opened the case and stuffed it full of instant noodles. paid in small bills, then slunk out of the place, pajamas trailing on the floor.
+> > >**Sans:** * anyway, our relationship is, uh, purely business. so, uh, i guess i'll just let her do her thing.
+> > >
+> > >**Nobody:**
+> > >
+> > >**Sans:** * harsh, but fair.
+> > >
+> > >**Me:**
+> > >
+> > >**Sans:** * woah there, tiger. you can't just jump straight into friendship. it takes time.
+> > >**Sans:** * ... alright, that's enough time. take this. call it whenever you feel like.
+> > >*(You got Sans's Number.)*
+>
+> >**Leave:**
+> >
+> >**Sans:** * oh, you've got something better to do? me too. anyway, i'll be standing here doing nothing.
+
+<----->
+
+*(Later, Sans calls Kris on their cell phone.)*
+**Sans:** * ... hey bud. ... are you busy tomorrow...? i need some help with something. it'd be great if you could come over. i live just next door, ya know.
+>**(Choose an option)**
+>
+> >**Yes:**
+> >
+> >**Sans:** * wow... you answered quickly, huh. that's not good. i'm a total stranger. you should probably hesitate more.
+> >**Sans:** * huh...? what are we going to be doing? oh, i'm not going to be there. that'd be weird.
+> >**Sans:** * it's just gonna be you and my little brother. he needs friends. thanks for hanging out with him. see ya.
+>
+> >**No:**
+> >
+> >**Sans:** * ... hmm, well, that's disappointing. alright, alright, lemme sweeten the deal for ya.
+> >**Sans:** * if you come over... i, will personally, not even be there. it'll just be you and my little brother.
+> >**Sans:** * since he's new here, he needs friends. anyway, thanks for agreeing to hang out with him. see ya.
+
+###**room_hospital_lobby, room_hospital_rudy & room_hospital_room2 (Hospital)**
+*(obj_rudy & obj_readable_room1)*
+
+*(Lobby:)*
+*(Toy:)*
+    *(It's one of those sliding bead toys that naturally spawns inside doctors' offices.)*
+*(The beads march grimly along their set path.)*
+
+<----->
+
+*(Kris enters Rudy's hospital room, overhearing Noelle and Rudy talking.)*
+**Noelle:** * Ahahaha...
+**Noelle:** * DAD!
 **Noelle:** * I can't just SAY that to her!
-**Noelle:** * Oh my god... I'd DIE.
+**Noelle:** * Oh my god...
+**Noelle:** * I'd DIE.
 **Noelle:** * I'd LITERALLY die.
-
-**Rudy:** * Noelle. Sweetheart.
+**Rudy:** * Noelle.
+**Rudy:** * Sweetheart.
 **Rudy:** * First time I laid eyes on your mother...
 **Rudy:** * I walked right up and told her she was a HOT piece of work.
-
-**Noelle:** * R...Really?
-
+**Noelle:** * R...eally?
 **Rudy:** * Yeah, she slapped me so hard I blacked out!
 
 *(Rudy laughs heartily, then suddenly breaks into a coughing fit.)*
-
-**Noelle:** * Hahaha...!
-**Noelle:** * Dad, that doesn't help at all!
-
-**Rudy:** * Anyhow, how's Dragon Blazers III?
-**Rudy:** * Beat it yet?
-
+**Noelle:** * Hahaha...! Dad, that doesn't help at all!
+**Rudy:** * Anyhow, how's Dragon Blazers III? Beat it yet?
 **Noelle:** * Nah, I'm still at the Ice Palace.
-**Noelle:** * I've been kind of...
-**Noelle:** * ... kind of waiting to finish it with you, Dad.
-
-**Rudy:** * ...
-**Rudy:** * Noelle...
-**Rudy:** * Maybe...
-**Rudy:** * Maybe you shouldn't wait.
-
+**Noelle:** * I've been kind of... ... kind of waiting to finish it with you, Dad.
+**Rudy:** * ... Noelle... Maybe... Maybe you shouldn't wait.
 **Noelle:** * D... Dad?
-
-**Rudy:** * You should bring it HERE!
-**Rudy:** * I'm bored as hell!
-
-**Noelle:** * Har har har!
-**Noelle:** * FINE, you win!
-**Noelle:** * I'll bring it next time!
-**Noelle:** * Oh, it's getting late...
-**Noelle:** * Guess I better go.
-**Noelle:** * I've got HOMEWORK.
-
+**Rudy:** * You should bring it HERE! I'm bored as hell!
+**Noelle:** * Har har har! FINE, you win! I'll bring it next time!
+**Noelle:** * Oh, it's getting late... Guess I better go. I've got HOMEWORK.
 **Rudy:** * Oh.
 **Rudy:** * That's the group project voice.
 **Rudy:** * Bird guy again?
-**Rudy:** * What's his name? Nerdly?
-
-**Noelle:** * It's, um, Berdly...
-**Noelle:** * He's not that bad, dad.
-
+**Rudy:** * What's his name?
+**Rudy:** * Nerdly?
+**Noelle:** * It's, um, Berdly... He's not that bad, dad.
 **Rudy:** * I'll kick his ass.
-
-**Noelle:** * Hahaha...
-**Noelle:** * Dad, you're not even supposed to get up.
-
+**Noelle:** * Hahaha... Dad, you're not even supposed to get up.
 **Rudy:** * Bring him by the window! I'll throw something at him!
-
 **Noelle:** * GOODBYE, dad.
-
 **Rudy:** * Bye, honey.
 
 *(Noelle walks toward the exit, then stops as she notices Kris standing by the door.)*
-
-**Noelle:** * ... oh?
-**Noelle:** * Hi, Kris...?
+**Noelle:** * ... oh? Hi, Kris...?
 
 *(Noelle hurries out of the hospital room, nudging Kris aside as she leaves.)*
-
----
 
 *(Kris approaches Rudy's bed and talks to him.)*
 
 >*(First conversation)*
 >
 >**Rudy:** * Well jingle my goshdarn bells! Looks like Krismas came early!
->**Rudy:** * Alright, Kris. Just gimme the straight shot.
+>**Rudy:** * Alright, Kris.
+>**Rudy:** * Just gimme the straight shot.
 >**Rudy:** * Why you here?
 >**Rudy:** * Did your mom make you come here?
 >
@@ -1617,26 +2265,25 @@ OR
 > > >**Rudy:** * Hahaha, that's what I thought!
 > > >**Rudy:** * She's a PEACH, huh...?
 > > >**Rudy:** * Fuzzy n' sweet on the outside, a total NUT on the inside!
-> > >**Rudy:** * Oh, your dad? Yeah, he's a real fruit himself too.
-> > >**Rudy:** * Which one? I dunno, probably a hairy one... like a kiwi.
-> > >**Rudy:** * Hahahaha!!!
-> > >**Rudy:** * Okay, okay, seriously, you wanna chat or something?
+> > >**Rudy:** * Oh, your dad?
+> > >**Rudy:** * Yeah, he's a real fruit himself too.
+> > >**Rudy:** * Which one?
+> > >**Rudy:** * I dunno, probably a hairy one... like a kiwi.
+> > >**Rudy:** * Hahahaha!!! Okay, okay, seriously, you wanna chat or something?
 > >
 > > >**No:**
 > > >
-> > >**Rudy:** * Really?
-> > >**Rudy:** * You've grown up a lot, Kris.
-> > >**Rudy:** * I'm proud of you.
+> > >**Rudy:** * Really? You've grown up a lot, Kris. I'm proud of you.
 > > >**Rudy:** * Wasn't too long ago you were just the creepy kid next door.
 > > >**Rudy:** * Now you're the creepy kid right in front of me!
-> > >**Rudy:** * Hahahaha!!!
-> > >**Rudy:** * Okay, okay, seriously, you wanna chat or something?
+> > >**Rudy:** * Hahahaha!!! Okay, okay, seriously, you wanna chat or something?
+
+<----->
 
 >*(Subsequent conversations)*
 >
 >**Rudy:** * Hey, Kris, you wanna chat or something?
 >**Rudy:** * Don't worry, there's no way you can bore me right now!
-
 >**(Choose an option)**
 >
 > >**Noelle:**
@@ -1659,8 +2306,10 @@ OR
 > >**Rudy:** * After all, me and Asgore were college pals, right?
 > >**Rudy:** * Oh hey... now that Asriel's off to college...
 > >**Rudy:** * Y'think he's doing any CRAZY parties, like me and your dad?
-> >**Rudy:** * Heh, I'm just pulling your leg. Your dad was no party animal.
-> >**Rudy:** * Your MOTHER on the other hand...! Whoo!
+> >**Rudy:** * Heh, I'm just pulling your leg.
+> >**Rudy:** * Your dad was no party animal.
+> >**Rudy:** * Your MOTHER on the other hand...!
+> >**Rudy:** * Whoo!
 > >**Rudy:** * She'd always fuss about going, but once the party started...
 > >**Rudy:** * Yikes, man!
 > >**Rudy:** * Once she hit me clear across the room with a key lime pie!
@@ -1669,7 +2318,8 @@ OR
 >
 > >**Illness:**
 > >
-> >**Rudy:** * ... So, why am I in here...?
+> >**Rudy:** * ...
+> >**Rudy:** * So, why am I in here...?
 > >**Rudy:** * Well, they found some crap, so it's just some tests.
 > >**Rudy:** * Yeah, it's no big deal. Nothing a Holiday can't handle.
 > >**Rudy:** * I'll be outta here in a jiff, then I can go back to, I dunno...
@@ -1677,16 +2327,71 @@ OR
 >
 > >**Nothing:**
 > >
-> >**Rudy:** * Then what the hell're you here for, Kris!? To gawk!?
-> >**Rudy:** * You thought this was the zoo or something!? C'mon!
+> >**Rudy:** * Then what the hell're you here for, Kris!?
+> >**Rudy:** * To gawk!?
+> >**Rudy:** * You thought this was the zoo or something!?
+> >**Rudy:** * C'mon!
 
 <----->
 
-*(Kris sees Noelle outside the Holiday house.)*
+*(Inspecting objects in Rudy's room & Hospital Room 2:)*
+*(Angel doll:)*
+    *(It's an angel doll.)*
+*(Its lack of facial features is unsettling.)*
+**Rudy:** * That angel?
+**Rudy:** * Noelle n' Dess made it in youth group.
+**Rudy:** * It's kind of like a good luck charm to me now.
+**Rudy:** * Oh, right, you and Azzy tried to make one too...
+**Rudy:** * But you wasted the whole time making huge wings for it!
+*(Sink:)*
+    *(It's a sink.)*
+**Rudy:** * Hey, Kris, is that sink really more interesting than me? 
+*(If visited before talking to Rudy:*)
+**Rudy:** * Oh, so you're just here to use the sink, huh?
+**Rudy:** * Come on, Kris!
+**Rudy:** * Be a little friendlier!
+*(Wall plaque:)*
+    *(Patient Name: Rudolph "Rudy" Holiday)*
+**Rudy:** * Hey Kris, you forget my name or something!?
+*(On repeat:)*
+**Rudy:** * Kris, you jealous you don't have your own wall plaque?
+**Rudy:** * Amazing what's being done with our taxpayer dollars, huh?
+*(Roses:)*
+    *(It's a bunch of roses in a glass container.)*
+**Rudy:** * Hey, I'm happy your dad brought me flowers, but...
+**Rudy:** * Roses!?
+**Rudy:** * What is this, man?
+**Rudy:** * Beauty and the Beast?
+**Rudy:** * That ain't gonna work, man!
+**Rudy:** * We're both beasts! *(On repeat:)* Kris, I love your dad, but...
+**Rudy:** * Asgore, if you wanna go to prom with me, just ask!
+*(Get well card:)*
+    *(It's a get well soon card from your mom.)*
+*(It's signed inside.)*
+**Rudy:** * Hey, Kris, you KNOW you signed the inside, right?
+**Rudy:** * Why are you staring at it like you haven't seen it before?
+**Rudy:** * Is your penmanship that good???
+**Rudy:** * Was I not moved enough???
+*(Room 2 cupboard:)*
+    *(You looked inside the cupboard.)*
+*(... a very small obligatory piano is hiding inside.)*
+*(Room 2 pain scale:)*
+    *(It's a classic 1-to-10 pain scale, using ICE-E as a model.)*
+*(At 0 pain, he's happy.)*
+*(At 10 pain, he's happy and sweating.)*
+*(Room 2 Warrior:)*
+    * This castle's WHITE WIZARDs relegated me to this HEALING CHAMBER... But my BLOOD is BOILING FOR BATTLE!!!
 
+###**room_town_north (Northern Hometown)**
+*(obj_town_event & obj_readable_room1)*
+
+*(Kris sees Noelle outside the Holiday house gates.)*
 **Noelle:** * Oh, hi, Kris! Did you need help with your homework again?
 **Noelle:** * I know you were having trouble last time, so, um, I actually got a few things ready for you, in case -- Ah, wait, sorry!
-**Noelle:** * I can't right now... I forgot my house key again, and... Sorry, Kris, I'll help you later, if that's ok. See you at school, Kris!
+**Noelle:** * I can't right now...
+**Noelle:** * I forgot my house key again, and...
+**Noelle:** * Sorry, Kris, I'll help you later, if that's ok.
+**Noelle:** * See you at school, Kris!
 **Noelle:** * ...
 **Noelle:** * ...
 **Noelle:** * Umm, Kris? Did you... want to talk about something?
@@ -1694,34 +2399,48 @@ OR
 >
 > >**Susie:**
 > >
-> > >**Noelle:** * Susie! That's right, you were with Susie! When you didn't come back to class, I was worried, but... Everything turned out OK! I think?
-> > >**Noelle:** * ... ...
-> > >**Noelle:** * Umm, Kris? Can I ask something, if that's OK? Susie... I'm kind of... curious what she's like, you know?
-> > >**Noelle:** * I mean, who DOESN'T wonder about her? She never talks to anyone. So, Kris, could you tell me about her? If that's ok...
+> >**Noelle:** * Susie!
+> >**Noelle:** * That's right, you were with Susie!
+> >**Noelle:** * When you didn't come back to class, I was worried, but...
+> >**Noelle:** * Everything turned out OK!
+> >**Noelle:** * I think?
+> >**Noelle:** * ... ...
+> >**Noelle:** * Umm, Kris?
+> >**Noelle:** * Can I ask something, if that's OK?
+> >**Noelle:** * Susie...
+> >**Noelle:** * I'm kind of... curious what she's like, you know?
+> >**Noelle:** * I mean, who DOESN'T wonder about her?
+> >**Noelle:** * She never talks to anyone.
+> >**Noelle:** * So, Kris, could you tell me about her?
+> >**Noelle:** * If that's ok...
 > >
 > > >**She's nice:**
 > > >
-> > >**Noelle:** * What...? She's... a nice person? Really!? L-like, really!? Honestly!? Truly!? 
+> > >**Noelle:** * What...?
+> > >**Noelle:** * She's... a nice person?
+> > >**Noelle:** * Really!?
+> > >**Noelle:** * L-like, really!?
+> > >**Noelle:** * Honestly!?
+> > >**Noelle:** * Truly!?
 > > >**Noelle:** * I mean, that's just what I was hoping, but...
 > > >**Noelle:** * W-wait, this isn't another trick, is it, Kris?
 > > >**Noelle:** * Like when you put ketchup on your arms and told me it was blood?
 > > >**Noelle:** * ... R-really? You're serious? You're totally serious?
-> > >**Noelle:** * ... gosh, then maybe I should try talking to her... 
-> > >**Noelle:** * B-but if I die, you're paying for my funeral, Kris! 
+> > >**Noelle:** * ... gosh, then maybe I should try talking to her...
+> > >**Noelle:** * B-but if I die, you're paying for my funeral, Kris!
 > > >**Noelle:** * (Though, honestly, if she's nice I might die, too...)
 > >
 > > >**Terrible:**
 > > >
 > > >**Noelle:** * She WHAT? She smashed you against the LOCKERS?
-> > >**Noelle:** * Gosh, Kris, I'm really sorry. That's just awful. 
-> > >**Noelle:** * I... I'd THOUGHT Susie was good, just... 
-> > >**Noelle:** * Maybe it would take someone special to find her good side. 
-> > >**Noelle:** * ... but she really IS terrible, isn't she...? 
+> > >**Noelle:** * Gosh, Kris, I'm really sorry. That's just awful.
+> > >**Noelle:** * I... I'd THOUGHT Susie was good, just...
+> > >**Noelle:** * Maybe it would take someone special to find her good side.
+> > >**Noelle:** * ... but she really IS terrible, isn't she...?
 > > >**Noelle:** * Kris... I'm SO sorry you have to go through this.
 > > >**Noelle:** * In fact, I wonder if... d-do you think...?
 > > >**Noelle:** * I wonder if Alphys would let us switch partners, I mean?
-> > >**Noelle:** * You know, so you wouldn't have to be the one, who, um,
-> > >**Noelle:** * Gets to be, slammed into lockers, and stuff, anymore.
+> > >**Noelle:** * You know, so you wouldn't have to be the one, who, um, Gets to be, slammed into lockers, and stuff, anymore.
 > > >**Noelle:** * (Wait, I don't think I phrased that correctly...)
 > >
 > > >**Eats Chalk:**
@@ -1731,7 +2450,8 @@ OR
 > > >**Noelle:** * L-like when you told me ICE-E was real and eats kids...
 > > >**Noelle:** * So Dess smacked you with a wiffle bat 'til you stopped lying.
 > > >**Noelle:** * ... Huh? You're telling the truth? Seriously?
-> > >**Noelle:** * ... Umm, then... what color chalk does she like?
+> > >**Noelle:** * ...
+> > >**Noelle:** * Umm, then... what color chalk does she like?
 > > >**Noelle:** * And, do you think she likes the thin or the thick kind...?
 > > >**Noelle:** * (Wait, maybe making her a lunchbox full of chalk is stupid...)
 > >
@@ -1739,139 +2459,443 @@ OR
 > > >
 > > >**Noelle:** * Seriously, Kris? But I help you ALL the time!
 > > >**Noelle:** * The LEAST you can do is give me a LITTLE information!
-> > >**Noelle:** * Like, d-does she like metal music!? Is she really an obligate carnivore!?
+> > >**Noelle:** * Like, d-does she like metal music!?
+> > >**Noelle:** * Is she really an obligate carnivore!?
 > > >**Noelle:** * D... Does she really have a tail underneath her jacket!?
 > > >**Noelle:** * Or, or... or... Sorry Kris, it's not any of my business, is it...?
 > > >**Noelle:** * (I blew it, didn't I...)
 >
 > >**Key:**
 > >
-> >**Noelle:** * ... huh? Why don't I ask my mom for the key? 
-> >**Noelle:** * I... I mean, um... 
-> >**Noelle:** * I... you know, She doesn't like it when I bother her when she's working. 
+> >**Noelle:** * ... huh? Why don't I ask my mom for the key?
+> >**Noelle:** * I... I mean, um...
+> >**Noelle:** * I... you know, She doesn't like it when I bother her when she's working.
 > >**Noelle:** * Don't worry, OK? I'll just go over to Catti's.
 >
 > >**Anything:**
 > >
-> >**Noelle:** * Umm... Kris...? Are you feeling alright?
+> >**Noelle:** * Umm...
+> >**Noelle:** * Kris...?
+> >**Noelle:** * Are you feeling alright?
 > >**Noelle:** * Normally you're not so... talkative.
 > >**Noelle:** * Oh! I don't mean to sound like something's wrong with you.
 > >**Noelle:** * ... ...
 > >**Noelle:** * Umm, Kris, is something wrong?
 > >**Noelle:** * Why did you go to the hospital to see my dad...?
-> >**Noelle:** * I mean, I'm sure he appreciated it, but...
-> >**Noelle:** * um...
-> >**Noelle:** * Gosh, I'm sorry, Kris.
-> >**Noelle:** * Forget I said anything! 
+> >**Noelle:** * I mean, I'm sure he appreciated it, but... um...
+> >**Noelle:** * Gosh, I'm sorry, Kris. Forget I said anything!
 > >**Noelle:** * Tell Azzy I said hi, Kris!
 
 <----->
 
-*(Kris stops by the new grocery store.)*
+*(Inspecting objects in Northern Hometown:)*
+*(Holiday Mansion gate:)*
+    *(It's an ornate gate.)*
+*(It appears to be locked.)*
+*(Asgore's truck:)*
+    *(It's your dad's truck.)*
+*(The floor of the front seat is littered with old papers and country CDs...)*
+*(Catti's house cat-flap:)*
+**Catti:** * Aww, Kris, like, if you wanna come in... Our cat-flap, is like, always open to you...
+*(Catti's house window:)*
+    *(Various cat-themed junk is piled up inside the house.)*
+*(It seems to be a bit of a cat-sty...)*
+*(Grill outside Catti's:)*
+    *(It's a broken grill.)*
+*(... It smells like burnt cat food.)*
+*(Next house door:)*
+    *(There's some kind of scratching noise coming from inside...)*
+*(Mettaton's house door:)*
+    *(Knock knock knock...)*
+**Ghost:** * Ah, I'm afraid no one's home right now, darling.
+**Ghost:** * Now, why don't you prance on home?
+*(On repeat:)?
+**Ghost:** * I'm telling you, they're not home right now.
+**Ghost:** * ...
+**Ghost:** * Ah, you just wanted to talk to me...?
+**Ghost:** * ...
+**Ghost:** * My apologies, beautiful.
+**Ghost:** * I'm afraid I'm a bit of a nobody.
 
-**Sans:** * hey, look who's walkin' around. how are ya, kid?
->**(Choose an option)**
->
-> >**Great to see you again:**
-> >
-> >**Sans:** * yeah, it's real nice, isn't it? especially considering i've never met you before. the name's sans. sans the skeleton. i'm new in town. what's up?
->
-> >**Who the hell are you?:**
-> >
-> >**Sans:** * hmm... y'know, good question. i'm sans. your friendly neighborhood skeleton. what's up?
+###**Other Hometown Locations (Library, Diner, Town Hall, Graveyard, Alley, Shelter)**
+*(obj_readable_room1)*
+
+*(room_library (Library))*
+  *(Book 1:)*
+    *"Lord of the Hammer" (First in the award-winning fiction series by lauded historian Gerson Boom.)*
+  *(Unlabelled book:)*
+    *(It's an unlabelled book. You look inside...)* *oh.... i accidentally returned my personal journal instead of my book... oh no.... they're putting it into their catalogue... oh no... i have to take it out every time i want to write a new entry...*
+  *(Book 2:)*
+    *"Please remember my name. Please. I wrote a book to help you remember." (By Hots Fireguy)*
+  *(Book 3:)*
+    *(There's a book here.)*
+*(You lick the page...)*
+*(It's delicious!)*
+*(This must be what they meant by flavor text.)*
+  *(Computer Lab door:)*
+    *(Computer Lab.)*
+*(Please surf the web responsibly.)*
+*(In fact, maybe don't do it at all.)*
+  *(Computer Lab window:)*
+    *(You looked through the window to the computer lab...)*
+*(There seems to be a dog inside working at a computer...)*
+*(Seems like it's making a game...)*
+*(Seems like you shouldn't interrupt it...)*
+*(Seems like when the game's finished, you can go in...)*
+*(You just have to trust the dog...)*
+*(On repeat:)*
+*(Now the dog is just playing the maracas... It's not doing any work... This might take a while...)*
+  *(Poster:)*
+    *(There's a crude drawing of an ice-cube wearing a headband.)*
+*("The TeenZone: Where Teen's Can Be Kid's.")*
+*(A feeling of immense relief washes over you.)*
+
+*(room_diner (QC's Diner))*
+  *(Wall:)*
+    *(Rave reviews and autographs.)*
+*(... from various normal townspeople.)*
+*(room_townhall (Town Hall))*
+  *(Painting:)*
+    *(It's a painting of the town.)*
+  *(Tree:)*
+    *(It's a small pine tree.)*
+  *(Chair:)*
+    *(It's a chair.)*
+*(Maybe it's into politics.)*
+
+* **`room_graveyard` (Graveyard):**
+  *(Gravestone 1:)*
+    *GERSON — RENOWNED HISTORIAN, AUTHOR, AND TEACHER*
+  *(Gravestone 2:)*
+    *CRYSTAL — A SNOWY GEMSTONE FOR A PROUD MOTHER*
+  *(Gravestone 3:)*
+    *MUTTLER — A BIG BONE FOR THE LEADER OF THE PACK*
+  *(Gravestone 4:)*
+    *SHYRA — A KARAOKE MICROPHONE FOR A BRAVE SINGER*
+  *(Memorial Bench:)*
+    *(Gerson Boom Memorial Bench)*
+    *"Throughout my career, some of my best ideas came from dreams."*
+    *"Take a rest here. If anyone asks -- you're writing!"*
+    >**(Choose an option)**
+    >
+    > >**Sit:**
+    > >
+    > >*(Didn't feel like it.)*
+    >
+    > >**Don't Sit:**
+    > >
+    > >*(You decided not to sit.)*
+
+
+*(room_alphysalley (Alleyway))*
+  *(Saucer:)*
+    *(It's a saucer of milk.)*
+  *(Trash can 1:)*
+    *(It's a dirty trash can.)*
+  *(Trash can 2:)*
+    *(It's a trash can full of well-kept flowers.)*
+
+*(room_town_shelter (Bunker))*
+  *(Doors:)*
+    *(It's locked.)*
+
+###**room_flowershop_1f & room_flowershop_2f (Flower King)**
+*(obj_flowershop_event, obj_readable_room1, obj_npc_sign)*
+
+*(Kris enters Asgore's flower shop and walks upward.)*
+**Asgore:** * Dum dee dum...
+**Asgore:** * Oh? Is someone there?
+**Asgore:** * Just a moment!
+**Asgore:** * I have almost finished watering these flowers.
+
+*(Asgore finishes watering the flowers and turns around to face the entrance.)*
+**Asgore:** * Howdy! How can I...
+
+*(An exclamation mark appears above Asgore's head as he notices Kris.)*
+**Asgore:** * ... Oh! Kris!
+
+*(Asgore hurries down toward Kris and pulls them into an uncomfortably tight bear hug, lifting them off the floor before stepping back.)*
+**Asgore:** * ... Oh. I'm sorry.
+**Asgore:** * I forgot if you don't like hugs like that.
+
+*(Asgore turns and walks back toward the counter, then faces Kris again.)*
+**Asgore:** * Well now, make yourself at home, Kris.
+**Asgore:** * You can help yourself to anything you like.
 
 <----->
 
-**Sans:**what's up?
->**(Choose an option)**
->
-> >**Store:**
-> >
-> >**Sans:** * behind me? yeah, that's the grocery store. unfortunately, it's closed. what a pain. i really wanted to buy some milk. someone oughta complain to the guy who runs it.
->
-> >**Friends:**
-> >
-> >**Sans:** * we just moved here, so i hardly know anyone. why, got anyone i should know better?
-> >
-> > >**My Mom:**
-> > >
-> > >**Sans:** * your mother, huh...? too late. i already "befriended" your mom last night. she's great. came to the store to buy chocolate kisses. said she's gotta lock her door to stop you from eating 'em. heheheh... you sound like a fun kid, huh?
-> >
-> > >**My Teacher:**
-> > >
-> > >**Sans:** * alphys. yeah. i know about her. came into the store with a suitcase and sunglasses. thought she was part of the mob. she opened the case and stuffed it full of instant noodles. paid in small bills, then slunk out of the place, pajamas trailing on the floor. anyway, our relationship is, uh, purely business. so, uh, i guess i'll just let her do her thing.
-> >
-> > >**Nobody:**
-> > >
-> > >**Sans:** * harsh, but fair.
-> >
-> > >**Me:**
-> > >
-> > >**Sans:** * woah there, tiger. you can't just jump straight into friendship. it takes time. ... alright, that's enough time. take this. call it whenever you feel like.
-> > >*(You got Sans's Number.)*
->
-> >**Leave:**
-> >
-> >**Sans:** * oh, you've got something better to do? me too. anyway, i'll be standing here doing nothing.
+*(Inspecting objects on the 1st floor:)*
+*(Cash register:)*
+    *(It's a cash register.)*
+*(There's not much change inside.)*
+*(Flower:)*
+    *(It's a flower.)*
+*(Counter:)*
+    *(It's some kind of catalogue... There's a car magazine underneath.)*
+*(Center display:)*
+    *(It's an expertly trimmed arrangement.)*
+*(Other displays:)*
+    *(There are various flowers inside.)*
 
 <----->
 
-*(Later, Sans calls Kris.)*
+*(Kris goes upstairs to `room_flowershop_2f` and inspects the room:)*
+*(Locked door:)*
+    *(It's a door.)*
+*(It's locked.)*
+*(Soil bags:)*
+    *(Various bags of soil.)*
+*(Watering can:)*
+    *(It's a dirty watering can.)*
+*(Sink drain:)*
+    *(There is some dirty fur stuck in the drain.)*
+*(TV:)*
+    *(It's a small TV.)*
+*(On top are some superhero comics.)*
+*(Note on the floor:)*
+    *(It's a note.)*
+*(It says...)* *No rent received. Again. Stop giving away flowers. Start selling them. You have one month. — C*
+*(Air mattress:)*
+    *(It's an air mattress.)*
+*(It's certainly not king-sized...)*
+**Asgore:** * Kris, do you want to sleep over?
+**Asgore:** * You could use that air mattress, and I could...
+**Asgore:** * Er, use those bags of soil...
+**Asgore:** * Perhaps not.
+*(Seven flowers in glass containers:)*
+    *(It's [a golden / a yellow / an orange / a green / a cyan / a blue / a purple] flower, protected in a container...)*
 
-**Sans:** * ... hey bud. ... are you busy tomorrow...? i need some help with something. it'd be great if you could come over. i live just next door, ya know.
+*(It's a rusty fridge with some photos on it.)*
+*(First inspection:)*
+**Asgore:** * Oh, Kris.
+**Asgore:** * If you're hungry...
+**Asgore:** * ... help yourself to anything you want.
 >**(Choose an option)**
 >
-> >**Yes:**
+> >**Open Fridge:**
 > >
-> >**Sans:** * wow... you answered quickly, huh. that's not good. i'm a total stranger. you should probably hesitate more. huh...? what are we going to be doing? oh, i'm not going to be there. that'd be weird. it's just gonna be you and my little brother. he needs friends. thanks for hanging out with him. see ya.
+> >*(If Kris does NOT have the Egg:)*
+> >*(All that's inside is a jar with a single pickle in it.)*
+> >*(You decide to pass.)*
+> >
+> >*(If Kris IS carrying the Egg:)*
+> >*(All that's inside is a jar with a single pickle in it.)*
+> >*(...)*
+> >*(You put the Egg you were carrying inside, too...)*
+> >*(Opening the fridge again after placing the Egg:)*
+> >*(There are two Eggs inside the fridge.)*
+> >
+> >*(If you didn't have the Egg at first, then come back with it later:)*
+> >*(All that's inside is a jar with a single pickle in it...)*
+> >*(... and, for some reason, a lone egg.)*
+> >*(You decide to pass.)*
+>
+> >**Don't:**
+> >
+> >*(You decide not to look.)*
+>
+> >**See photos:**
+> >
+> >*(A photo of your mother and father on their wedding day.)*
+> >*(She's holding a bouquet of seven flowers.)*
+> >*(A reindeer-looking monster stands nearby in a tuxedo.)*
+> >*(They all look happy.)*
+
+<----->
+
+*(Asgore stops Kris as they head toward the exit on the 1st floor.)*
+**Asgore:** * Oh, Kris. Before you go...
+
+*(Asgore walks down to Kris.)*
+**Asgore:** * Here. For your mother... Our secret.
+
+*(You got the Bouquet of Flowers.)*
+
+*(Asgore walks back to his spot behind the counter.)*
+**Asgore:** * Have a great day, Kris.
+ 
+###**room_beach (The Lake)**
+*(obj_npc_sign & scr_text)*
+
+*(Kris inspects the metal picnic table near the water.)*
+
+*(It's a metal picnic table.)*
+*(Cigarette butts lay on the ground underneath it.)*
+*(Stick your fingers into the holes in the table?)*
+>**(Choose an option)**
+>
+> >**Stick fingers:**
+> >
+> >*(Your fingers don't fit through the top anymore.)*
+> >*(You try from below.)*
+> >*(... your hand became covered in cobwebs.)*
+>
+> >**Don't:**
+> >
+> >*(You decided not to stick your fingers through.)*
+
+<----->
+
+*(Kris stands by the edge of the lake. After a moment, Onion emerges from the water.)*
+**Onion:** * Hey... there...
+**Onion:** * Noticed you were...
+**Onion:** * Here...
+**Onion:** * It's me!
+**Onion:** * You know ME, right?
+**Onion:** * Of course you do!
+**Onion:** * I'm REAL popular!
+**Onion:** * I just!
+**Onion:** * Don't have any friends...
+**Onion:** * But it's OK, y'hear!
+**Onion:** * Because you're y'here!
+**Onion:** * Will YOU be my friend?
+>**(Choose an option)**
+>
+> >** ♥ Yes:**
+> >
+> >**Onion:** * Oh! Oh!
+> >**Onion:** * I'm so happy, y'hear!?
+> >**Onion:** * I'm so happy I... I...
+> >**Onion:** * I don't know what to do!
+> >**Onion:** * I don't remember being this happy before!
+> >**Onion:** * What's your name, friend?
+> >
+> > >**(Choose an option)**
+> > >
+> > > >** ♥ Kris:**
+> > > >
+> > > >**Onion:** * Kris! That's you!
+> > > >**Onion:** * That's a real nice name for a friend!
+> > >
+> > > >**Hippopotamus:**
+> > > >
+> > > >**Onion:** * H... Hippa... Hyper... Hoper...
+> > > >**Onion:** * Um, Hippopotamus! That's you!
+> > > >**Onion:** * Big name, but it's worth it!
+> >
+> >**Onion:** * Oh, excuse me!
+> >**Onion:** * I forgot to introduce myself!
+> >**Onion:** * ...
+> >**Onion:** * ... Actually, since no one talks to me, I forgot my own name...
+> >**Onion:** * [Kris / Hippopotamus]!
+> >**Onion:** * Can you give me a name...?
+> >
+> > >**(Choose an option)**
+> > >
+> > > >** ♥  Onion:**
+> > > >
+> > > >**Onion:** * Hmmm! It's perfect, y'hear!
+> > > >**Onion:** * I don't know what it means, but it's perfect!
+> > > >**Onion:** * Hmm!!
+> > > >**Onion:** * Feels like it's shaped like me!
+> > > >**Onion:** * Feels like it smells like me!
+> > > >**Onion:** * Wait, what was the name?
+> > > >**Onion:** * U... Umyum? Yeah! It's perfect!
+> > > >**Onion:** * Umyum, that's my name.
+> > >
+> > > >**Beauty:**
+> > > >
+> > > >**Onion:** * Wow...
+> > > >**Onion:** * What a wonderful name!
+> > > >**Onion:** * Feels like my self-esteem's in full bloom!
+> > > >**Onion:** * Feels like my head's about to flower!
+> > > >**Onion:** * Wait, what was the name?
+> > > >**Onion:** * B... Bootis? Yeah! Perfect!
+> > > >**Onion:** * The taste, the smell, the...
+> > >
+> > > >**Asriel II:**
+> > > >
+> > > >**Onion:** * Asriel II... Mmm...
+> > > >**Onion:** * Sounds... familiar.
+> > > >**Onion:** * It feels like... a memory!
+> > > >**Onion:** * It feels like that good boy...
+> > > >**Onion:** * That threw those good corn flakes in the water for me.
+> > > >**Onion:** * Wait, what was the name?
+> > > >**Onion:** * C... Cereal? Yeah! I love Cereal! Bathe me in flakes!
+> > >
+> > > >**Disgusting:**
+> > > >
+> > > >*(Onion sinks silently back beneath the surface of the water without a word.)*
+> >
+> >*(If you didn't choose "Disgusting":)*
+> >**Onion:** * Thank you for giving me a name!
+> >**Onion:** * I'll cherish it, y'hear!?
+> >**Onion:** * ...
+> >**Onion:** * [If Kris:] K... Krismas? That's your name, right?
+> >**Onion:** * [If Hippopotamus:] Um, H... Hippa... um... Hyper Potato Mask.
+> >**Onion:** * That's your name, right?
+> >**Onion:** * I wanna tell you... something... tomorrow...
+> >**Onion:** * Somethin' I can only tell a friend...
+> >**Onion:** * Come back soon, y'hear...
+> >
+> >*(Onion sinks back down into the lake.)*
 >
 > >**No:**
 > >
-> >**Sans:** * ... hmm, well, that's disappointing. alright, alright, lemme sweeten the deal for ya. if you come over... i, will personally, not even be there. it'll just be you and my little brother. since he's new here, he needs friends. anyway, thanks for agreeing to hang out with him. see ya.
+> >*(Onion sinks silently back beneath the surface of the water without a word.)*
 
-###**obj_flowershop_event**
-
-*(Kris visits Asgore's flower shop.)*
-
-**Asgore:** * Howdy! How can I... ... Oh! Kris! ... Oh. I'm sorry. I forgot if you don't like hugs like that. Well now, make yourself at home, Kris. You can help yourself to anything you like. Oh, Kris. Before you go... Here. For your mother... Our secret.
-*(You got the Bouquet of Flowers.)*
-
-###**Home**
-
-**obj_town_event**
+###**room_torhouse & room_krisroom_repeat (Home & Ending)**
+*(obj_town_event, obj_readable_room1, obj_credits)*
 
 *(Kris arrives home.)*
-
-**Toriel:** * Welcome home, honey! Did you have fun with your friend today? By the way, I just finished baking a pie... If you go to bed, it will be cool when you wake. ... but do not eat it all this time, all right?
+**Toriel:** * Welcome home, honey! Did you have fun with your friend today?
+**Toriel:** * By the way, I just finished baking a pie...
+**Toriel:** * If you go to bed, it will be cool when you wake.
+**Toriel:** * ... but do not eat it all this time, all right?
 
 **Toriel:** * Kris? What is it, honey?
 >**(Choose an option)**
 >
 > >**Me:**
 > >
-> >**Toriel:** * Kris, honey, you have grown up so much... Someday soon you will be going off to university as well...
+> >**Toriel:** * Kris, honey, you have grown up so much...
+> >**Toriel:** * Someday soon you will be going off to university as well...
 >
 > >**Asriel:**
 > >
-> >**Toriel:** * Remember that video-game you and Asriel used to play? What was it called...? Super Smashing Fighters? When he was very little, he LOVED the green lizard from that. We even had a birthday party for him themed around it. Your father painted all these eggs with spots as decoration... Oh, your brother LOVED it...! Until the next day, your father cooked them all for breakfast. Your brother just kept crying... Ever since, he's hated that book about eating green eggs!
+> >**Toriel:** * Remember that video-game you and Asriel used to play?
+> >**Toriel:** * What was it called...?
+> >**Toriel:** * Super Smashing Fighters?
+> >**Toriel:** * When he was very little, he LOVED the green lizard from that.
+> >**Toriel:** * We even had a birthday party for him themed around it.
+> >**Toriel:** * Your father painted all these eggs with spots as decoration...
+> >**Toriel:** * Oh, your brother LOVED it...!
+> >**Toriel:** * Until the next day, your father cooked them all for breakfast.
+> >**Toriel:** * Your brother just kept crying...
+> >**Toriel:** * Ever since, he's hated that book about eating green eggs!
 >
 > >**Pie:**
 > >
-> >**Toriel:** * Kris, since only you and I are living here right now... It feels... just a bit lonely, does it not...? But, fortunately, sharing a warm, freshly-made pie, Is the perfect cure for such a condition. ... as long as I get to eat some, of course.
+> >**Toriel:** * Kris, since only you and I are living here right now...
+> >**Toriel:** * It feels... just a bit lonely, does it not...?
+> >**Toriel:** * But, fortunately, sharing a warm, freshly-made pie, Is the perfect cure for such a condition.
+> >**Toriel:** * ... as long as I get to eat some, of course.
 >
 > >**Flowers:**
 > >
-> >**Toriel:** * Oh, Kris...? Flowers? For your mother...? How sweet... ... These are from HIM, are they not. ... Err, well, worry not, Kris, I will... ... find some place for them.
+> >**Toriel:** * Oh, Kris...? Flowers? For your mother...? How sweet...
+> >**Toriel:** * ... These are from HIM, are they not.
+> >**Toriel:** * ...
+> >**Toriel:** * Err, well, worry not, Kris, I will... ... find some place for them.
 >
 > >**Nevermind:**
 > >
-> >**Toriel:** * Kris, perhaps you should go to bed early tonight... You do not look quite yourself.
+> >**Toriel:** * Kris, perhaps you should go to bed early tonight...
+> >**Toriel:** * You do not look quite yourself.
 
 <----->
 
-###**scr_text**
+*(Inspecting objects in `room_torhouse` in the evening:)*
+*(Stove:)*
+    *(It's a butterscotch-cinnamon pie.)*
+*(It's still cooling.)*
+*(Trash can — if flowers were given to Toriel:)*
+    *(It's a trashcan.)*
+*(Somehow, its floral scent has increased.)*
 
-*(Kris goes to their room.)*
+<----->
+
+*(Kris goes to `room_krisroom` and inspects their bed.)*
 
 **(It's your bed.)**
 **(If you go to bed, this chapter of your adventures will end.)**
@@ -1883,6 +2907,7 @@ OR
 <----->
 
 *(In the middle of the night, Kris's body moves on its own. It lurches out of bed, stumbles to the center of the room, and with a violent, wrenching motion, plunges a hand into its own chest. It rips out the red, glowing SOUL and throws it into a rusty birdcage in the corner. Free from its control, Kris turns. A knife flashes in their hand. Their eye glows a brilliant, terrifying red as a wide, malicious smile spreads across their face.)*
+
 <----->
 
 **[obj_credits]**
