@@ -3196,10 +3196,13 @@ Don't Use Chapter 3 FILE
 
 **Susie:** * Guess if it's raining, we could wait out in here...
 **Susie:** * ... until your mom finishes choir practice?
-**Susie:** * Y'know. Long as us being there doesn't ruin anything.
+**Susie:** * Y' know. Long as us being there doesn't ruin anything.
+
+*(Susie walks up to the church doors, then pauses and turns back to Kris.)*
+
 **Susie:** * You'll, uh, get her, right...?
 
-*(Kris and Susie try to open the church door. The interior is dark and distorted.)*
+*(Dark smoke begins billowing out from beneath the church doors as the surrounding light dims. Susie startles (`!`) and pushes the heavy doors open, revealing pitch-black darkness churning inside.)*
 
 **Susie:** * Kris... hey, Kris.
 **Susie:** * I don't think they're having choir practice.
@@ -3212,87 +3215,128 @@ Don't Use Chapter 3 FILE
 **Susie:** * If we just wait here...
 **Susie:** * ... we'd be able to catch them leaving, right?
 
-> ♥ But we aren't logical
-> But Mom could be in there
+> But we aren't logical
+> ♥ But Mom could be in there
 
 **Susie:** * ... damn it, you're right.
 **Susie:** * If we spend all day waiting around...
 **Susie:** * We have no idea what they might do to her...
 **Susie:** * Alright! Kris, let's go!
 **Susie:** * The details... we'll figure 'em out later!
+**Susie:** * C' mon!
 
-*(Kris and Susie plunge into the darkness within the church.)*
+*(Susie steps into the pitch-black doorway, followed by Kris. The church doors slam shut behind them. As they plunge into the abyss, the white concentric squares of the Dark World transition envelop them; their outfits transform into their Dark World gear before they spin into orbs of pink and cyan light and vanish into the dark.)*
 
 --- ARC: 1st Dark Sanctuary (Knight's Fountain) ---
 
 ###**obj_dark_sanctuary_atrium**
 
+*(Kris and Susie land on a stone platform covered by a deep purple carpet marked with an eye emblem on its frayed hem. Two tall blue stained-glass windows cast diagonal beams of light across the floor.)*
+
 **Susie:** * ... What's with this place?
 **Susie:** * ... kinda gives me the creeps.
 **Susie:** * ... Let's go.
 
+*(Kris approaches the glowing save star beside the carpet.)*
 *(The scent of glass and incense.)*
 *(A certain power steels within you.)*
 
 **[Save Menu]**
+* XSL LV 4 12:17:44
 * Dark Sanctuary - Atrium
 * File Saved
 
+*(Menu Check — D$ 11432 | KRIS HP 200/200, Saber10, BlueRibbon, Dealmaker | SUSIE HP 230/230, ToxicAxe, GlowWrist, GingerGuard; LV4 Dark Hero "Carries out fate with the blade"; Spells: Rude Buster [50% TP], OKHeal [85% TP] | KEY: Cell Phone, ShadowCrystal.)*
+
 *(You tried to call on the Cell Phone.)*
+*(Eerie, garbled static echoes from the receiver.)*
 *(It's nothing but garbage noise.)*
 
-*(Kris plays a melody on a glass piano.)*
+###**obj_dark_sanctuary_piano_hall**
 
+*(Walking east, Kris and Susie carry small circular pools of light through darkened stone arches lit by blue hanging lanterns. They come upon an upright stone piano beside a tall barred gate shaped like a treble clef.)*
+
+*(Kris plays a few notes on the piano (`[Z]: Play` / `Hold [X]: Exit`), but the gate remains shut. Walking south down a narrow bridge onto a darkened lower walkway, Kris steps on two glowing blue floor tiles at opposite ends, illuminating carved musical arrow prompts on the stone wall:)*
+* Left prompt: `[Treble Clef] ⬅ ⬇ ⬅`
+* Right prompt: `⬇ ⬅ ➡ [Staff]`
+
+*(Returning to the piano, Kris plays the full melody (`⬅, ⬇, ⬅, ⬇, ⬅, ➡`). Golden sparkles chime as the treble-clef gate slides open.)*
+
+*(Past the gate, Kris inspects a textured vertical wall beside a raised square platform.)*
 *(It looks like you'd be able to climb this if you had the right tools.)*
 
-**Susie:** * Kris... Kris, hey, wait!! Look!
-**Susie:** * The fountain's just up there!!
-**Susie:** * Well, that was easy.
-**Susie:** * Heh, too bad, was looking forward to another adventure..
-**Susie:** * But, guess we gotta do what we g--
+###**obj_dark_sanctuary_knight_ambush**
 
-*(Suddenly, a massive black blade crashes down between them.)*
+*(Kris and Susie enter a vast chamber with a grand staircase leading up toward a towering Dark Fountain.)*
+
+**Susie:** * Kris... Kris, hey, wait!! Look!!
+**Susie:** * The fountain's just up there!!
+
+*(They hurry halfway up the stairs and stop.)*
+
+**Susie:** * Well, that was easy.
+**Susie:** * Heh, too bad, was looking forward to another adventure...
+**Susie:** * But, guess we gotta do what we gotta...
+
+*(As they step upward to seal it, the Dark Fountain violently flares bright magenta-red with a roaring wind, then shifts to deep purple.)*
 
 **Susie:** * What the...
+
+*(The camera pans up the long purple aisle, revealing the Roaring Knight hovering directly before the Fountain, black blade drawn and pulsing with jagged static afterimages. The view pans back to the stairs as Susie points upward.)*
+
 **Susie:** * Y... You!
 
-*(The Roaring Knight appears in a blur of static. Susie is struck and knocked back.)*
+*(A colossal black sword plummets from above, smashing through the stone steps beneath Susie and blasting her flat onto the floor.)*
 
 **Susie:** * D... dammit...
 **Susie:** * Kris! Don't waste any time on me! I'll heal myself!
-**Susie:** * This is... our chance!
+**Susie:** * This is... our chance to get them...! Go!
 
-*(Kris chases the Knight through a corridor of shifting glass.)*
+*(Kris charges up the crimson-flashing aisle toward the Knight while tracking black blades rain from above, taking heavy hits (`51` DMG). At the top, Kris stands face-to-face with the Knight.)*
 
 **Susie:** * KRIS!!! N... NOW'S YOUR CHANCE!!!
+**Susie:** * ATTACK THEM!!!
 **Susie:** * ... KRIS...!!!
 
-*(The Knight unleashes a flurry of tracking swords. Kris is struck multiple times.)*
+*(Kris freezes, refusing to strike. The Knight raises a solid horizontal wall of blades spanning the entire corridor and sweeps it downward, engulfing Kris.)*
+
+*(In a swirling blood-red void, Kris curls up injured as a faint dotted ring briefly spins above their head before snapping away. Then Kris and Susie both plummet together past towering stained-glass windows—straight toward a floating glass prophecy panel reading `THE LEGEND OF THIS WORLD. <DELTARUNE.>`. They crash directly through it, shattering the glass into shards as they fall into pitch darkness.)*
+
+###**obj_dark_sanctuary_glass_ledge**
+
+*(Kris and Susie lie face-down on an elevated blue stone ledge scattered with broken shards of glass. Both slowly pick themselves up.)*
 
 **Susie:** * Damnit... what is it doing here...?
 **Susie:** * I guess it made the fountain, and now...
 **Susie:** * ... it's looking for someone else to...
 **Susie:** * ... let's go.
 
-**Susie:** * K... Kris!?
+*(As Kris takes a step toward the left, Kris suddenly drops to their knees, clutching themself in pain.)*
+
+**Susie:** * K... Kris??
 **Susie:** * Kris, you... the glass, I didn't notice... it...
 **Susie:** * You're bleeding...
 **Susie:** * Umm, I'll... Here, let me heal it!
 
-*(Susie uses UltimateHeal. A small green spark appears.)*
+*(Susie tries to cast OKHeal. Only a tiny puff of green sparks sputters out.)*
 
 **Susie:** * Th... that wasn't enough, huh...
-**Susie:** * ... where... is it.
 
-**Susie:** * Hey, Ralsei! Ra--
+*(Susie freezes with a `?` bubble, glancing around in growing panic.)*
+
+**Susie:** * ... where... is it...
+**Susie:** * Hey, Ralsei! Ralsei!
+
 **Ralsei:** * ... S-Susie!?
+
+*(Ralsei rushes onto the ledge from the right.)*
+
 **Susie:** * Hey, Ralsei, Kris is...
 **Ralsei:** * Kris...!?
-
 **Susie:** * Could you tell me how to...
 **Ralsei:** * Susie, could you move out of the way?
 
-*(Ralsei casts Heal Prayer. Kris is fully restored.)*
+*(Ralsei casts Heal Prayer. Green light envelops Kris, restoring HP to `MAX`.)*
 
 **Ralsei:** * Kris... Kris, are you okay?
 **Susie:** * Umm, I tried to uh, heal, but...
@@ -3300,66 +3344,130 @@ Don't Use Chapter 3 FILE
 **Ralsei:** * If someone's really hurt, don't... try to fix it alone, okay?
 **Susie:** * ... uh, yeah. Okay. Got it.
 
-**Susie:** * So, hey, uh, Gang's back together, huh?
-**Susie:** * We gonna, uh, pose now?
-**Ralsei:** * Right! Um, sorry!
+*(Menu note: Susie's spell now reads `??% Heal`. Ralsei joins with HP 180/180, Ragger2, GingerGuard, Jevilstail; LV4 Dark Hero "Records and faces the fate"; Spells: Pacify [16% TP], Heal Prayer [32% TP].)*
 
-*(The party strikes their signature poses.)*
+*(The party steps right onto the purple carpet.)*
+
+**Susie:** * So, hey, uh, Gang's together!
+**Susie:** * We gonna, uh, pose now?
+**Ralsei:** * Right! Um, sure!
+
+*(Kris, Susie, and Ralsei strike their signature poses.)*
 
 **Ralsei:** * Anyway, let's go...
+
+*(Ralsei walks ahead to the right. Susie turns to stare back at the scattered shards behind them.)*
+
 **Susie:** * ...
+
+*(Kris inspects the shattered shards on the stone floor.)*
 *(The glass is broken.)*
 
 ###**obj_dark_sanctuary_mural**
 
-* THE PROPHECY, WHICH WHISPERS AMONG THE SHADOWS.* 
-* THE LEGEND OF THIS WORLD. <DELTARUNE.>* 
+*(The party ascends the dark blue stairs, passing illuminated stained-glass prophecy panels embedded in the stone.)*
+
+*THE PROPHECY, WHICH WHISPERS AMONG THE SHADOWS.*
+*THE LEGEND OF THIS WORLD. <DELTARUNE.>*
+
+*(On the upper landing stands a Save Point beneath a floating, rotating glass emblem of the Delta Rune.)*
 
 *(A glass tapestry rings above you. Strangely, no matter how you turn to look...)*
 *(... its perspective never changes.)*
 
 **[Save Menu]**
+* XSL LV 4 12:23:22
 * Dark Sanctuary - Lower Left
 * File Saved
 
-* A WORLD BASKED IN PUREST LIGHT. BENEATH IT, GREW ETERNAL NIGHT.* 
+*(Continuing further up, they stop before a third prophecy panel showing a blazing sun over dark jagged waves.)*
+
+*A WORLD BASKED IN PUREST LIGHT. BENEATH IT, GREW ETERNAL NIGHT.*
 
 **Susie:** * Hey, what're these... word things we keep seeing?
 **Ralsei:** * That's...
 **Ralsei:** * ... the prophecy, Susie.
 
+*(Climbing a long staircase, floating blue flame wisps drift downward. Touching one initiates battle.)*
+
 ###**obj_dark_sanctuary_battle**
 
-*Guei wisps in your way!*
-**Guei:** * ...
-**Guei:** * GUEI - A strange spirit said to appear when the moon waxes.
-**Susie:** * Everyone encouraged Guei to exercise!
-**Ralsei:** * Guei looks TIRED. Perhaps Ralsei's MAGIC, PACIFY would be effective...
+* Guei wisps in your way!
+*(Two Guei appear.)*
+
+*(Kris / Ralsei Check via Useless analysis:)*
+* GUEI - A strange spirit said to appear when the moon waxes.
+
+**Guei:** * 鬼 *(Kanji speech bubble)*
+
+*(Kris chooses `Xercism` — Kris, Susie, and Ralsei do synchronized exercises together!)*
+* You started the exorcism!
+* You encouraged Guei to exercise!
+*(+60% Mercy; Guei becomes TIRED.)*
+
+* Guei turns its head like a bird.
+**Guei:** * 哦 哦 哦! 我鬼
+
+* Guei looks TIRED. Perhaps Ralsei's MAGIC, PACIFY would be effective...
+
+* Ralsei cast PACIFY!
+*(Recruit 1/3)*
 *(Recruit 2/3)*
+
+* You won! Got 0 EXP and 400 D$.
+
+*(Returning to the top of the stairs after the battle, Ralsei turns to Kris.)*
+
+**Ralsei:** * (By the way Kris, a reminder that we can ACT independently too!)
+**Ralsei:** * (Just choose S-Action or R-Action from our MAGIC Menu in battle!)
 
 ###**obj_dark_sanctuary_mural_2**
 
-* IF FOUNTAINS FREED, THE ROARING CRIES. AND TITANS SHAPE FROM DARKENED EYES.* 
+*(At the top of the next staircase stands a prophecy panel depicting a great winged Titan silhouette.)*
+
+*IF FOUNTAINS FREED, THE ROARING CRIES. AND TITANS SHAPE FROM DARKENED EYES.*
 
 **Susie:** * Isn't this... kinda different from the prophecy you told us?
 **Ralsei:** * ... Yes, I...
 **Ralsei:** * My version was... more of... a summary.
 
-**NPC:** * The others here believe you will bring trouble to this place.
-**NPC:** * They say, "the knight with the blade casts a great shadow on the land..."
-**NPC:** * I have no proof that's you. But don't be harsh to those that fight you.
+*(The party enters a pitch-black labyrinth filled with glowing blue floor switches and drifting black spiky orbs. Stepping on blue tiles illuminates nearby rooms; whenever Kris approaches dark shadow hazards or spiky orbs, Kris's red SOUL shines brightly from their chest, outlining the stone ledges in glowing magenta lines. Touching the spiky orbs deals `25` damage to the whole party.)*
 
-* JOCKINGTON GROWS THE BEARD.* 
-* Come five o'clock, the shadow will grow.* 
-* ... So sayeth our ancestors.* 
-* The truth is written in glass.* 
+*(Exploring the upper-left dead end, Kris finds another climbable stone wall.)*
+*(It looks like you'd be able to climb this if you had the right tools.)*
+
+*(Slipping into a hidden black alcove to the right of the climbable wall, Kris discovers a secret chest.)*
+*(Huh...!? There's a hidden treasure chest here!)*
+*(It contains... some kind of strangely slippery gloves!)*
+*(They're labeled, "gloves that make you worse at climbing.")*
+*(...)*
+*(You didn't take these.)*
+
+*(Along the lower-right path, a robed green-and-tan disc-headed Wafer watches them cautiously.)*
+
+**Wafer:** * The others here believe you will bring trouble to this place.
+**Wafer:** * They say, "the knight with the blade casts a great shadow on the land..."
+**Wafer:** * I have no proof that's you. But don't be harsh to those that fight you.
+
+*(Through the arched doorway nearby lies a side chamber containing another Wafer, a red treasure chest, and a prophecy panel depicting Jockington.)*
+
+*JOCKINGTON GROWS THE BEARD.*
+
+**Wafer:** * Come five o'clock, the shadow will grow.
+**Wafer:** * ... So sayeth our ancestors.
+**Wafer:** * The truth is written in glass.
 
 *(You opened the treasure chest.)*
 *(Inside was Rhapsotea.)*
+*(Rhapsotea was added to your ITEMS.)*
 
-* THE LIGHT AND DARK, BOTH BURNING DIRE. A COUNTDOWN TO THE EARTH'S EXPIRE.* 
+*(Leaving the dark maze and climbing upward, they pass another prophecy panel showing two hands with light and dark flames.)*
 
-* THE POINTY-HEADED WILL SAY "TOOTHPASTE," AND THEN "BOY."* 
+*THE LIGHT AND DARK, BOTH BURNING DIRE. A COUNTDOWN TO THE EARTH'S EXPIRE.*
+
+*(Just ahead stands a prophecy panel depicting Lancer's head.)*
+
+*THE POINTY-HEADED WILL SAY "TOOTHPASTE," AND THEN "BOY."*
 
 **Susie:** * Hahaha! Dude, that totally happened!
 **Susie:** * Didn't know the prophecy was supposed to be this accurate.
@@ -3367,47 +3475,181 @@ Don't Use Chapter 3 FILE
 **Ralsei:** * Everything it says... will come to pass.
 **Susie:** * Damn... So it like, actually predicts the future?
 **Susie:** * Dude, that's actually like a big deal.
-**Ralsei:** * Yes... it is, a big deal, Susie.
+**Ralsei:** * Yes... it is, a big deal, Susie!
 **Susie:** * ... there, uh, aren't any where I do anything cool, right?
 **Ralsei:** * Umm...
 
-*(Dark Silhouette following you.)*
+*(As Ralsei hesitates, a dark silhouette peeks out from behind the blue pillar to the right and darts away just as Susie spins around.)*
 
 **Susie:** * H-hey!
 **Susie:** * Dude, did you see that? Someone's sneaking around...
-**Susie:** * Kris, keep your guard up.
+**Susie:** * Kris, keep your guard up...
+
+###**obj_dark_sanctuary_locked_book_hall**
+
+*(The party enters a hall lined with tall bookshelves. In the center sits a locked stone door beside a wooden stool, while a glowing green book rests high up on the right bookshelf.)*
+
+*(Kris inspects and pushes the wooden stool around the floor.)*
+*(It's an actual stool.)*
+
+*(Kris inspects the glowing green book high on the right bookcase.)*
+*(There's a suspicious book here, but it's a bit too high to reach.)*
+
+*(Kris inspects the arched door.)*
+*(The door is locked with some mechanism.)*
+
+*(Unable to unlock it yet, the party continues east.)*
+
+###**obj_dark_sanctuary_balthizard_corridor**
+
+*(Walking past tall blue stained-glass windows, a heavy round censer-like shadow hangs from a thread above and drops straight onto them—ambushing the party with two Balthizards.)*
+
+* Balthizard swings in!
+
+*(Kris / Ralsei Check via Useless analysis:)*
+* BALTHIZARD - An ancient aromancer. Punishes intruders with beautiful scent.
+
+**Balthizard:** * Slow down. / Take it easy.
+
+*(Attack: A Balthizard swings from a ceiling thread above the battle box, puffing wide clouds of white scent.)*
+
+* Balthizard coughs plumes like old pillows on golden hair.
+
+*(Kris chooses `Shake` / `R-Action: Shake` — `Press Left and Right rapidly to shake!`)*
+* Ralsei shakes Balthizard!
+*(Mercy increases greatly.)*
+
+**Balthizard:** * A nice massage. / Sit back, relax.
+
+* Balthizard laughs plumes of heart-shaped gas.
+*(Ralsei spares one Balthizard.)*
+* Ralsei spared Balthizard!
+*(Recruit 1/5)*
+
+* Balthizard clambers slowly.
+*(Susie shakes and Ralsei spares the second Balthizard.)*
+* Susie shakes Balthizard!
+* Ralsei spared Balthizard!
+*(Recruit 2/5)*
+
+* You won! Got 0 EXP and 421 D$.
+
+*(Continuing east through the stained-glass corridor, another Balthizard drops down behind them as they rush past toward the next chamber.)*
+
+###**obj_dark_sanctuary_smashed_prophecy**
+
+*(They reach a wide landing illuminated by a large glass prophecy panel depicting the three heroes.)*
+
+*BUT LO, ON HOPES AND DREAMS THEY SEND. THREE HEROES AT THE WORLD'S END.*
+
+**Susie:** * Hey!
+**Susie:** * Hey, that's us, right?
+**Ralsei:** * Yes, Susie! We are the Heroes of the Prophecy...
+**Susie:** * Yeah, guess you said something like that, huh.
+**Susie:** * Still... kinda... cool to see us up there, y'know?
+**Susie:** * ...
+**Susie:** * ... Kinda makes me feel like...
+
+*(Suddenly, a hammer hurtles in from the right and smashes directly into the mural! The glass panel shatters completely, plunging the entire screen into pitch darkness.)*
+
+**Susie:** * H-huh??
+**Susie:** * Hey, who the hell's messing with us??
+**Susie:** * ...
+**Susie:** * (No answer...)
+**Susie:** * ... Let's be careful.
+
+###**obj_dark_sanctuary_sonar_maze**
+
+*(The party enters an unlit labyrinth in absolute blackness. Every footstep emits faint blue soundwave ripples revealing brief slivers of the stone floor. Stepping on glowing yellow square chime tiles sends out wide golden acoustic waves that illuminate intersections and corners.)*
+
+**Ralsei:** * It's... awfully dark in here, isn't it...?
+**Susie:** * Yeah, it's the Dark World.
+**Ralsei:** * Right... but I mean...
+
+*(Suddenly, a deep red soundwave ring pulses from the darkness to the right.)*
+
+**Susie:** * ?
+**Susie:** * Hey, did you just... hear something?
+
+*(A second red pulse rings out closer.)*
+
+**Ralsei:** * KRIS!!! RUN LEFT, NOW!!!
+
+*(Kris sprints through the dark maze, striking yellow chime squares to see the shifting turns while the pulsing red waves pursue from behind, until breaking out toward a narrow shaft of light.)*
 
 ###**obj_dark_sanctuary_light**
 
+*(A single cone of spotlight shines onto a purple-and-blue platform.)*
+
 **Susie:** * Look! Light!
 **Susie:** * Alright you losers...
-**Susie:** * BRING IT ON
+**Susie:** * BRING IT ON!!!
+
+*(Susie leaps forward with her axe raised—and freezes as the entire room illuminates, revealing a hunched turtle-like Old Man leaning on a glowing green cane beneath a wall switch.)*
 
 **Old Man:** * Whatcha doin'?
-**Susie:** * Wh... who... huh... what the HELL are YOU doing here!?
+
+*(Susie jumps back in shock.)*
+
+**Susie:** * Wh... who... huh... what the HELL are YOU doing!?
 **Old Man:** * Lookin' for the light switch.
 **Old Man:** * But, hrm. Seems I got a little lost.
 **Old Man:** * You wouldn't mind walking me back to my study, wouldja?
 **Old Man:** * Got something I gotta finish writing, y'see...
 **Susie:** * Yeah, uh, no. We're kinda in a hurry here.
 **Susie:** * We can't just babysit every random Darkner we meet.
-**Old Man:** * Ah, I see, I see. Good enough reason, that.
+**Old Man:** * Ah, I see, I see. Good enough reason, that one.
+
+*(The Old Man turns and casually shuffles right past Susie.)*
+
 **Susie:** * So anyway, we'll be...
 **Old Man:** * What's a Darkner, anyhoo?
 **Susie:** * You mean you don't...
 **Susie:** * (Kris, if this guy's not a Darkner, then...)
 **Susie:** * (Ugh, things'll get messy if he gets hurt!)
 **Susie:** * Fine! You can go with us. Just don't slow us down.
-**Old Man:** * Hmm, alright, alright. You got it, little missy.
+**Old Man:** * Hmm, alright, alright. You got it, little missy!
 
+*(Talking to the Old Man:)*
 **Old Man:** * Don't let me slow ya down!
 
+*(Kris steps left to the Save Point.)*
 *(The old man's existence made you imagine Ralsei with a beard.)*
 *(You are filled with the power of conceptual bearded Ralsei.)*
 
 **[Save Menu]**
+* XSL LV 4 12:34:08
 * Dark Sanctuary - Lower Right
 * File Saved
+
+*(Moving right back onto the spotlight platform, Kris inspects the switch on the wall.)*
+*(It appears to be a light switch.)*
+*(... It won't budge!)*
+*(Seems it's actually a heavy switch.)*
+
+*(The party heads back left toward the climbable wall, while the Old Man trails far behind at a snail's pace.)*
+
+**Susie:** * Hey, if we're gonna have to watch you...
+**Susie:** * ... Can you walk ANY FASTER??
+**Old Man:** * Of course, miss!
+
+*(He speeds up slightly—still creeping at a glacial crawl. Kris pauses to inspect the climbable wall on the left.)*
+*(It looks like you'd be able to climb this if you had the right tools.)*
+
+*(At the left edge, Susie finally snaps.)*
+
+**Susie:** * ... know what?
+**Susie:** * YOU GUYS handle the old man. I'm gone.
+
+*(Susie runs off to the left.)*
+
+**Ralsei:** * I, um... should go follow her...
+
+*(Ralsei hurries off after Susie, leaving Kris alone with the Old Man.)*
+
+**Old Man:** * ... Gee, guess I better catch up, too.
+
+*(The Old Man suddenly darts past Kris at full speed and vanishes to the left, leaving Kris to follow back toward the earlier halls.)*
 
 ###**obj_dark_sanctuary_battle_2**
 

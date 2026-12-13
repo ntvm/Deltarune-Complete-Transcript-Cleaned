@@ -2256,9 +2256,10 @@
 {"context": "Scene: Obj Townhall Exterior", "speaker": "Narrator", "text": "The door is locked... no one is inside."}
 {"context": "Scene: Obj Church Exterior Evening", "speaker": "Susie", "text": "Guess if it's raining, we could wait out in here..."}
 {"context": "Scene: Obj Church Exterior Evening", "speaker": "Susie", "text": "... until your mom finishes choir practice?"}
-{"context": "Scene: Obj Church Exterior Evening", "speaker": "Susie", "text": "Y'know. Long as us being there doesn't ruin anything."}
+{"context": "Scene: Obj Church Exterior Evening", "speaker": "Susie", "text": "Y' know. Long as us being there doesn't ruin anything."}
+{"context": "Scene: Obj Church Exterior Evening", "speaker": "Narrator", "text": "Susie walks up to the church doors, then pauses and turns back to Kris."}
 {"context": "Scene: Obj Church Exterior Evening", "speaker": "Susie", "text": "You'll, uh, get her, right...?"}
-{"context": "Scene: Obj Church Exterior Evening", "speaker": "Narrator", "text": "Kris and Susie try to open the church door. The interior is dark and distorted."}
+{"context": "Scene: Obj Church Exterior Evening", "speaker": "Narrator", "text": "Dark smoke begins billowing out from beneath the church doors as the surrounding light dims. Susie startles (!) and pushes the heavy doors open, revealing pitch-black darkness churning inside."}
 {"context": "Scene: Obj Church Exterior Evening", "speaker": "Susie", "text": "Kris... hey, Kris."}
 {"context": "Scene: Obj Church Exterior Evening", "speaker": "Susie", "text": "I don't think they're having choir practice."}
 {"context": "Scene: Obj Church Exterior Evening", "speaker": "Susie", "text": "..."}
@@ -2269,104 +2270,161 @@
 {"context": "Scene: Obj Church Exterior Evening", "speaker": "Susie", "text": "... without us seeing them."}
 {"context": "Scene: Obj Church Exterior Evening", "speaker": "Susie", "text": "If we just wait here..."}
 {"context": "Scene: Obj Church Exterior Evening", "speaker": "Susie", "text": "... we'd be able to catch them leaving, right?"}
-{"context": "Scene: Obj Church Exterior Evening [L1]", "speaker": "Player", "text": "♥ But we aren't logical"}
-{"context": "Scene: Obj Church Exterior Evening [L1]", "speaker": "Player", "text": "But Mom could be in there"}
+{"context": "Scene: Obj Church Exterior Evening [L1]", "speaker": "Player", "text": "But we aren't logical"}
+{"context": "Scene: Obj Church Exterior Evening [L1]", "speaker": "Player", "text": "♥ But Mom could be in there"}
 {"context": "Scene: Obj Church Exterior Evening", "speaker": "Susie", "text": "... damn it, you're right."}
 {"context": "Scene: Obj Church Exterior Evening", "speaker": "Susie", "text": "If we spend all day waiting around..."}
 {"context": "Scene: Obj Church Exterior Evening", "speaker": "Susie", "text": "We have no idea what they might do to her..."}
 {"context": "Scene: Obj Church Exterior Evening", "speaker": "Susie", "text": "Alright! Kris, let's go!"}
 {"context": "Scene: Obj Church Exterior Evening", "speaker": "Susie", "text": "The details... we'll figure 'em out later!"}
-{"context": "Scene: Obj Church Exterior Evening", "speaker": "Narrator", "text": "Kris and Susie plunge into the darkness within the church."}
+{"context": "Scene: Obj Church Exterior Evening", "speaker": "Susie", "text": "C' mon!"}
+{"context": "Scene: Obj Church Exterior Evening", "speaker": "Narrator", "text": "Susie steps into the pitch-black doorway, followed by Kris. The church doors slam shut behind them. As they plunge into the abyss, the white concentric squares of the Dark World transition envelop them; their outfits transform into their Dark World gear before they spin into orbs of pink and cyan light and vanish into the dark."}
 {"context": "Scene: Obj Church Exterior Evening", "speaker": "--- ARC", "text": "1st Dark Sanctuary (Knight's Fountain) ---"}
+{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Narrator", "text": "Kris and Susie land on a stone platform covered by a deep purple carpet marked with an eye emblem on its frayed hem. Two tall blue stained-glass windows cast diagonal beams of light across the floor."}
 {"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Susie", "text": "... What's with this place?"}
 {"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Susie", "text": "... kinda gives me the creeps."}
 {"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Susie", "text": "... Let's go."}
+{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Narrator", "text": "Kris approaches the glowing save star beside the carpet."}
 {"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Narrator", "text": "The scent of glass and incense."}
 {"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Narrator", "text": "A certain power steels within you."}
 {"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Narrator", "text": "[Save Menu]"}
+{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "XSL LV 4 12", "text": "17:44"}
 {"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Narrator", "text": "Dark Sanctuary - Atrium"}
 {"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Narrator", "text": "File Saved"}
+{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Narrator", "text": "Menu Check — D$ 11432 | KRIS HP 200/200, Saber10, BlueRibbon, Dealmaker | SUSIE HP 230/230, ToxicAxe, GlowWrist, GingerGuard; LV4 Dark Hero \"Carries out fate with the blade\"; Spells: Rude Buster [50% TP], OKHeal [85% TP] | KEY: Cell Phone, ShadowCrystal."}
 {"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Narrator", "text": "You tried to call on the Cell Phone."}
+{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Narrator", "text": "Eerie, garbled static echoes from the receiver."}
 {"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Narrator", "text": "It's nothing but garbage noise."}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Narrator", "text": "Kris plays a melody on a glass piano."}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Narrator", "text": "It looks like you'd be able to climb this if you had the right tools."}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Susie", "text": "Kris... Kris, hey, wait!! Look!"}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Susie", "text": "The fountain's just up there!!"}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Susie", "text": "Well, that was easy."}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Susie", "text": "Heh, too bad, was looking forward to another adventure.."}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Susie", "text": "But, guess we gotta do what we g--"}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Narrator", "text": "Suddenly, a massive black blade crashes down between them."}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Susie", "text": "What the..."}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Susie", "text": "Y... You!"}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Narrator", "text": "The Roaring Knight appears in a blur of static. Susie is struck and knocked back."}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Susie", "text": "D... dammit..."}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Susie", "text": "Kris! Don't waste any time on me! I'll heal myself!"}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Susie", "text": "This is... our chance!"}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Narrator", "text": "Kris chases the Knight through a corridor of shifting glass."}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Susie", "text": "KRIS!!! N... NOW'S YOUR CHANCE!!!"}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Susie", "text": "... KRIS...!!!"}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Narrator", "text": "The Knight unleashes a flurry of tracking swords. Kris is struck multiple times."}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Susie", "text": "Damnit... what is it doing here...?"}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Susie", "text": "I guess it made the fountain, and now..."}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Susie", "text": "... it's looking for someone else to..."}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Susie", "text": "... let's go."}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Susie", "text": "K... Kris!?"}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Susie", "text": "Kris, you... the glass, I didn't notice... it..."}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Susie", "text": "You're bleeding..."}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Susie", "text": "Umm, I'll... Here, let me heal it!"}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Narrator", "text": "Susie uses UltimateHeal. A small green spark appears."}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Susie", "text": "Th... that wasn't enough, huh..."}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Susie", "text": "... where... is it."}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Susie", "text": "Hey, Ralsei! Ra--"}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Ralsei", "text": "... S-Susie!?"}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Susie", "text": "Hey, Ralsei, Kris is..."}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Ralsei", "text": "Kris...!?"}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Susie", "text": "Could you tell me how to..."}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Ralsei", "text": "Susie, could you move out of the way?"}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Narrator", "text": "Ralsei casts Heal Prayer. Kris is fully restored."}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Ralsei", "text": "Kris... Kris, are you okay?"}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Susie", "text": "Umm, I tried to uh, heal, but..."}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Ralsei", "text": "Susie, I know you were just trying to help, but..."}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Ralsei", "text": "If someone's really hurt, don't... try to fix it alone, okay?"}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Susie", "text": "... uh, yeah. Okay. Got it."}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Susie", "text": "So, hey, uh, Gang's back together, huh?"}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Susie", "text": "We gonna, uh, pose now?"}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Ralsei", "text": "Right! Um, sorry!"}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Narrator", "text": "The party strikes their signature poses."}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Ralsei", "text": "Anyway, let's go..."}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Susie", "text": "..."}
-{"context": "Scene: Obj Dark Sanctuary Atrium", "speaker": "Narrator", "text": "The glass is broken."}
+{"context": "Scene: Obj Dark Sanctuary Piano Hall", "speaker": "Narrator", "text": "Walking east, Kris and Susie carry small circular pools of light through darkened stone arches lit by blue hanging lanterns. They come upon an upright stone piano beside a tall barred gate shaped like a treble clef."}
+{"context": "Scene: Obj Dark Sanctuary Piano Hall", "speaker": "Narrator", "text": "Kris plays a few notes on the piano ([Z]: Play / Hold [X]: Exit), but the gate remains shut. Walking south down a narrow bridge onto a darkened lower walkway, Kris steps on two glowing blue floor tiles at opposite ends, illuminating carved musical arrow prompts on the stone wall:"}
+{"context": "Scene: Obj Dark Sanctuary Piano Hall", "speaker": "Left prompt", "text": "[Treble Clef] ⬅ ⬇ ⬅"}
+{"context": "Scene: Obj Dark Sanctuary Piano Hall", "speaker": "Right prompt", "text": "⬇ ⬅ ➡ [Staff]"}
+{"context": "Scene: Obj Dark Sanctuary Piano Hall", "speaker": "Narrator", "text": "Returning to the piano, Kris plays the full melody (⬅, ⬇, ⬅, ⬇, ⬅, ➡). Golden sparkles chime as the treble-clef gate slides open."}
+{"context": "Scene: Obj Dark Sanctuary Piano Hall", "speaker": "Narrator", "text": "Past the gate, Kris inspects a textured vertical wall beside a raised square platform."}
+{"context": "Scene: Obj Dark Sanctuary Piano Hall", "speaker": "Narrator", "text": "It looks like you'd be able to climb this if you had the right tools."}
+{"context": "Scene: Obj Dark Sanctuary Knight Ambush", "speaker": "Narrator", "text": "Kris and Susie enter a vast chamber with a grand staircase leading up toward a towering Dark Fountain."}
+{"context": "Scene: Obj Dark Sanctuary Knight Ambush", "speaker": "Susie", "text": "Kris... Kris, hey, wait!! Look!!"}
+{"context": "Scene: Obj Dark Sanctuary Knight Ambush", "speaker": "Susie", "text": "The fountain's just up there!!"}
+{"context": "Scene: Obj Dark Sanctuary Knight Ambush", "speaker": "Narrator", "text": "They hurry halfway up the stairs and stop."}
+{"context": "Scene: Obj Dark Sanctuary Knight Ambush", "speaker": "Susie", "text": "Well, that was easy."}
+{"context": "Scene: Obj Dark Sanctuary Knight Ambush", "speaker": "Susie", "text": "Heh, too bad, was looking forward to another adventure..."}
+{"context": "Scene: Obj Dark Sanctuary Knight Ambush", "speaker": "Susie", "text": "But, guess we gotta do what we gotta..."}
+{"context": "Scene: Obj Dark Sanctuary Knight Ambush", "speaker": "Narrator", "text": "As they step upward to seal it, the Dark Fountain violently flares bright magenta-red with a roaring wind, then shifts to deep purple."}
+{"context": "Scene: Obj Dark Sanctuary Knight Ambush", "speaker": "Susie", "text": "What the..."}
+{"context": "Scene: Obj Dark Sanctuary Knight Ambush", "speaker": "Narrator", "text": "The camera pans up the long purple aisle, revealing the Roaring Knight hovering directly before the Fountain, black blade drawn and pulsing with jagged static afterimages. The view pans back to the stairs as Susie points upward."}
+{"context": "Scene: Obj Dark Sanctuary Knight Ambush", "speaker": "Susie", "text": "Y... You!"}
+{"context": "Scene: Obj Dark Sanctuary Knight Ambush", "speaker": "Narrator", "text": "A colossal black sword plummets from above, smashing through the stone steps beneath Susie and blasting her flat onto the floor."}
+{"context": "Scene: Obj Dark Sanctuary Knight Ambush", "speaker": "Susie", "text": "D... dammit..."}
+{"context": "Scene: Obj Dark Sanctuary Knight Ambush", "speaker": "Susie", "text": "Kris! Don't waste any time on me! I'll heal myself!"}
+{"context": "Scene: Obj Dark Sanctuary Knight Ambush", "speaker": "Susie", "text": "This is... our chance to get them...! Go!"}
+{"context": "Scene: Obj Dark Sanctuary Knight Ambush", "speaker": "Narrator", "text": "Kris charges up the crimson-flashing aisle toward the Knight while tracking black blades rain from above, taking heavy hits (51 DMG). At the top, Kris stands face-to-face with the Knight."}
+{"context": "Scene: Obj Dark Sanctuary Knight Ambush", "speaker": "Susie", "text": "KRIS!!! N... NOW'S YOUR CHANCE!!!"}
+{"context": "Scene: Obj Dark Sanctuary Knight Ambush", "speaker": "Susie", "text": "ATTACK THEM!!!"}
+{"context": "Scene: Obj Dark Sanctuary Knight Ambush", "speaker": "Susie", "text": "... KRIS...!!!"}
+{"context": "Scene: Obj Dark Sanctuary Knight Ambush", "speaker": "Narrator", "text": "Kris freezes, refusing to strike. The Knight raises a solid horizontal wall of blades spanning the entire corridor and sweeps it downward, engulfing Kris."}
+{"context": "Scene: Obj Dark Sanctuary Knight Ambush", "speaker": "Narrator", "text": "In a swirling blood-red void, Kris curls up injured as a faint dotted ring briefly spins above their head before snapping away. Then Kris and Susie both plummet together past towering stained-glass windows—straight toward a floating glass prophecy panel reading THE LEGEND OF THIS WORLD. <DELTARUNE.>. They crash directly through it, shattering the glass into shards as they fall into pitch darkness."}
+{"context": "Scene: Obj Dark Sanctuary Glass Ledge", "speaker": "Narrator", "text": "Kris and Susie lie face-down on an elevated blue stone ledge scattered with broken shards of glass. Both slowly pick themselves up."}
+{"context": "Scene: Obj Dark Sanctuary Glass Ledge", "speaker": "Susie", "text": "Damnit... what is it doing here...?"}
+{"context": "Scene: Obj Dark Sanctuary Glass Ledge", "speaker": "Susie", "text": "I guess it made the fountain, and now..."}
+{"context": "Scene: Obj Dark Sanctuary Glass Ledge", "speaker": "Susie", "text": "... it's looking for someone else to..."}
+{"context": "Scene: Obj Dark Sanctuary Glass Ledge", "speaker": "Susie", "text": "... let's go."}
+{"context": "Scene: Obj Dark Sanctuary Glass Ledge", "speaker": "Narrator", "text": "As Kris takes a step toward the left, Kris suddenly drops to their knees, clutching themself in pain."}
+{"context": "Scene: Obj Dark Sanctuary Glass Ledge", "speaker": "Susie", "text": "K... Kris??"}
+{"context": "Scene: Obj Dark Sanctuary Glass Ledge", "speaker": "Susie", "text": "Kris, you... the glass, I didn't notice... it..."}
+{"context": "Scene: Obj Dark Sanctuary Glass Ledge", "speaker": "Susie", "text": "You're bleeding..."}
+{"context": "Scene: Obj Dark Sanctuary Glass Ledge", "speaker": "Susie", "text": "Umm, I'll... Here, let me heal it!"}
+{"context": "Scene: Obj Dark Sanctuary Glass Ledge", "speaker": "Narrator", "text": "Susie tries to cast OKHeal. Only a tiny puff of green sparks sputters out."}
+{"context": "Scene: Obj Dark Sanctuary Glass Ledge", "speaker": "Susie", "text": "Th... that wasn't enough, huh..."}
+{"context": "Scene: Obj Dark Sanctuary Glass Ledge", "speaker": "Narrator", "text": "Susie freezes with a ? bubble, glancing around in growing panic."}
+{"context": "Scene: Obj Dark Sanctuary Glass Ledge", "speaker": "Susie", "text": "... where... is it..."}
+{"context": "Scene: Obj Dark Sanctuary Glass Ledge", "speaker": "Susie", "text": "Hey, Ralsei! Ralsei!"}
+{"context": "Scene: Obj Dark Sanctuary Glass Ledge", "speaker": "Ralsei", "text": "... S-Susie!?"}
+{"context": "Scene: Obj Dark Sanctuary Glass Ledge", "speaker": "Narrator", "text": "Ralsei rushes onto the ledge from the right."}
+{"context": "Scene: Obj Dark Sanctuary Glass Ledge", "speaker": "Susie", "text": "Hey, Ralsei, Kris is..."}
+{"context": "Scene: Obj Dark Sanctuary Glass Ledge", "speaker": "Ralsei", "text": "Kris...!?"}
+{"context": "Scene: Obj Dark Sanctuary Glass Ledge", "speaker": "Susie", "text": "Could you tell me how to..."}
+{"context": "Scene: Obj Dark Sanctuary Glass Ledge", "speaker": "Ralsei", "text": "Susie, could you move out of the way?"}
+{"context": "Scene: Obj Dark Sanctuary Glass Ledge", "speaker": "Narrator", "text": "Ralsei casts Heal Prayer. Green light envelops Kris, restoring HP to MAX."}
+{"context": "Scene: Obj Dark Sanctuary Glass Ledge", "speaker": "Ralsei", "text": "Kris... Kris, are you okay?"}
+{"context": "Scene: Obj Dark Sanctuary Glass Ledge", "speaker": "Susie", "text": "Umm, I tried to uh, heal, but..."}
+{"context": "Scene: Obj Dark Sanctuary Glass Ledge", "speaker": "Ralsei", "text": "Susie, I know you were just trying to help, but..."}
+{"context": "Scene: Obj Dark Sanctuary Glass Ledge", "speaker": "Ralsei", "text": "If someone's really hurt, don't... try to fix it alone, okay?"}
+{"context": "Scene: Obj Dark Sanctuary Glass Ledge", "speaker": "Susie", "text": "... uh, yeah. Okay. Got it."}
+{"context": "Scene: Obj Dark Sanctuary Glass Ledge", "speaker": "Narrator", "text": "Menu note: Susie's spell now reads ??% Heal. Ralsei joins with HP 180/180, Ragger2, GingerGuard, Jevilstail; LV4 Dark Hero \"Records and faces the fate\"; Spells: Pacify [16% TP], Heal Prayer [32% TP]."}
+{"context": "Scene: Obj Dark Sanctuary Glass Ledge", "speaker": "Narrator", "text": "The party steps right onto the purple carpet."}
+{"context": "Scene: Obj Dark Sanctuary Glass Ledge", "speaker": "Susie", "text": "So, hey, uh, Gang's together!"}
+{"context": "Scene: Obj Dark Sanctuary Glass Ledge", "speaker": "Susie", "text": "We gonna, uh, pose now?"}
+{"context": "Scene: Obj Dark Sanctuary Glass Ledge", "speaker": "Ralsei", "text": "Right! Um, sure!"}
+{"context": "Scene: Obj Dark Sanctuary Glass Ledge", "speaker": "Narrator", "text": "Kris, Susie, and Ralsei strike their signature poses."}
+{"context": "Scene: Obj Dark Sanctuary Glass Ledge", "speaker": "Ralsei", "text": "Anyway, let's go..."}
+{"context": "Scene: Obj Dark Sanctuary Glass Ledge", "speaker": "Narrator", "text": "Ralsei walks ahead to the right. Susie turns to stare back at the scattered shards behind them."}
+{"context": "Scene: Obj Dark Sanctuary Glass Ledge", "speaker": "Susie", "text": "..."}
+{"context": "Scene: Obj Dark Sanctuary Glass Ledge", "speaker": "Narrator", "text": "Kris inspects the shattered shards on the stone floor."}
+{"context": "Scene: Obj Dark Sanctuary Glass Ledge", "speaker": "Narrator", "text": "The glass is broken."}
+{"context": "Scene: Obj Dark Sanctuary Mural", "speaker": "Narrator", "text": "The party ascends the dark blue stairs, passing illuminated stained-glass prophecy panels embedded in the stone."}
 {"context": "Scene: Obj Dark Sanctuary Mural", "speaker": "Narrator", "text": "THE PROPHECY, WHICH WHISPERS AMONG THE SHADOWS."}
 {"context": "Scene: Obj Dark Sanctuary Mural", "speaker": "Narrator", "text": "THE LEGEND OF THIS WORLD. <DELTARUNE.>"}
+{"context": "Scene: Obj Dark Sanctuary Mural", "speaker": "Narrator", "text": "On the upper landing stands a Save Point beneath a floating, rotating glass emblem of the Delta Rune."}
 {"context": "Scene: Obj Dark Sanctuary Mural", "speaker": "Narrator", "text": "A glass tapestry rings above you. Strangely, no matter how you turn to look..."}
 {"context": "Scene: Obj Dark Sanctuary Mural", "speaker": "Narrator", "text": "... its perspective never changes."}
 {"context": "Scene: Obj Dark Sanctuary Mural", "speaker": "Narrator", "text": "[Save Menu]"}
+{"context": "Scene: Obj Dark Sanctuary Mural", "speaker": "XSL LV 4 12", "text": "23:22"}
 {"context": "Scene: Obj Dark Sanctuary Mural", "speaker": "Narrator", "text": "Dark Sanctuary - Lower Left"}
 {"context": "Scene: Obj Dark Sanctuary Mural", "speaker": "Narrator", "text": "File Saved"}
+{"context": "Scene: Obj Dark Sanctuary Mural", "speaker": "Narrator", "text": "Continuing further up, they stop before a third prophecy panel showing a blazing sun over dark jagged waves."}
 {"context": "Scene: Obj Dark Sanctuary Mural", "speaker": "Narrator", "text": "A WORLD BASKED IN PUREST LIGHT. BENEATH IT, GREW ETERNAL NIGHT."}
 {"context": "Scene: Obj Dark Sanctuary Mural", "speaker": "Susie", "text": "Hey, what're these... word things we keep seeing?"}
 {"context": "Scene: Obj Dark Sanctuary Mural", "speaker": "Ralsei", "text": "That's..."}
 {"context": "Scene: Obj Dark Sanctuary Mural", "speaker": "Ralsei", "text": "... the prophecy, Susie."}
+{"context": "Scene: Obj Dark Sanctuary Mural", "speaker": "Narrator", "text": "Climbing a long staircase, floating blue flame wisps drift downward. Touching one initiates battle."}
 {"context": "Scene: Obj Dark Sanctuary Battle", "speaker": "Narrator", "text": "Guei wisps in your way!"}
-{"context": "Scene: Obj Dark Sanctuary Battle", "speaker": "Guei", "text": "..."}
-{"context": "Scene: Obj Dark Sanctuary Battle", "speaker": "Guei", "text": "GUEI - A strange spirit said to appear when the moon waxes."}
-{"context": "Scene: Obj Dark Sanctuary Battle", "speaker": "Susie", "text": "Everyone encouraged Guei to exercise!"}
-{"context": "Scene: Obj Dark Sanctuary Battle", "speaker": "Ralsei", "text": "Guei looks TIRED. Perhaps Ralsei's MAGIC, PACIFY would be effective..."}
+{"context": "Scene: Obj Dark Sanctuary Battle", "speaker": "Narrator", "text": "Two Guei appear."}
+{"context": "Scene: Obj Dark Sanctuary Battle", "speaker": "Narrator", "text": "Kris / Ralsei Check via Useless analysis:"}
+{"context": "Scene: Obj Dark Sanctuary Battle", "speaker": "Narrator", "text": "GUEI - A strange spirit said to appear when the moon waxes."}
+{"context": "Scene: Obj Dark Sanctuary Battle", "speaker": "Guei", "text": "鬼 *(Kanji speech bubble)"}
+{"context": "Scene: Obj Dark Sanctuary Battle", "speaker": "Narrator", "text": "Kris chooses Xercism — Kris, Susie, and Ralsei do synchronized exercises together!"}
+{"context": "Scene: Obj Dark Sanctuary Battle", "speaker": "Narrator", "text": "You started the exorcism!"}
+{"context": "Scene: Obj Dark Sanctuary Battle", "speaker": "Narrator", "text": "You encouraged Guei to exercise!"}
+{"context": "Scene: Obj Dark Sanctuary Battle", "speaker": "Narrator", "text": "+60% Mercy; Guei becomes TIRED."}
+{"context": "Scene: Obj Dark Sanctuary Battle", "speaker": "Narrator", "text": "Guei turns its head like a bird."}
+{"context": "Scene: Obj Dark Sanctuary Battle", "speaker": "Guei", "text": "哦 哦 哦! 我鬼"}
+{"context": "Scene: Obj Dark Sanctuary Battle", "speaker": "Narrator", "text": "Guei looks TIRED. Perhaps Ralsei's MAGIC, PACIFY would be effective..."}
+{"context": "Scene: Obj Dark Sanctuary Battle", "speaker": "Narrator", "text": "Ralsei cast PACIFY!"}
+{"context": "Scene: Obj Dark Sanctuary Battle", "speaker": "Narrator", "text": "Recruit 1/3"}
 {"context": "Scene: Obj Dark Sanctuary Battle", "speaker": "Narrator", "text": "Recruit 2/3"}
+{"context": "Scene: Obj Dark Sanctuary Battle", "speaker": "Narrator", "text": "You won! Got 0 EXP and 400 D$."}
+{"context": "Scene: Obj Dark Sanctuary Battle", "speaker": "Narrator", "text": "Returning to the top of the stairs after the battle, Ralsei turns to Kris."}
+{"context": "Scene: Obj Dark Sanctuary Battle", "speaker": "Ralsei", "text": "(By the way Kris, a reminder that we can ACT independently too!)"}
+{"context": "Scene: Obj Dark Sanctuary Battle", "speaker": "Ralsei", "text": "(Just choose S-Action or R-Action from our MAGIC Menu in battle!)"}
+{"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Narrator", "text": "At the top of the next staircase stands a prophecy panel depicting a great winged Titan silhouette."}
 {"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Narrator", "text": "IF FOUNTAINS FREED, THE ROARING CRIES. AND TITANS SHAPE FROM DARKENED EYES."}
 {"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Susie", "text": "Isn't this... kinda different from the prophecy you told us?"}
 {"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Ralsei", "text": "... Yes, I..."}
 {"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Ralsei", "text": "My version was... more of... a summary."}
-{"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "NPC", "text": "The others here believe you will bring trouble to this place."}
-{"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "NPC", "text": "They say, \"the knight with the blade casts a great shadow on the land...\""}
-{"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "NPC", "text": "I have no proof that's you. But don't be harsh to those that fight you."}
+{"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Narrator", "text": "The party enters a pitch-black labyrinth filled with glowing blue floor switches and drifting black spiky orbs. Stepping on blue tiles illuminates nearby rooms; whenever Kris approaches dark shadow hazards or spiky orbs, Kris's red SOUL shines brightly from their chest, outlining the stone ledges in glowing magenta lines. Touching the spiky orbs deals 25 damage to the whole party."}
+{"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Narrator", "text": "Exploring the upper-left dead end, Kris finds another climbable stone wall."}
+{"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Narrator", "text": "It looks like you'd be able to climb this if you had the right tools."}
+{"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Narrator", "text": "Slipping into a hidden black alcove to the right of the climbable wall, Kris discovers a secret chest."}
+{"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Narrator", "text": "Huh...!? There's a hidden treasure chest here!"}
+{"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Narrator", "text": "It contains... some kind of strangely slippery gloves!"}
+{"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Narrator", "text": "They're labeled, \"gloves that make you worse at climbing.\""}
+{"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Narrator", "text": "..."}
+{"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Narrator", "text": "You didn't take these."}
+{"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Narrator", "text": "Along the lower-right path, a robed green-and-tan disc-headed Wafer watches them cautiously."}
+{"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Wafer", "text": "The others here believe you will bring trouble to this place."}
+{"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Wafer", "text": "They say, \"the knight with the blade casts a great shadow on the land...\""}
+{"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Wafer", "text": "I have no proof that's you. But don't be harsh to those that fight you."}
+{"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Narrator", "text": "Through the arched doorway nearby lies a side chamber containing another Wafer, a red treasure chest, and a prophecy panel depicting Jockington."}
 {"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Narrator", "text": "JOCKINGTON GROWS THE BEARD."}
-{"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Narrator", "text": "Come five o'clock, the shadow will grow."}
-{"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Narrator", "text": "... So sayeth our ancestors."}
-{"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Narrator", "text": "The truth is written in glass."}
+{"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Wafer", "text": "Come five o'clock, the shadow will grow."}
+{"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Wafer", "text": "... So sayeth our ancestors."}
+{"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Wafer", "text": "The truth is written in glass."}
 {"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Narrator", "text": "You opened the treasure chest."}
 {"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Narrator", "text": "Inside was Rhapsotea."}
+{"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Narrator", "text": "Rhapsotea was added to your ITEMS."}
+{"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Narrator", "text": "Leaving the dark maze and climbing upward, they pass another prophecy panel showing two hands with light and dark flames."}
 {"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Narrator", "text": "THE LIGHT AND DARK, BOTH BURNING DIRE. A COUNTDOWN TO THE EARTH'S EXPIRE."}
+{"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Narrator", "text": "Just ahead stands a prophecy panel depicting Lancer's head."}
 {"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Narrator", "text": "THE POINTY-HEADED WILL SAY \"TOOTHPASTE,\" AND THEN \"BOY.\""}
 {"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Susie", "text": "Hahaha! Dude, that totally happened!"}
 {"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Susie", "text": "Didn't know the prophecy was supposed to be this accurate."}
@@ -2374,38 +2432,118 @@
 {"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Ralsei", "text": "Everything it says... will come to pass."}
 {"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Susie", "text": "Damn... So it like, actually predicts the future?"}
 {"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Susie", "text": "Dude, that's actually like a big deal."}
-{"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Ralsei", "text": "Yes... it is, a big deal, Susie."}
+{"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Ralsei", "text": "Yes... it is, a big deal, Susie!"}
 {"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Susie", "text": "... there, uh, aren't any where I do anything cool, right?"}
 {"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Ralsei", "text": "Umm..."}
-{"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Narrator", "text": "Dark Silhouette following you."}
+{"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Narrator", "text": "As Ralsei hesitates, a dark silhouette peeks out from behind the blue pillar to the right and darts away just as Susie spins around."}
 {"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Susie", "text": "H-hey!"}
 {"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Susie", "text": "Dude, did you see that? Someone's sneaking around..."}
-{"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Susie", "text": "Kris, keep your guard up."}
+{"context": "Scene: Obj Dark Sanctuary Mural 2", "speaker": "Susie", "text": "Kris, keep your guard up..."}
+{"context": "Scene: Obj Dark Sanctuary Locked Book Hall", "speaker": "Narrator", "text": "The party enters a hall lined with tall bookshelves. In the center sits a locked stone door beside a wooden stool, while a glowing green book rests high up on the right bookshelf."}
+{"context": "Scene: Obj Dark Sanctuary Locked Book Hall", "speaker": "Narrator", "text": "Kris inspects and pushes the wooden stool around the floor."}
+{"context": "Scene: Obj Dark Sanctuary Locked Book Hall", "speaker": "Narrator", "text": "It's an actual stool."}
+{"context": "Scene: Obj Dark Sanctuary Locked Book Hall", "speaker": "Narrator", "text": "Kris inspects the glowing green book high on the right bookcase."}
+{"context": "Scene: Obj Dark Sanctuary Locked Book Hall", "speaker": "Narrator", "text": "There's a suspicious book here, but it's a bit too high to reach."}
+{"context": "Scene: Obj Dark Sanctuary Locked Book Hall", "speaker": "Narrator", "text": "Kris inspects the arched door."}
+{"context": "Scene: Obj Dark Sanctuary Locked Book Hall", "speaker": "Narrator", "text": "The door is locked with some mechanism."}
+{"context": "Scene: Obj Dark Sanctuary Locked Book Hall", "speaker": "Narrator", "text": "Unable to unlock it yet, the party continues east."}
+{"context": "Scene: Obj Dark Sanctuary Balthizard Corridor", "speaker": "Narrator", "text": "Walking past tall blue stained-glass windows, a heavy round censer-like shadow hangs from a thread above and drops straight onto them—ambushing the party with two Balthizards."}
+{"context": "Scene: Obj Dark Sanctuary Balthizard Corridor", "speaker": "Narrator", "text": "Balthizard swings in!"}
+{"context": "Scene: Obj Dark Sanctuary Balthizard Corridor", "speaker": "Narrator", "text": "Kris / Ralsei Check via Useless analysis:"}
+{"context": "Scene: Obj Dark Sanctuary Balthizard Corridor", "speaker": "Narrator", "text": "BALTHIZARD - An ancient aromancer. Punishes intruders with beautiful scent."}
+{"context": "Scene: Obj Dark Sanctuary Balthizard Corridor", "speaker": "Balthizard", "text": "Slow down. / Take it easy."}
+{"context": "Scene: Obj Dark Sanctuary Balthizard Corridor", "speaker": "Narrator", "text": "Attack: A Balthizard swings from a ceiling thread above the battle box, puffing wide clouds of white scent."}
+{"context": "Scene: Obj Dark Sanctuary Balthizard Corridor", "speaker": "Narrator", "text": "Balthizard coughs plumes like old pillows on golden hair."}
+{"context": "Scene: Obj Dark Sanctuary Balthizard Corridor", "speaker": "Narrator", "text": "Kris chooses Shake / R-Action: Shake — Press Left and Right rapidly to shake!"}
+{"context": "Scene: Obj Dark Sanctuary Balthizard Corridor", "speaker": "Narrator", "text": "Ralsei shakes Balthizard!"}
+{"context": "Scene: Obj Dark Sanctuary Balthizard Corridor", "speaker": "Narrator", "text": "Mercy increases greatly."}
+{"context": "Scene: Obj Dark Sanctuary Balthizard Corridor", "speaker": "Balthizard", "text": "A nice massage. / Sit back, relax."}
+{"context": "Scene: Obj Dark Sanctuary Balthizard Corridor", "speaker": "Narrator", "text": "Balthizard laughs plumes of heart-shaped gas."}
+{"context": "Scene: Obj Dark Sanctuary Balthizard Corridor", "speaker": "Narrator", "text": "Ralsei spares one Balthizard."}
+{"context": "Scene: Obj Dark Sanctuary Balthizard Corridor", "speaker": "Narrator", "text": "Ralsei spared Balthizard!"}
+{"context": "Scene: Obj Dark Sanctuary Balthizard Corridor", "speaker": "Narrator", "text": "Recruit 1/5"}
+{"context": "Scene: Obj Dark Sanctuary Balthizard Corridor", "speaker": "Narrator", "text": "Balthizard clambers slowly."}
+{"context": "Scene: Obj Dark Sanctuary Balthizard Corridor", "speaker": "Narrator", "text": "Susie shakes and Ralsei spares the second Balthizard."}
+{"context": "Scene: Obj Dark Sanctuary Balthizard Corridor", "speaker": "Narrator", "text": "Susie shakes Balthizard!"}
+{"context": "Scene: Obj Dark Sanctuary Balthizard Corridor", "speaker": "Narrator", "text": "Ralsei spared Balthizard!"}
+{"context": "Scene: Obj Dark Sanctuary Balthizard Corridor", "speaker": "Narrator", "text": "Recruit 2/5"}
+{"context": "Scene: Obj Dark Sanctuary Balthizard Corridor", "speaker": "Narrator", "text": "You won! Got 0 EXP and 421 D$."}
+{"context": "Scene: Obj Dark Sanctuary Balthizard Corridor", "speaker": "Narrator", "text": "Continuing east through the stained-glass corridor, another Balthizard drops down behind them as they rush past toward the next chamber."}
+{"context": "Scene: Obj Dark Sanctuary Smashed Prophecy", "speaker": "Narrator", "text": "They reach a wide landing illuminated by a large glass prophecy panel depicting the three heroes."}
+{"context": "Scene: Obj Dark Sanctuary Smashed Prophecy", "speaker": "Narrator", "text": "BUT LO, ON HOPES AND DREAMS THEY SEND. THREE HEROES AT THE WORLD'S END."}
+{"context": "Scene: Obj Dark Sanctuary Smashed Prophecy", "speaker": "Susie", "text": "Hey!"}
+{"context": "Scene: Obj Dark Sanctuary Smashed Prophecy", "speaker": "Susie", "text": "Hey, that's us, right?"}
+{"context": "Scene: Obj Dark Sanctuary Smashed Prophecy", "speaker": "Ralsei", "text": "Yes, Susie! We are the Heroes of the Prophecy..."}
+{"context": "Scene: Obj Dark Sanctuary Smashed Prophecy", "speaker": "Susie", "text": "Yeah, guess you said something like that, huh."}
+{"context": "Scene: Obj Dark Sanctuary Smashed Prophecy", "speaker": "Susie", "text": "Still... kinda... cool to see us up there, y'know?"}
+{"context": "Scene: Obj Dark Sanctuary Smashed Prophecy", "speaker": "Susie", "text": "..."}
+{"context": "Scene: Obj Dark Sanctuary Smashed Prophecy", "speaker": "Susie", "text": "... Kinda makes me feel like..."}
+{"context": "Scene: Obj Dark Sanctuary Smashed Prophecy", "speaker": "Narrator", "text": "Suddenly, a hammer hurtles in from the right and smashes directly into the mural! The glass panel shatters completely, plunging the entire screen into pitch darkness."}
+{"context": "Scene: Obj Dark Sanctuary Smashed Prophecy", "speaker": "Susie", "text": "H-huh??"}
+{"context": "Scene: Obj Dark Sanctuary Smashed Prophecy", "speaker": "Susie", "text": "Hey, who the hell's messing with us??"}
+{"context": "Scene: Obj Dark Sanctuary Smashed Prophecy", "speaker": "Susie", "text": "..."}
+{"context": "Scene: Obj Dark Sanctuary Smashed Prophecy", "speaker": "Susie", "text": "(No answer...)"}
+{"context": "Scene: Obj Dark Sanctuary Smashed Prophecy", "speaker": "Susie", "text": "... Let's be careful."}
+{"context": "Scene: Obj Dark Sanctuary Sonar Maze", "speaker": "Narrator", "text": "The party enters an unlit labyrinth in absolute blackness. Every footstep emits faint blue soundwave ripples revealing brief slivers of the stone floor. Stepping on glowing yellow square chime tiles sends out wide golden acoustic waves that illuminate intersections and corners."}
+{"context": "Scene: Obj Dark Sanctuary Sonar Maze", "speaker": "Ralsei", "text": "It's... awfully dark in here, isn't it...?"}
+{"context": "Scene: Obj Dark Sanctuary Sonar Maze", "speaker": "Susie", "text": "Yeah, it's the Dark World."}
+{"context": "Scene: Obj Dark Sanctuary Sonar Maze", "speaker": "Ralsei", "text": "Right... but I mean..."}
+{"context": "Scene: Obj Dark Sanctuary Sonar Maze", "speaker": "Narrator", "text": "Suddenly, a deep red soundwave ring pulses from the darkness to the right."}
+{"context": "Scene: Obj Dark Sanctuary Sonar Maze", "speaker": "Susie", "text": "?"}
+{"context": "Scene: Obj Dark Sanctuary Sonar Maze", "speaker": "Susie", "text": "Hey, did you just... hear something?"}
+{"context": "Scene: Obj Dark Sanctuary Sonar Maze", "speaker": "Narrator", "text": "A second red pulse rings out closer."}
+{"context": "Scene: Obj Dark Sanctuary Sonar Maze", "speaker": "Ralsei", "text": "KRIS!!! RUN LEFT, NOW!!!"}
+{"context": "Scene: Obj Dark Sanctuary Sonar Maze", "speaker": "Narrator", "text": "Kris sprints through the dark maze, striking yellow chime squares to see the shifting turns while the pulsing red waves pursue from behind, until breaking out toward a narrow shaft of light."}
+{"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Narrator", "text": "A single cone of spotlight shines onto a purple-and-blue platform."}
 {"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Susie", "text": "Look! Light!"}
 {"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Susie", "text": "Alright you losers..."}
-{"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Susie", "text": "BRING IT ON"}
+{"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Susie", "text": "BRING IT ON!!!"}
+{"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Narrator", "text": "Susie leaps forward with her axe raised—and freezes as the entire room illuminates, revealing a hunched turtle-like Old Man leaning on a glowing green cane beneath a wall switch."}
 {"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Old Man", "text": "Whatcha doin'?"}
-{"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Susie", "text": "Wh... who... huh... what the HELL are YOU doing here!?"}
+{"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Narrator", "text": "Susie jumps back in shock."}
+{"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Susie", "text": "Wh... who... huh... what the HELL are YOU doing!?"}
 {"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Old Man", "text": "Lookin' for the light switch."}
 {"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Old Man", "text": "But, hrm. Seems I got a little lost."}
 {"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Old Man", "text": "You wouldn't mind walking me back to my study, wouldja?"}
 {"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Old Man", "text": "Got something I gotta finish writing, y'see..."}
 {"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Susie", "text": "Yeah, uh, no. We're kinda in a hurry here."}
 {"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Susie", "text": "We can't just babysit every random Darkner we meet."}
-{"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Old Man", "text": "Ah, I see, I see. Good enough reason, that."}
+{"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Old Man", "text": "Ah, I see, I see. Good enough reason, that one."}
+{"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Narrator", "text": "The Old Man turns and casually shuffles right past Susie."}
 {"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Susie", "text": "So anyway, we'll be..."}
 {"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Old Man", "text": "What's a Darkner, anyhoo?"}
 {"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Susie", "text": "You mean you don't..."}
 {"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Susie", "text": "(Kris, if this guy's not a Darkner, then...)"}
 {"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Susie", "text": "(Ugh, things'll get messy if he gets hurt!)"}
 {"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Susie", "text": "Fine! You can go with us. Just don't slow us down."}
-{"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Old Man", "text": "Hmm, alright, alright. You got it, little missy."}
+{"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Old Man", "text": "Hmm, alright, alright. You got it, little missy!"}
+{"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Narrator", "text": "Talking to the Old Man:"}
 {"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Old Man", "text": "Don't let me slow ya down!"}
+{"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Narrator", "text": "Kris steps left to the Save Point."}
 {"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Narrator", "text": "The old man's existence made you imagine Ralsei with a beard."}
 {"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Narrator", "text": "You are filled with the power of conceptual bearded Ralsei."}
 {"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Narrator", "text": "[Save Menu]"}
+{"context": "Scene: Obj Dark Sanctuary Light", "speaker": "XSL LV 4 12", "text": "34:08"}
 {"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Narrator", "text": "Dark Sanctuary - Lower Right"}
 {"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Narrator", "text": "File Saved"}
+{"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Narrator", "text": "Moving right back onto the spotlight platform, Kris inspects the switch on the wall."}
+{"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Narrator", "text": "It appears to be a light switch."}
+{"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Narrator", "text": "... It won't budge!"}
+{"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Narrator", "text": "Seems it's actually a heavy switch."}
+{"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Narrator", "text": "The party heads back left toward the climbable wall, while the Old Man trails far behind at a snail's pace."}
+{"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Susie", "text": "Hey, if we're gonna have to watch you..."}
+{"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Susie", "text": "... Can you walk ANY FASTER??"}
+{"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Old Man", "text": "Of course, miss!"}
+{"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Narrator", "text": "He speeds up slightly—still creeping at a glacial crawl. Kris pauses to inspect the climbable wall on the left."}
+{"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Narrator", "text": "It looks like you'd be able to climb this if you had the right tools."}
+{"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Narrator", "text": "At the left edge, Susie finally snaps."}
+{"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Susie", "text": "... know what?"}
+{"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Susie", "text": "YOU GUYS handle the old man. I'm gone."}
+{"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Narrator", "text": "Susie runs off to the left."}
+{"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Ralsei", "text": "I, um... should go follow her..."}
+{"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Narrator", "text": "Ralsei hurries off after Susie, leaving Kris alone with the Old Man."}
+{"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Old Man", "text": "... Gee, guess I better catch up, too."}
+{"context": "Scene: Obj Dark Sanctuary Light", "speaker": "Narrator", "text": "The Old Man suddenly darts past Kris at full speed and vanishes to the left, leaving Kris to follow back toward the earlier halls."}
 {"context": "Scene: Obj Dark Sanctuary Battle 2", "speaker": "Narrator", "text": "Balthizard swings in!"}
 {"context": "Scene: Obj Dark Sanctuary Battle 2", "speaker": "Balthizard", "text": "..."}
 {"context": "Scene: Obj Dark Sanctuary Battle 2", "speaker": "Balthizard", "text": "BALTHIZARD - An ancient aromancer. Punishes intruders with beautiful scent."}
